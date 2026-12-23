@@ -1,0 +1,9 @@
+﻿Subject: Re: Velrix AI — 24h Baseline Benchmark Summary
+
+Hello [Name/Team],
+
+Sharing our initial baseline parameters for [Company]: document ingestion/search latency, approval routing auditability, and human-in-the-loop sign-off checkpoints. If you share 2–3 anonymized sample cases (or a short call slot), we will return a concrete turnaround and accuracy matrix within 24 hours.
+
+Best regards,
+Ilkay Yildiz — Velrix AI
+info@velrix-ai.com

@@ -1,0 +1,13 @@
+﻿Subject: Re: {{company}} — Mutual NCNDA & 24h Benchmark Ready
+
+Hi {{contact_name}},
+
+Thank you for getting back to us.
+
+Before you share any technical drawings, STEP files, or BOM details, please let us know if you would like to proceed under your standard mutual NDA/NCNDA or ours.
+
+Once signed, we will review your specifications with our vetted ISO 9001 / AS9100 partner facility in the Kocaeli/Istanbul industrial hub and return a full cost and lead-time benchmark within 24 hours.
+
+Best regards,
+Velrix AI
+info@velrix-ai.com

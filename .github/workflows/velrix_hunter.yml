@@ -1,0 +1,40 @@
+﻿name: Velrix Hunter 7/24 Cloud Engine
+
+on:
+  schedule:
+    # Her 6 saatte bir otomatik calisir (UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-hunter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 9 adimli otonom motoru calistir
+        env:
+          VELRIX_SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          VELRIX_SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          VELRIX_SMTP_USER: ${{ secrets.EMAIL_USER }}
+          VELRIX_SMTP_PASS: ${{ secrets.EMAIL_PASS }}
+          VELRIX_REPLY_TO: ${{ secrets.EMAIL_USER }}
+        run: |
+          python orchestrator.py
+
+      - name: Yeni hafiza, sinyaller ve raporlari GitHub'a kaydet
+        run: |
+          git config user.name "Velrix Hunter Bot"
+          git config user.email "bot@velrix-ai.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "chore: automated 6h intel & pipeline update"
+          git push
