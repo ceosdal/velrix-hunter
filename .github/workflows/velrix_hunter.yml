@@ -2,8 +2,8 @@
 
 on:
   schedule:
-    # Her 6 saatte bir otomatik calisir (UTC)
-    - cron: '0 */6 * * *'
+    # Her 15 dakikada bir otomatik calisir (UTC)
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -36,5 +36,5 @@ jobs:
           git config user.name "Velrix Hunter Bot"
           git config user.email "bot@velrix-ai.com"
           git add -A
-          git diff --staged --quiet || git commit -m "chore: automated 6h intel & pipeline update"
+          git diff --staged --quiet || git commit -m "chore: automated 15m intel & pipeline update"
           git push
