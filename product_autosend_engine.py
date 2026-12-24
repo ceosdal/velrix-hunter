@@ -1,0 +1,304 @@
+from __future__ import annotations
+
+import csv
+import os
+import smtplib
+import ssl
+import time
+from datetime import datetime, timezone
+from email.message import EmailMessage
+from pathlib import Path
+from typing import Any
+
+BASE_DIR = Path(".")
+OUTPUT_DIR = BASE_DIR / "product_outputs"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+QUEUE_FILE = OUTPUT_DIR / "velrix_action_queue.csv"
+SENT_LOG = OUTPUT_DIR / "velrix_autosend_log.csv"
+SENT_BRIEF = OUTPUT_DIR / "velrix_autosend_brief.md"
+SUPPRESSION_FILE = BASE_DIR / "suppression_list.txt"
+
+SMTP_HOST = os.environ.get("VELRIX_SMTP_HOST", os.environ.get("SMTP_HOST", "smtp.gmail.com"))
+SMTP_PORT = int(os.environ.get("VELRIX_SMTP_PORT", os.environ.get("SMTP_PORT", "587")))
+SMTP_USER = os.environ.get("VELRIX_SMTP_USER", os.environ.get("EMAIL_USER", ""))
+SMTP_PASS = os.environ.get("VELRIX_SMTP_PASS", os.environ.get("EMAIL_PASS", ""))
+REPLY_TO = os.environ.get("VELRIX_REPLY_TO", SMTP_USER or "info@velrix-ai.com")
+
+MIN_PRIORITY = float(os.environ.get("VELRIX_AUTOSEND_MIN_PRIORITY", "50"))
+MAX_PER_RUN = int(os.environ.get("VELRIX_AUTOSEND_MAX_PER_RUN", "20"))
+DELAY_SECONDS = int(os.environ.get("VELRIX_AUTOSEND_DELAY_SECONDS", "4"))
+ENABLE = os.environ.get("VELRIX_AUTOSEND_ENABLED", "1") != "0"
+DRY_RUN = os.environ.get("VELRIX_AUTOSEND_DRY_RUN", "0") == "1"
+
+SENDABLE_ACTIONS = {"followup", "proposal", "meeting", "payment_reminder"}
+LOCAL_ONLY_ACTIONS = {"crm_task"}
+
+
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _clean(value: Any) -> str:
+    return str(value or "").strip()
+
+
+def _safe_read_csv(path: Path) -> list[dict[str, str]]:
+    if not path.exists():
+        return []
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as f:
+            return list(csv.DictReader(f))
+    except Exception:
+        return []
+
+
+def _safe_write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, Any]]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def _safe_write_text(path: Path, content: str) -> None:
+    path.write_text(content, encoding="utf-8")
+
+
+def _load_suppression() -> set[str]:
+    if not SUPPRESSION_FILE.exists():
+        return set()
+    try:
+        with SUPPRESSION_FILE.open("r", encoding="utf-8") as f:
+            return {line.strip().lower() for line in f if line.strip()}
+    except Exception:
+        return set()
+
+
+def _smtp_connection() -> smtplib.SMTP:
+    ctx = ssl.create_default_context()
+    if SMTP_PORT == 465:
+        conn = smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=30, context=ctx)
+    else:
+        conn = smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=30)
+        conn.ehlo()
+        conn.starttls(context=ctx)
+        conn.ehlo()
+    conn.login(SMTP_USER, SMTP_PASS)
+    return conn
+
+
+def _compose_subject(row: dict[str, str]) -> str:
+    subject = _clean(row.get("subject", ""))
+    if subject:
+        return subject
+    action_type = _clean(row.get("action_type", "followup"))
+    company = _clean(row.get("company", "Unknown Company"))
+    if action_type == "followup":
+        return f"Nazik takip | {company}"
+    if action_type == "proposal":
+        return f"Teklif / pilot paketi | {company}"
+    if action_type == "meeting":
+        return f"Kısa görüşme notu | {company}"
+    if action_type == "payment_reminder":
+        return f"Ödeme / fatura hazırlığı | {company}"
+    return f"Velrix AI | {company}"
+
+
+def _compose_body(row: dict[str, str]) -> str:
+    company = _clean(row.get("company", "Unknown Company"))
+    action_type = _clean(row.get("action_type", "followup"))
+    note = _clean(row.get("body_hint", ""))
+    email = _clean(row.get("email", ""))
+    country = _clean(row.get("country", ""))
+    priority = _clean(row.get("priority_score", ""))
+    reason = note or "Sahadan gelen sinyallere göre kişiselleştirilmiş temas."
+
+    if action_type == "followup":
+        core = (
+            f"{company} ile önceki temasın kısa bir takibi.\n\n"
+            f"{reason}\n\n"
+            f"Uygunsa yanıt verip doğru kişiyle ilerleyelim."
+        )
+    elif action_type == "proposal":
+        core = (
+            f"{company} için kısa teklif / pilot paketi.\n\n"
+            f"{reason}\n\n"
+            f"İsterseniz tek sayfalık pilot kapsamını da paylaşabilirim."
+        )
+    elif action_type == "meeting":
+        core = (
+            f"{company} ile kısa bir görüşme notu ve agenda.\n\n"
+            f"{reason}\n\n"
+            f"Uygunsa 15 dakikalık net bir görüşme ile ilerleyelim."
+        )
+    else:
+        core = (
+            f"{company} için ödeme / fatura sürecini nazikçe hatırlatma.\n\n"
+            f"{reason}\n\n"
+            f"Uygunsa ödeme tarihini teyit edebilir misiniz?"
+        )
+
+    footer = (
+        f"\n\n---\n"
+        f"Velrix AI\n"
+        f"İlkay Yıldız\n"
+        f"GOSB Teknopark\n"
+        f"İletişim: {email or 'TBD'}\n"
+        f"Ülke/segment: {country or 'Unknown'}\n"
+        f"Öncelik: {priority or 'n/a'}"
+    )
+    return core + footer
+
+
+def _load_queue() -> tuple[list[dict[str, str]], list[str]]:
+    rows = _safe_read_csv(QUEUE_FILE)
+    fieldnames = list(rows[0].keys()) if rows else []
+    for extra in ("send_status", "sent_at", "send_result"):
+        if extra not in fieldnames:
+            fieldnames.append(extra)
+    return rows, fieldnames
+
+
+def _eligible_rows(rows: list[dict[str, str]], suppression: set[str]) -> list[dict[str, str]]:
+    eligible: list[dict[str, str]] = []
+    for row in rows:
+        action_type = _clean(row.get("action_type", "")).lower()
+        email = _clean(row.get("email", "")).lower()
+        status = _clean(row.get("send_status", "")).upper()
+        try:
+            priority = float(row.get("priority_score", 0) or 0)
+        except ValueError:
+            priority = 0.0
+
+        if status == "SENT":
+            continue
+        if action_type in LOCAL_ONLY_ACTIONS:
+            continue
+        if action_type not in SENDABLE_ACTIONS:
+            continue
+        if not email:
+            continue
+        if email in suppression:
+            continue
+        if priority < MIN_PRIORITY:
+            continue
+        eligible.append(row)
+    eligible.sort(key=lambda r: float(r.get("priority_score", 0) or 0), reverse=True)
+    return eligible[:MAX_PER_RUN]
+
+
+def _write_log(sent_rows: list[dict[str, str]]) -> None:
+    fieldnames = [
+        "sent_at",
+        "action_id",
+        "action_type",
+        "company",
+        "email",
+        "subject",
+        "priority_score",
+        "source",
+        "send_result",
+    ]
+    rows: list[dict[str, Any]] = []
+    for row in sent_rows:
+        rows.append({
+            "sent_at": row.get("sent_at", _now_iso()),
+            "action_id": row.get("action_id", ""),
+            "action_type": row.get("action_type", ""),
+            "company": row.get("company", ""),
+            "email": row.get("email", ""),
+            "subject": row.get("subject", ""),
+            "priority_score": row.get("priority_score", ""),
+            "source": row.get("source", ""),
+            "send_result": row.get("send_result", "SENT"),
+        })
+    if rows:
+        _safe_write_csv(SENT_LOG, fieldnames, rows)
+
+
+def _brief(sent_rows: list[dict[str, str]], skipped_local: int) -> str:
+    lines = [
+        "# Velrix Autosend Brief",
+        "",
+        f"Generated at: `{_now_iso()}`",
+        "",
+        f"Sent: **{len(sent_rows)}**",
+        f"Local-only CRM items: **{skipped_local}**",
+        f"Dry run: **{DRY_RUN}**",
+        "",
+        "## Sent accounts",
+    ]
+    for row in sent_rows[:20]:
+        lines.append(f"- {row.get('company', '')} | {row.get('email', '')} | {row.get('action_type', '')}")
+    return "\n".join(lines) + "\n"
+
+
+def run_autosend() -> None:
+    if not ENABLE:
+        print("[autosend] disabled by env flag")
+        return
+
+    if not QUEUE_FILE.exists():
+        print(f"[autosend] '{QUEUE_FILE}' bulunamadı. Önce product_action_engine çalıştır.")
+        return
+
+    if not SMTP_USER or not SMTP_PASS:
+        print("[autosend] SMTP kullanıcı/parola tanımlı değil. Gönderim yapılamadı.")
+        return
+
+    rows, fieldnames = _load_queue()
+    suppression = _load_suppression()
+    to_send = _eligible_rows(rows, suppression)
+    skipped_local = sum(1 for r in rows if _clean(r.get("action_type", "")).lower() in LOCAL_ONLY_ACTIONS)
+
+    print(f"=== VELRIX AUTOSEND ENGINE (DRY_RUN={DRY_RUN}) ===")
+    print(f"Queue rows: {len(rows)} | eligible: {len(to_send)} | local-only: {skipped_local}\n")
+
+    sent_rows: list[dict[str, str]] = []
+    if DRY_RUN:
+        for row in to_send:
+            print(f"[DRY_RUN] {row.get('email')} | {row.get('company')} | {row.get('action_type')} | {row.get('subject')}")
+        _safe_write_text(SENT_BRIEF, _brief(to_send, skipped_local))
+        return
+
+    with _smtp_connection() as smtp:
+        for idx, row in enumerate(to_send):
+            recipient = _clean(row.get("email", ""))
+            msg = EmailMessage()
+            msg["From"] = f"Velrix AI <{SMTP_USER}>"
+            msg["To"] = recipient
+            msg["Reply-To"] = REPLY_TO
+            msg["Subject"] = _compose_subject(row)
+            msg.set_content(_compose_body(row))
+
+            smtp.send_message(msg)
+            row["send_status"] = "SENT"
+            row["sent_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+            row["send_result"] = "SENT"
+            sent_rows.append(row)
+            print(f"[SENT] {recipient} | {row.get('company', '')} | {row.get('action_type', '')}")
+
+            if idx < len(to_send) - 1:
+                time.sleep(DELAY_SECONDS)
+
+    # Update queue statuses in-place.
+    sent_keys = {(r.get("action_id", ""), _clean(r.get("email", "")).lower()) for r in sent_rows}
+    for row in rows:
+        key = (row.get("action_id", ""), _clean(row.get("email", "")).lower())
+        if key in sent_keys:
+            row["send_status"] = "SENT"
+            row["sent_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+            row["send_result"] = "SENT"
+        else:
+            row.setdefault("send_status", "READY")
+            row.setdefault("send_result", "PENDING")
+            row.setdefault("sent_at", "")
+
+    _safe_write_csv(QUEUE_FILE, fieldnames, rows)
+    _write_log(sent_rows)
+    _safe_write_text(SENT_BRIEF, _brief(sent_rows, skipped_local))
+    print(f"\n[autosend] sent={len(sent_rows)} | queue updated: {QUEUE_FILE}")
+
+
+if __name__ == "__main__":
+    run_autosend()
