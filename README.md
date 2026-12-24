@@ -6,6 +6,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 ## What it does
 
 - Scans public signals and internal lead files
+- Builds its own research queries and source watchlists
 - Cleans noisy leads and removes duplicate or blocked sources
 - Discovers public contact emails and manual lookup candidates
 - Matches buyers with suppliers using a score-based engine
@@ -18,21 +19,23 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 
 `orchestrator.py` runs the full sequence:
 
-1. Signal discovery
-2. Lead qualification
-3. Contact enrichment
-4. Supplier matching
-5. Demo data request drafting
-6. Outreach sending
-7. Follow-up drafting
-8. Evidence capture
-9. Daily briefing
-10. Product improvement
-11. Telemetry + attribution
-12. Product dashboard
+1. Autonomous research
+2. Signal discovery
+3. Lead qualification
+4. Contact enrichment
+5. Supplier matching
+6. Demo data request drafting
+7. Outreach sending
+8. Follow-up drafting
+9. Evidence capture
+10. Daily briefing
+11. Product improvement
+12. Telemetry + attribution
+13. Product dashboard
 
 ## Files that matter
 
+- `autonomous_research.py` — seed expansion, public feed collection, and source watchlists
 - `intel_hub.py` / `intel_to_leads.py` / `promote_intel.py` — external intelligence to lead flow
 - `tr_supplier_hunter.py` / `tr_filter.py` / `tr_promote.py` — Türkiye supplier discovery flow
 - `clean_leads.py` — removes noisy rows
@@ -77,3 +80,4 @@ Install the Python dependencies from `requirements.txt`.
 - New signals should be normalized before matching or sending.
 - Supplier and lead schemas should stay aligned with the matcher output.
 - Demo data requests are drafted only; they are not automatically sent without review.
+- Autonomous research writes its own memory, query, and watchlist files for the next run.
