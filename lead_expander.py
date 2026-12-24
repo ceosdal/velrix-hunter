@@ -206,32 +206,75 @@ def _safe_write_md(path: Path, content: str) -> None:
     path.write_text(content, encoding="utf-8")
 
 
-def _load_blacklist() -> set[str]:
-    if not BLACKLIST_FILE.exists():
-        return set()
-    try:
-        return {line.strip().lower() for line in BLACKLIST_FILE.read_text(encoding="utf-8").splitlines() if line.strip()}
-    except Exception:
-        return set()
+def _normalize_entry(entry: Any) -> str:
+    if isinstance(entry, str):
+        return _clean(entry)
+    if isinstance(entry, dict):
+        parts: list[str] = []
+        for key in ("query", "label"):
+            value = _clean(entry.get(key))
+            if value:
+                parts.append(value)
+        for key in ("countries", "regions", "keywords"):
+            value = entry.get(key)
+            if isinstance(value, list):
+                parts.extend(_clean(item) for item in value if _clean(item))
+        if not parts:
+            parts.extend(_clean(v) for v in entry.values() if _clean(v))
+        return _clean(" ".join(parts))
+    return _clean(entry)
 
 
-def _load_queries() -> dict[str, list[str]]:
+def _load_query_config() -> dict[str, Any]:
     payload = _safe_read_json(LEAD_QUERIES_FILE, {})
-    buyers = payload.get("buyers") if isinstance(payload, dict) else None
-    suppliers = payload.get("suppliers") if isinstance(payload, dict) else None
-    if not isinstance(buyers, list) or not buyers:
+    if not isinstance(payload, dict):
+        payload = {}
+
+    buyers_raw = payload.get("buyer_queries") or payload.get("buyers") or []
+    suppliers_raw = payload.get("supplier_queries") or payload.get("suppliers") or []
+    rules = payload.get("rules") if isinstance(payload.get("rules"), dict) else {}
+    blacklist_hints = payload.get("blacklist_hints") if isinstance(payload.get("blacklist_hints"), list) else []
+
+    buyers = [q for q in (_normalize_entry(item) for item in buyers_raw) if q]
+    suppliers = [q for q in (_normalize_entry(item) for item in suppliers_raw) if q]
+
+    if not buyers:
         buyers = list(DEFAULT_BUYER_QUERIES)
-    if not isinstance(suppliers, list) or not suppliers:
+    if not suppliers:
         suppliers = list(DEFAULT_SUPPLIER_QUERIES)
+
     return {
-        "buyers": [str(q) for q in buyers if str(q).strip()],
-        "suppliers": [str(q) for q in suppliers if str(q).strip()],
+        "buyers": buyers,
+        "suppliers": suppliers,
+        "rules": rules,
+        "blacklist_hints": [str(x).strip().lower() for x in blacklist_hints if str(x).strip()],
     }
+
+
+def _load_blacklist(extra_hints: list[str] | None = None) -> set[str]:
+    hints: set[str] = set()
+    if BLACKLIST_FILE.exists():
+        try:
+            hints.update(
+                line.strip().lower()
+                for line in BLACKLIST_FILE.read_text(encoding="utf-8").splitlines()
+                if line.strip()
+            )
+        except Exception:
+            pass
+    for item in extra_hints or []:
+        value = str(item).strip().lower()
+        if value:
+            hints.add(value)
+    return hints
 
 
 def _expand_queries(base_queries: list[str], boosters: list[str]) -> list[str]:
     expanded: list[str] = []
     for q in base_queries:
+        q = _clean(q)
+        if not q:
+            continue
         expanded.append(q)
         for booster in boosters:
             expanded.append(f"{q} {booster}")
@@ -333,7 +376,10 @@ def _guess_country(text: str, query: str) -> str:
 
 
 def _guess_city(text: str) -> str:
-    city_hints = ["istanbul", "ankara", "bursa", "izmir", "kocaeli", "konya", "samsun", "adana", "gaziantep", "madrid", "berlin", "paris", "milan", "warsaw"]
+    city_hints = [
+        "istanbul", "ankara", "bursa", "izmir", "kocaeli", "konya", "samsun",
+        "adana", "gaziantep", "madrid", "berlin", "paris", "milan", "warsaw",
+    ]
     blob = text.lower()
     for city in city_hints:
         if city in blob:
@@ -392,13 +438,13 @@ def _score(confidence_seed: int, has_email: bool, has_contact_page: bool, has_co
     return min(score, 100)
 
 
-def _build_rows(lead_type: str, queries: list[str], blacklist: set[str]) -> list[LeadRecord]:
+def _build_rows(lead_type: str, queries: list[str], blacklist: set[str], per_query_limit: int) -> list[LeadRecord]:
     session = _http()
     discovered: list[LeadRecord] = []
     seen_domains: set[str] = set()
 
     for query in queries:
-        results = _search_duckduckgo(session, query)
+        results = _search_duckduckgo(session, query, limit=per_query_limit)
         if not results:
             time.sleep(random.uniform(0.2, 0.6))
             continue
@@ -415,8 +461,9 @@ def _build_rows(lead_type: str, queries: list[str], blacklist: set[str]) -> list
             if not homepage_html:
                 continue
 
-            title = _clean(BeautifulSoup(homepage_html, "html.parser").title.get_text(" ", strip=True)) if BeautifulSoup(homepage_html, "html.parser").title else ""
-            text = _clean(BeautifulSoup(homepage_html, "html.parser").get_text(" ", strip=True))
+            soup = BeautifulSoup(homepage_html, "html.parser")
+            title = _clean(soup.title.get_text(" ", strip=True)) if soup.title else ""
+            text = _clean(soup.get_text(" ", strip=True))
             company = _guess_company_from_title(title or result.get("title", ""), domain)
             emails = _extract_emails(homepage_html + "\n" + text)
             contact_links = _extract_contact_links(homepage_url, homepage_html)
@@ -475,11 +522,10 @@ def _build_rows(lead_type: str, queries: list[str], blacklist: set[str]) -> list
     return discovered
 
 
-def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str) -> list[LeadRecord]:
-    if len(rows) >= MIN_TARGET_ROWS:
+def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str, blacklist: set[str], per_query_limit: int, target_rows: int) -> list[LeadRecord]:
+    if len(rows) >= target_rows:
         return rows
     session = _http()
-    blacklist = _load_blacklist()
     extra_queries = [
         f"{fallback_query} manufacturer contact",
         f"{fallback_query} supplier contact",
@@ -487,7 +533,7 @@ def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str)
         f"{fallback_query} export contact",
     ]
     for query in extra_queries:
-        for result in _search_duckduckgo(session, query, limit=MAX_RESULTS_PER_QUERY):
+        for result in _search_duckduckgo(session, query, limit=per_query_limit):
             url = result.get("url", "")
             domain = _site_domain(url)
             if not domain or _domain_matches_blacklist(domain, blacklist) or any(r.website and _site_domain(r.website) == domain for r in rows):
@@ -519,7 +565,7 @@ def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str)
                     notes=(result.get("snippet", "") or "public web discovery")[:240],
                 )
             )
-            if len(rows) >= MAX_TARGET_ROWS:
+            if len(rows) >= target_rows:
                 return rows
             time.sleep(SLEEP_SECONDS)
     rows.sort(key=lambda row: row.confidence, reverse=True)
@@ -557,19 +603,24 @@ def _render_report(buyers: list[dict[str, Any]], suppliers: list[dict[str, Any]]
 
 
 def main() -> None:
-    queries = _load_queries()
-    blacklist = _load_blacklist()
+    config = _load_query_config()
+    blacklist = _load_blacklist(config.get("blacklist_hints", []))
+    rules = config.get("rules", {}) if isinstance(config.get("rules"), dict) else {}
 
-    buyer_queries = _expand_queries(queries["buyers"], BUYER_BOOSTERS)
-    supplier_queries = _expand_queries(queries["suppliers"], SUPPLIER_BOOSTERS)
+    target_buyers = max(MIN_TARGET_ROWS, int(rules.get("min_buyers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS))
+    target_suppliers = max(MIN_TARGET_ROWS, int(rules.get("min_suppliers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS))
+    per_query_limit = min(MAX_RESULTS_PER_QUERY, int(rules.get("max_results_per_query", MAX_RESULTS_PER_QUERY) or MAX_RESULTS_PER_QUERY))
 
-    buyers = _build_rows("buyer", buyer_queries, blacklist)
-    suppliers = _build_rows("supplier", supplier_queries, blacklist)
+    buyer_queries = _expand_queries(config["buyers"], BUYER_BOOSTERS)
+    supplier_queries = _expand_queries(config["suppliers"], SUPPLIER_BOOSTERS)
 
-    if len(buyers) < MIN_TARGET_ROWS:
-        buyers = _ensure_minimum(buyers, "industrial buyer procurement", "buyer")
-    if len(suppliers) < MIN_TARGET_ROWS:
-        suppliers = _ensure_minimum(suppliers, "industrial manufacturer Turkey", "supplier")
+    buyers = _build_rows("buyer", buyer_queries, blacklist, per_query_limit)
+    suppliers = _build_rows("supplier", supplier_queries, blacklist, per_query_limit)
+
+    if len(buyers) < target_buyers:
+        buyers = _ensure_minimum(buyers, "industrial buyer procurement", "buyer", blacklist, per_query_limit, target_buyers)
+    if len(suppliers) < target_suppliers:
+        suppliers = _ensure_minimum(suppliers, "industrial manufacturer Turkey", "supplier", blacklist, per_query_limit, target_suppliers)
 
     buyer_rows = _to_rows(buyers)
     supplier_rows = _to_rows(suppliers)
