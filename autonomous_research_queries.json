@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-24T17:51:00.127378+00:00",
+  "queries": [
+    {
+      "topic": "cnc",
+      "query": "cnc RFQ",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc supplier",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc manufacturer",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc Europe",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc Türkiye",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc benchmark",
+      "intent": "competitive_intel"
+    },
+    {
+      "topic": "https",
+      "query": "https RFQ",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "https",
+      "query": "https supplier",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "https",
+      "query": "https manufacturer",
+      "intent": "market_research"
+    },
+    {
+      "topic": "https",
+      "query": "https Europe",
+      "intent": "market_research"
+    },
+    {
+      "topic": "https",
+      "query": "https Türkiye",
+      "intent": "market_research"
+    },
+    {
+      "topic": "https",
+      "query": "https benchmark",
+      "intent": "competitive_intel"
+    },
+    {
+      "topic": "com",
+      "query": "com RFQ",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "com",
+      "query": "com supplier",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "com",
+      "query": "com manufacturer",
+      "intent": "market_research"
+    },
+    {
+      "topic": "com",
+      "query": "com Europe",
+      "intent": "market_research"
+    },
+    {
+      "topic": "com",
+      "query": "com Türkiye",
+      "intent": "market_research"
+    },
+    {
+      "topic": "com",
+      "query": "com benchmark",
+      "intent": "competitive_intel"
+    }
+  ]
+}

@@ -1,0 +1,1424 @@
+{
+  "generated_at": "2026-12-24T17:54:46.382455+00:00",
+  "memory": {
+    "updated_at": "2026-12-24T17:54:46.188803+00:00",
+    "product_name": "Velrix Hunter",
+    "current_focus": {
+      "dominant_signal": "UNKNOWN",
+      "dominant_country": "UNKNOWN",
+      "dominant_company": "UNKNOWN",
+      "hot_rfq": 0,
+      "manual_lookup_queue": 0
+    },
+    "recurring_problems": [],
+    "recommended_direction": "Continue collecting signal and testing message variants",
+    "experiments": [
+      {
+        "id": "subject_line_a_b_c",
+        "status": "active",
+        "hypothesis": "Short, benchmark-driven subject lines increase reply rate.",
+        "variants": [
+          "benchmark-first",
+          "pain-first",
+          "social-proof-first"
+        ],
+        "metric": "reply_rate",
+        "signal": 1.0
+      },
+      {
+        "id": "followup_speed",
+        "status": "active",
+        "hypothesis": "Earlier follow-ups lift hot RFQ conversion.",
+        "variants": [
+          "24h",
+          "48h",
+          "72h"
+        ],
+        "metric": "hot_rfq_share",
+        "signal": 0.0
+      },
+      {
+        "id": "manual_lookup_prefixes",
+        "status": "active",
+        "hypothesis": "Better role-prefix guesses improve manual lookup yield.",
+        "variants": [
+          "info",
+          "contact",
+          "sales",
+          "engineering",
+          "rfq",
+          "procurement",
+          "hello",
+          "office"
+        ],
+        "metric": "exact_domain_match_rate",
+        "signal": 0.0
+      },
+      {
+        "id": "brief_format",
+        "status": "active",
+        "hypothesis": "A compact brief with top actions increases operator response speed.",
+        "variants": [
+          "compact",
+          "dense",
+          "executive"
+        ],
+        "metric": "time_to_action",
+        "signal": 1.0
+      },
+      {
+        "id": "hot_lead_alert_threshold",
+        "status": "active",
+        "hypothesis": "Lower alert thresholds catch more high-intent leads earlier.",
+        "variants": [
+          "1",
+          "2",
+          "3"
+        ],
+        "metric": "alerted_hot_leads",
+        "signal": 0
+      }
+    ],
+    "next_best_actions": [
+      {
+        "priority": 2,
+        "action": "Deduplicate lead sources",
+        "reason": "Duplicate contacts and domains reduce campaign quality.",
+        "owner": "data_ops"
+      },
+      {
+        "priority": 3,
+        "action": "Review experiment subject_line_a_b_c",
+        "reason": "Short, benchmark-driven subject lines increase reply rate.",
+        "owner": "growth"
+      }
+    ],
+    "product_backlog": [
+      {
+        "epic": "telemetry_bus",
+        "priority": 1,
+        "why": "Need one canonical event log for product, outreach, and outcomes.",
+        "next_step": "Create event schema with source, entity, action, outcome, and persona."
+      },
+      {
+        "epic": "outcome_attribution",
+        "priority": 1,
+        "why": "We need to know which signal or content drives meetings and closed-won deals.",
+        "next_step": "Link content_id -> lead_id -> meeting -> proposal -> win."
+      },
+      {
+        "epic": "customer_problem_memory",
+        "priority": 1,
+        "why": "Recurring pains should be stored as reusable product intelligence.",
+        "next_step": "Convert support pain phrases into normalized problem clusters."
+      },
+      {
+        "epic": "next_best_action_engine",
+        "priority": 1,
+        "why": "The system should tell operators what to do next for each lead or customer.",
+        "next_step": "Rank actions by urgency, intent, stage, and expected value."
+      },
+      {
+        "epic": "experiment_registry",
+        "priority": 2,
+        "why": "Prompt, subject, and follow-up variants need measurable versioning.",
+        "next_step": "Track variant, metric, winner, and rollback notes."
+      },
+      {
+        "epic": "feature_flags_and_rollout",
+        "priority": 2,
+        "why": "New product ideas should ship behind flags and small rollouts.",
+        "next_step": "Add per-tenant or per-persona rollout controls."
+      },
+      {
+        "epic": "support_intelligence",
+        "priority": 2,
+        "why": "Objections are product roadmap data.",
+        "next_step": "Cluster objections by pricing, UX, integration, and trust."
+      },
+      {
+        "epic": "data_quality_guard",
+        "priority": 2,
+        "why": "Duplicate, invalid, and incomplete rows reduce automation quality.",
+        "next_step": "Automate dedupe, missing-field scoring, and suppression hygiene."
+      }
+    ]
+  },
+  "telemetry": {
+    "generated_at": "2026-12-24T17:54:46.227775+00:00",
+    "file_states": {
+      "leads_ready": {
+        "exists": true,
+        "rows": 0,
+        "updated_at": "2026-12-24T17:54:45.877594+00:00"
+      },
+      "matches_ready": {
+        "exists": true,
+        "rows": 0,
+        "updated_at": "2026-12-24T17:54:45.955203+00:00"
+      },
+      "candidates_review": {
+        "exists": true,
+        "rows": 42,
+        "updated_at": "2026-12-24T17:51:17.978108+00:00"
+      },
+      "velrix_pipeline": {
+        "exists": true,
+        "rows": 2,
+        "updated_at": "2026-12-24T17:50:37.086911+00:00"
+      },
+      "alerted_hot_leads": {
+        "exists": true,
+        "rows": 0,
+        "updated_at": "2026-12-24T17:51:17.931319+00:00"
+      }
+    },
+    "row_counts": {
+      "leads": 0,
+      "matches": 0,
+      "candidates": 42,
+      "pipeline": 2
+    },
+    "event_counts": {
+      "candidate_record": 42,
+      "pipeline_record": 2,
+      "evidence_snapshot": 4,
+      "outbox_email": 11
+    },
+    "stage_counts": {
+      "LOW_VERIFY_REQUIRED": 42,
+      "READY_TO_SEND": 2,
+      "evidence": 4,
+      "queued": 11
+    },
+    "outcome_counts": {
+      "ROLE_PATTERN_HEURISTIC": 42,
+      "JOB POSTING": 1,
+      "EXPANSION": 1,
+      "snapshot": 4,
+      "draft": 11
+    },
+    "source_counts": {
+      "candidates_review.csv": 42,
+      "velrix_pipeline.csv": 2,
+      "evidence_exports/velrix_evidence_20261224_1754.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2217.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2216.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2214.json": 1,
+      "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml": 1,
+      "outbox_eml/26_Quoprod_contact_quoprod.com.eml": 1,
+      "outbox_eml/23_Auto-tehnika_info_auto-tehnika.com.eml": 1,
+      "outbox_eml/22_Fredriksons_information_fredriksons.se.eml": 1,
+      "outbox_eml/21_Cncmanufacturing_info_cncmanufacturing.se.eml": 1,
+      "outbox_eml/19_Hestrateknik_info_hestrateknik.se.eml": 1,
+      "outbox_eml/15_Industrialconnected_info_industrialconnected.com.eml": 1,
+      "outbox_eml/14_Claro_peter_claro.co.uk.eml": 1,
+      "outbox_eml/13_Cwmengineering_info_cwmengineering.co.uk.eml": 1,
+      "outbox_eml/08_Icdrachten_info_icdrachten.nl.eml": 1,
+      "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml": 1
+    },
+    "top_companies": [
+      {
+        "company": "En",
+        "count": 6
+      },
+      {
+        "company": "Xflcnc",
+        "count": 6
+      },
+      {
+        "company": "Derod",
+        "count": 6
+      },
+      {
+        "company": "Spe",
+        "count": 6
+      },
+      {
+        "company": "Cnc-machine",
+        "count": 6
+      },
+      {
+        "company": "Press",
+        "count": 6
+      },
+      {
+        "company": "Gf",
+        "count": 6
+      },
+      {
+        "company": "Bavaria Precision GmbH",
+        "count": 1
+      },
+      {
+        "company": "Nordic Electronics BV",
+        "count": 1
+      }
+    ],
+    "top_domains": [
+      {
+        "domain": "hb3dp.com",
+        "count": 6
+      },
+      {
+        "domain": "xflcnc.com",
+        "count": 6
+      },
+      {
+        "domain": "derod.co.uk",
+        "count": 6
+      },
+      {
+        "domain": "spe.co.uk",
+        "count": 6
+      },
+      {
+        "domain": "cnc-machine.fr",
+        "count": 6
+      },
+      {
+        "domain": "press.siemens.com",
+        "count": 6
+      },
+      {
+        "domain": "gf.com",
+        "count": 6
+      },
+      {
+        "domain": "example-bavaria.de",
+        "count": 1
+      },
+      {
+        "domain": "example-nordic.nl",
+        "count": 1
+      }
+    ],
+    "lead_signal_counts": {},
+    "latest_by_identity": [
+      {
+        "event_id": "candidate_record:info@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226506+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226532+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226543+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226553+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226562+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@hb3dp.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226571+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@hb3dp.com",
+        "company": "En",
+        "domain": "hb3dp.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@hb3dp.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226580+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226588+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226597+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226606+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226616+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@xflcnc.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226625+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@xflcnc.com",
+        "company": "Xflcnc",
+        "domain": "xflcnc.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@xflcnc.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226634+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226643+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226651+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226660+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226671+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@derod.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226680+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@derod.co.uk",
+        "company": "Derod",
+        "domain": "derod.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@derod.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226691+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226714+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226725+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226734+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226742+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@spe.co.uk:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226751+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@spe.co.uk",
+        "company": "Spe",
+        "domain": "spe.co.uk",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@spe.co.uk",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226760+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226769+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226779+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226789+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226797+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@cnc-machine.fr:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226806+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@cnc-machine.fr",
+        "company": "Cnc-machine",
+        "domain": "cnc-machine.fr",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@cnc-machine.fr",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226815+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226824+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226833+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226843+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226854+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@press.siemens.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226863+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@press.siemens.com",
+        "company": "Press",
+        "domain": "press.siemens.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@press.siemens.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:info@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226872+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "info@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "info@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:contact@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226880+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "contact@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "contact@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:sales@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226891+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "sales@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "sales@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:engineering@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226899+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "engineering@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "engineering@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:rfq@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226908+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "rfq@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "rfq@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "candidate_record:procurement@gf.com:LOW_VERIFY_REQUIRED:ROLE_PATTERN_HEURISTIC",
+        "timestamp": "2026-12-24T17:54:46.226917+00:00",
+        "event_type": "candidate_record",
+        "source_file": "candidates_review.csv",
+        "entity_id": "procurement@gf.com",
+        "company": "Gf",
+        "domain": "gf.com",
+        "stage": "LOW_VERIFY_REQUIRED",
+        "outcome": "ROLE_PATTERN_HEURISTIC",
+        "metadata": {
+          "candidate_email": "procurement@gf.com",
+          "discovered_at": "2026-12-24 17:51"
+        }
+      },
+      {
+        "event_id": "pipeline_record:procurement@example-bavaria.de:READY_TO_SEND:JOB POSTING",
+        "timestamp": "2026-12-24T17:54:46.226986+00:00",
+        "event_type": "pipeline_record",
+        "source_file": "velrix_pipeline.csv",
+        "entity_id": "procurement@example-bavaria.de",
+        "company": "Bavaria Precision GmbH",
+        "domain": "example-bavaria.de",
+        "stage": "READY_TO_SEND",
+        "outcome": "JOB POSTING",
+        "metadata": {
+          "email_subject": "ISO 9001 CNC / PCB benchmark — re: Bavaria Precision GmbH",
+          "email_length": 953,
+          "date_added": "2026-12-23 21:45"
+        }
+      },
+      {
+        "event_id": "pipeline_record:sourcing@example-nordic.nl:READY_TO_SEND:EXPANSION",
+        "timestamp": "2026-12-24T17:54:46.227040+00:00",
+        "event_type": "pipeline_record",
+        "source_file": "velrix_pipeline.csv",
+        "entity_id": "sourcing@example-nordic.nl",
+        "company": "Nordic Electronics BV",
+        "domain": "example-nordic.nl",
+        "stage": "READY_TO_SEND",
+        "outcome": "EXPANSION",
+        "metadata": {
+          "email_subject": "ISO 9001 CNC / PCB benchmark — re: Nordic Electronics BV",
+          "email_length": 953,
+          "date_added": "2026-12-23 21:45"
+        }
+      },
+      {
+        "event_id": "evidence_snapshot:velrix_evidence_20261224_1754:evidence:snapshot",
+        "timestamp": "2026-12-24T17:54:46.227364+00:00",
+        "event_type": "evidence_snapshot",
+        "source_file": "evidence_exports/velrix_evidence_20261224_1754.json",
+        "entity_id": "velrix_evidence_20261224_1754",
+        "company": "",
+        "domain": "",
+        "stage": "evidence",
+        "outcome": "snapshot",
+        "metadata": {
+          "generated_at": "2026-12-24T17:54:46",
+          "total_records": 0,
+          "status_counts": {},
+          "follow_up_stage_counts": {},
+          "outbox_eml_count": 11,
+          "outbox_followup_eml_count": 0
+        }
+      },
+      {
+        "event_id": "evidence_snapshot:velrix_evidence_20261223_2217:evidence:snapshot",
+        "timestamp": "2026-12-24T17:54:46.227396+00:00",
+        "event_type": "evidence_snapshot",
+        "source_file": "evidence_exports/velrix_evidence_20261223_2217.json",
+        "entity_id": "velrix_evidence_20261223_2217",
+        "company": "",
+        "domain": "",
+        "stage": "evidence",
+        "outcome": "snapshot",
+        "metadata": {
+          "generated_at": "2026-12-23T22:17:00",
+          "total_records": 29,
+          "status_counts": {
+            "SENT": 1,
+            "READY_TO_SEND": 12,
+            "NEEDS_MANUAL_LOOKUP": 7,
+            "FILTERED_NOISE": 9
+          },
+          "follow_up_stage_counts": {
+            "0": 29
+          },
+          "outbox_eml_count": 11,
+          "outbox_followup_eml_count": 0
+        }
+      },
+      {
+        "event_id": "evidence_snapshot:velrix_evidence_20261223_2216:evidence:snapshot",
+        "timestamp": "2026-12-24T17:54:46.227420+00:00",
+        "event_type": "evidence_snapshot",
+        "source_file": "evidence_exports/velrix_evidence_20261223_2216.json",
+        "entity_id": "velrix_evidence_20261223_2216",
+        "company": "",
+        "domain": "",
+        "stage": "evidence",
+        "outcome": "snapshot",
+        "metadata": {
+          "generated_at": "2026-12-23T22:16:02",
+          "total_records": 29,
+          "status_counts": {
+            "SENT": 1,
+            "READY_TO_SEND": 12,
+            "NEEDS_MANUAL_LOOKUP": 7,
+            "FILTERED_NOISE": 9
+          },
+          "follow_up_stage_counts": {
+            "0": 29
+          },
+          "outbox_eml_count": 12,
+          "outbox_followup_eml_count": 0
+        }
+      },
+      {
+        "event_id": "evidence_snapshot:velrix_evidence_20261223_2214:evidence:snapshot",
+        "timestamp": "2026-12-24T17:54:46.227441+00:00",
+        "event_type": "evidence_snapshot",
+        "source_file": "evidence_exports/velrix_evidence_20261223_2214.json",
+        "entity_id": "velrix_evidence_20261223_2214",
+        "company": "",
+        "domain": "",
+        "stage": "evidence",
+        "outcome": "snapshot",
+        "metadata": {
+          "generated_at": "2026-12-23T22:14:48",
+          "total_records": 29,
+          "status_counts": {
+            "SENT": 1,
+            "READY_TO_SEND": 12,
+            "NEEDS_MANUAL_LOOKUP": 7,
+            "FILTERED_NOISE": 9
+          },
+          "follow_up_stage_counts": {
+            "0": 29
+          },
+          "outbox_eml_count": 12,
+          "outbox_followup_eml_count": 0
+        }
+      },
+      {
+        "event_id": "outbox_email:27_Precisionindparts_admin_precisionindparts.com:queued:draft",
+        "timestamp": "2026-12-24T17:54:46.227606+00:00",
+        "event_type": "outbox_email",
+        "source_file": "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml",
+        "entity_id": "27_Precisionindparts_admin_precisionindparts.com",
+        "company": "",
+        "domain": "",
+        "stage": "queued",
+        "outcome": "draft",
+        "metadata": {
+          "file_size": 1311
+        }
+      },
+      {
+        "event_id": "outbox_email:26_Quoprod_contact_quoprod.com:queued:draft",
+        "timestamp": "2026-12-24T17:54:46.227613+00:00",
+        "event_type": "outbox_email",
+        "source_file": "outbox_eml/26_Quoprod_contact_quoprod.com.eml",
+        "entity_id": "26_Quoprod_contact_quoprod.com",
+        "company": "",
+        "domain": "",
+        "stage": "queued",
+        "outcome": "draft",
+        "metadata": {
+          "file_size": 1343
+        }
+      }
+    ],
+    "summary": {
+      "total_events": 59,
+      "unique_entities": 59,
+      "hot_events": 0,
+      "manual_lookup_needed": 0
+    }
+  },
+  "telemetry_event_counts": {
+    "candidate_record": 42,
+    "pipeline_record": 2,
+    "evidence_snapshot": 4,
+    "outbox_email": 11
+  },
+  "telemetry_source_counts": {
+    "candidates_review.csv": 42,
+    "velrix_pipeline.csv": 2,
+    "evidence_exports/velrix_evidence_20261224_1754.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2217.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2216.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2214.json": 1,
+    "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml": 1,
+    "outbox_eml/26_Quoprod_contact_quoprod.com.eml": 1,
+    "outbox_eml/23_Auto-tehnika_info_auto-tehnika.com.eml": 1,
+    "outbox_eml/22_Fredriksons_information_fredriksons.se.eml": 1,
+    "outbox_eml/21_Cncmanufacturing_info_cncmanufacturing.se.eml": 1,
+    "outbox_eml/19_Hestrateknik_info_hestrateknik.se.eml": 1,
+    "outbox_eml/15_Industrialconnected_info_industrialconnected.com.eml": 1,
+    "outbox_eml/14_Claro_peter_claro.co.uk.eml": 1,
+    "outbox_eml/13_Cwmengineering_info_cwmengineering.co.uk.eml": 1,
+    "outbox_eml/08_Icdrachten_info_icdrachten.nl.eml": 1,
+    "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml": 1
+  },
+  "attribution": {
+    "generated_at": "2026-12-24T17:54:46.262901+00:00",
+    "funnel": {
+      "lead_rows": 0,
+      "matches_rows": 0,
+      "candidate_rows": 42,
+      "pipeline_rows": 2,
+      "sent": 0,
+      "hot_rfq": 0,
+      "replied": 0,
+      "opt_out": 0,
+      "bounced": 0
+    },
+    "by_signal": [],
+    "by_persona": [],
+    "by_country": [],
+    "by_domain": [],
+    "by_company": [],
+    "recommendations": [
+      "Continue gathering signal; current volume is too small for strong attribution."
+    ]
+  },
+  "learnings": {
+    "generated_at": "2026-12-24T17:54:46.262884+00:00",
+    "funnel": {
+      "lead_rows": 0,
+      "matches_rows": 0,
+      "candidate_rows": 42,
+      "pipeline_rows": 2,
+      "sent": 0,
+      "hot_rfq": 0,
+      "replied": 0,
+      "opt_out": 0,
+      "bounced": 0
+    },
+    "best_performers": {
+      "signals": [],
+      "personas": [],
+      "countries": [],
+      "domains": [],
+      "companies": []
+    },
+    "recommendations": [
+      "Continue gathering signal; current volume is too small for strong attribution."
+    ],
+    "telemetry_summary": {
+      "total_events": 59,
+      "unique_entities": 59,
+      "hot_events": 0,
+      "manual_lookup_needed": 0
+    },
+    "top_sources": {
+      "candidates_review.csv": 42,
+      "velrix_pipeline.csv": 2,
+      "evidence_exports/velrix_evidence_20261224_1754.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2217.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2216.json": 1,
+      "evidence_exports/velrix_evidence_20261223_2214.json": 1,
+      "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml": 1,
+      "outbox_eml/26_Quoprod_contact_quoprod.com.eml": 1,
+      "outbox_eml/23_Auto-tehnika_info_auto-tehnika.com.eml": 1,
+      "outbox_eml/22_Fredriksons_information_fredriksons.se.eml": 1,
+      "outbox_eml/21_Cncmanufacturing_info_cncmanufacturing.se.eml": 1,
+      "outbox_eml/19_Hestrateknik_info_hestrateknik.se.eml": 1,
+      "outbox_eml/15_Industrialconnected_info_industrialconnected.com.eml": 1,
+      "outbox_eml/14_Claro_peter_claro.co.uk.eml": 1,
+      "outbox_eml/13_Cwmengineering_info_cwmengineering.co.uk.eml": 1,
+      "outbox_eml/08_Icdrachten_info_icdrachten.nl.eml": 1,
+      "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml": 1
+    },
+    "top_stage_counts": {
+      "LOW_VERIFY_REQUIRED": 42,
+      "READY_TO_SEND": 2,
+      "evidence": 4,
+      "queued": 11
+    }
+  },
+  "revenue_momentum": {
+    "generated_at": "2026-12-24T17:54:46.262896+00:00",
+    "weighted_health_score": 0,
+    "signal_leadership": [],
+    "top_recommendations": [
+      "Continue gathering signal; current volume is too small for strong attribution."
+    ]
+  },
+  "feature_flags": {
+    "ENABLE_TELEMETRY_BUS": true,
+    "ENABLE_PRODUCT_MEMORY": true,
+    "ENABLE_EXPERIMENTS": false,
+    "ENABLE_NEXT_BEST_ACTIONS": true,
+    "ENABLE_SUPPORT_INTELLIGENCE": {},
+    "ENABLE_DATA_HEALTH_GUARD": true,
+    "ENABLE_DEDUPLICATION": true,
+    "ENABLE_HOT_LEAD_PRIORITY": false,
+    "ENABLE_MANUAL_LOOKUP_ASSIST": false,
+    "ENABLE_FOLLOWUP_ACCELERATION": false,
+    "ENABLE_HUMAN_REVIEW": false
+  },
+  "experiments": [
+    {
+      "id": "subject_line_a_b_c",
+      "status": "active",
+      "hypothesis": "Short, benchmark-driven subject lines increase reply rate.",
+      "variants": [
+        "benchmark-first",
+        "pain-first",
+        "social-proof-first"
+      ],
+      "metric": "reply_rate",
+      "signal": 1.0
+    },
+    {
+      "id": "followup_speed",
+      "status": "active",
+      "hypothesis": "Earlier follow-ups lift hot RFQ conversion.",
+      "variants": [
+        "24h",
+        "48h",
+        "72h"
+      ],
+      "metric": "hot_rfq_share",
+      "signal": 0.0
+    },
+    {
+      "id": "manual_lookup_prefixes",
+      "status": "active",
+      "hypothesis": "Better role-prefix guesses improve manual lookup yield.",
+      "variants": [
+        "info",
+        "contact",
+        "sales",
+        "engineering",
+        "rfq",
+        "procurement",
+        "hello",
+        "office"
+      ],
+      "metric": "exact_domain_match_rate",
+      "signal": 0.0
+    },
+    {
+      "id": "brief_format",
+      "status": "active",
+      "hypothesis": "A compact brief with top actions increases operator response speed.",
+      "variants": [
+        "compact",
+        "dense",
+        "executive"
+      ],
+      "metric": "time_to_action",
+      "signal": 1.0
+    },
+    {
+      "id": "hot_lead_alert_threshold",
+      "status": "active",
+      "hypothesis": "Lower alert thresholds catch more high-intent leads earlier.",
+      "variants": [
+        "1",
+        "2",
+        "3"
+      ],
+      "metric": "alerted_hot_leads",
+      "signal": 0
+    }
+  ],
+  "backlog": [
+    {
+      "epic": "telemetry_bus",
+      "priority": 1,
+      "why": "Need one canonical event log for product, outreach, and outcomes.",
+      "next_step": "Create event schema with source, entity, action, outcome, and persona."
+    },
+    {
+      "epic": "outcome_attribution",
+      "priority": 1,
+      "why": "We need to know which signal or content drives meetings and closed-won deals.",
+      "next_step": "Link content_id -> lead_id -> meeting -> proposal -> win."
+    },
+    {
+      "epic": "customer_problem_memory",
+      "priority": 1,
+      "why": "Recurring pains should be stored as reusable product intelligence.",
+      "next_step": "Convert support pain phrases into normalized problem clusters."
+    },
+    {
+      "epic": "next_best_action_engine",
+      "priority": 1,
+      "why": "The system should tell operators what to do next for each lead or customer.",
+      "next_step": "Rank actions by urgency, intent, stage, and expected value."
+    },
+    {
+      "epic": "experiment_registry",
+      "priority": 2,
+      "why": "Prompt, subject, and follow-up variants need measurable versioning.",
+      "next_step": "Track variant, metric, winner, and rollback notes."
+    },
+    {
+      "epic": "feature_flags_and_rollout",
+      "priority": 2,
+      "why": "New product ideas should ship behind flags and small rollouts.",
+      "next_step": "Add per-tenant or per-persona rollout controls."
+    },
+    {
+      "epic": "support_intelligence",
+      "priority": 2,
+      "why": "Objections are product roadmap data.",
+      "next_step": "Cluster objections by pricing, UX, integration, and trust."
+    },
+    {
+      "epic": "data_quality_guard",
+      "priority": 2,
+      "why": "Duplicate, invalid, and incomplete rows reduce automation quality.",
+      "next_step": "Automate dedupe, missing-field scoring, and suppression hygiene."
+    },
+    {
+      "epic": "knowledge_graph",
+      "priority": 3,
+      "why": "Entity relationships will let Velrix infer patterns across people, companies, and pains.",
+      "next_step": "Model company-person-problem-content-touchpoint relationships."
+    }
+  ],
+  "next_actions": [
+    {
+      "priority": 2,
+      "action": "Deduplicate lead sources",
+      "reason": "Duplicate contacts and domains reduce campaign quality.",
+      "owner": "data_ops"
+    },
+    {
+      "priority": 3,
+      "action": "Review experiment subject_line_a_b_c",
+      "reason": "Short, benchmark-driven subject lines increase reply rate.",
+      "owner": "growth"
+    }
+  ],
+  "health": {
+    "files": {
+      "leads_ready": {
+        "path": "leads_ready.csv",
+        "exists": true,
+        "row_count": 0,
+        "updated_at": "2026-12-24T17:54:45.877594+00:00"
+      },
+      "matches_ready": {
+        "path": "matches_ready.csv",
+        "exists": true,
+        "row_count": 0,
+        "updated_at": "2026-12-24T17:54:45.955203+00:00"
+      },
+      "candidates_review": {
+        "path": "candidates_review.csv",
+        "exists": true,
+        "row_count": 42,
+        "updated_at": "2026-12-24T17:51:17.978108+00:00"
+      },
+      "velrix_pipeline": {
+        "path": "velrix_pipeline.csv",
+        "exists": true,
+        "row_count": 2,
+        "updated_at": "2026-12-24T17:50:37.086911+00:00"
+      },
+      "alerted_hot_leads": {
+        "path": "alerted_hot_leads.json",
+        "exists": true,
+        "row_count": 0,
+        "updated_at": "2026-12-24T17:51:17.931319+00:00"
+      }
+    },
+    "recent_evidence": [
+      "velrix_evidence_20261224_1754.json",
+      "velrix_evidence_20261223_2217.json",
+      "velrix_evidence_20261223_2216.json"
+    ],
+    "has_data": true,
+    "summary_status": {
+      "total_leads": 0,
+      "sent": 0,
+      "hot_rfq": 0
+    }
+  },
+  "support": {
+    "reply_status": {},
+    "send_status": {},
+    "follow_up_stage": {},
+    "signal_types": [],
+    "recurring_pains": []
+  },
+  "cleanup": {
+    "generated_at": "2026-12-24T17:54:46.188803+00:00",
+    "dedupe_needed": true,
+    "missing_email_rows": 0,
+    "suppression_count": 1,
+    "manual_lookup_rows": 0,
+    "recommended_actions": [
+      "dedupe_email_and_domain_records",
+      "refresh_suppression_list",
+      "enrich_manual_lookup_records"
+    ]
+  },
+  "summary": {
+    "active_flags": 5,
+    "experiment_count": 5,
+    "backlog_count": 9,
+    "next_action_count": 2,
+    "telemetry_event_total": 59
+  }
+}

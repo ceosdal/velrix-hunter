@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-24T17:54:46.262901+00:00",
+  "funnel": {
+    "lead_rows": 0,
+    "matches_rows": 0,
+    "candidate_rows": 42,
+    "pipeline_rows": 2,
+    "sent": 0,
+    "hot_rfq": 0,
+    "replied": 0,
+    "opt_out": 0,
+    "bounced": 0
+  },
+  "by_signal": [],
+  "by_persona": [],
+  "by_country": [],
+  "by_domain": [],
+  "by_company": [],
+  "recommendations": [
+    "Continue gathering signal; current volume is too small for strong attribution."
+  ]
+}

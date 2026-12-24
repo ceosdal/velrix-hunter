@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-24T17:54:46.262884+00:00",
+  "funnel": {
+    "lead_rows": 0,
+    "matches_rows": 0,
+    "candidate_rows": 42,
+    "pipeline_rows": 2,
+    "sent": 0,
+    "hot_rfq": 0,
+    "replied": 0,
+    "opt_out": 0,
+    "bounced": 0
+  },
+  "best_performers": {
+    "signals": [],
+    "personas": [],
+    "countries": [],
+    "domains": [],
+    "companies": []
+  },
+  "recommendations": [
+    "Continue gathering signal; current volume is too small for strong attribution."
+  ],
+  "telemetry_summary": {
+    "total_events": 59,
+    "unique_entities": 59,
+    "hot_events": 0,
+    "manual_lookup_needed": 0
+  },
+  "top_sources": {
+    "candidates_review.csv": 42,
+    "velrix_pipeline.csv": 2,
+    "evidence_exports/velrix_evidence_20261224_1754.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2217.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2216.json": 1,
+    "evidence_exports/velrix_evidence_20261223_2214.json": 1,
+    "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml": 1,
+    "outbox_eml/26_Quoprod_contact_quoprod.com.eml": 1,
+    "outbox_eml/23_Auto-tehnika_info_auto-tehnika.com.eml": 1,
+    "outbox_eml/22_Fredriksons_information_fredriksons.se.eml": 1,
+    "outbox_eml/21_Cncmanufacturing_info_cncmanufacturing.se.eml": 1,
+    "outbox_eml/19_Hestrateknik_info_hestrateknik.se.eml": 1,
+    "outbox_eml/15_Industrialconnected_info_industrialconnected.com.eml": 1,
+    "outbox_eml/14_Claro_peter_claro.co.uk.eml": 1,
+    "outbox_eml/13_Cwmengineering_info_cwmengineering.co.uk.eml": 1,
+    "outbox_eml/08_Icdrachten_info_icdrachten.nl.eml": 1,
+    "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml": 1
+  },
+  "top_stage_counts": {
+    "LOW_VERIFY_REQUIRED": 42,
+    "READY_TO_SEND": 2,
+    "evidence": 4,
+    "queued": 11
+  }
+}

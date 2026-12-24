@@ -1,0 +1,14 @@
+[
+  {
+    "priority": 2,
+    "action": "Deduplicate lead sources",
+    "reason": "Duplicate contacts and domains reduce campaign quality.",
+    "owner": "data_ops"
+  },
+  {
+    "priority": 3,
+    "action": "Review experiment subject_line_a_b_c",
+    "reason": "Short, benchmark-driven subject lines increase reply rate.",
+    "owner": "growth"
+  }
+]

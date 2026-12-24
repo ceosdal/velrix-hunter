@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-24T17:51:00.127164+00:00",
+  "seed_terms": [
+    "cnc",
+    "https",
+    "com",
+    "iso",
+    "velrix",
+    "machining",
+    "benchmark",
+    "sourcing",
+    "pcb",
+    "manufacturing",
+    "germany",
+    "kocaeli",
+    "capacity",
+    "news",
+    "signal",
+    "audited",
+    "initial",
+    "reply"
+  ],
+  "top_terms": [
+    {
+      "term": "cnc",
+      "count": 358
+    },
+    {
+      "term": "https",
+      "count": 343
+    },
+    {
+      "term": "com",
+      "count": 301
+    },
+    {
+      "term": "iso",
+      "count": 269
+    },
+    {
+      "term": "velrix",
+      "count": 256
+    },
+    {
+      "term": "machining",
+      "count": 184
+    },
+    {
+      "term": "benchmark",
+      "count": 180
+    },
+    {
+      "term": "sourcing",
+      "count": 177
+    },
+    {
+      "term": "pcb",
+      "count": 175
+    },
+    {
+      "term": "manufacturing",
+      "count": 159
+    },
+    {
+      "term": "germany",
+      "count": 149
+    },
+    {
+      "term": "kocaeli",
+      "count": 146
+    },
+    {
+      "term": "capacity",
+      "count": 134
+    },
+    {
+      "term": "news",
+      "count": 133
+    },
+    {
+      "term": "signal",
+      "count": 120
+    },
+    {
+      "term": "audited",
+      "count": 116
+    },
+    {
+      "term": "initial",
+      "count": 116
+    },
+    {
+      "term": "reply",
+      "count": 116
+    },
+    {
+      "term": "supplier",
+      "count": 114
+    },
+    {
+      "term": "articles",
+      "count": 110
+    }
+  ],
+  "top_source_candidates": [
+    {
+      "domain": "news.google.com",
+      "count": 138,
+      "max_score": 60,
+      "topic": "com",
+      "example_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUVfRlF2eWZKdkg1ZUdaWGxFR1lZMWx4SnI1TkNOLWNCdTROd1ZPYmM4aVNYSFJfWm1acXRXS2hBUnZPeTg0UTJ0NkhEN3MxUDBiUEJRZXFmWkFfY2VPM0U2WXAwcHYwYmhNTkhNVjUtY0Y3ZUFTVlBrTGNuQ2k0U1ZqSFpOekxyTzYwNEl3T2g5aUZ1Yi1BejhwczZJdF80XzRzektSVmVuT3Rja0cwZ0ZFSU82b0dmWjhJSTVRcHZLby15blE?oc=5"
+    },
+    {
+      "domain": "github.com",
+      "count": 8,
+      "max_score": 53,
+      "topic": "com",
+      "example_url": "https://github.com/solenopsys/converged"
+    },
+    {
+      "domain": "nytimes.com",
+      "count": 2,
+      "max_score": 37,
+      "topic": "com",
+      "example_url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html"
+    },
+    {
+      "domain": "elimkeys.com",
+      "count": 1,
+      "max_score": 27,
+      "topic": "cnc",
+      "example_url": "https://www.elimkeys.com/"
+    },
+    {
+      "domain": "compassrouter.com",
+      "count": 1,
+      "max_score": 27,
+      "topic": "cnc",
+      "example_url": "https://www.compassrouter.com"
+    },
+    {
+      "domain": "build.link",
+      "count": 1,
+      "max_score": 27,
+      "topic": "cnc",
+      "example_url": "https://build.link/"
+    },
+    {
+      "domain": "getubo.com",
+      "count": 1,
+      "max_score": 9,
+      "topic": "cnc",
+      "example_url": "https://www.getubo.com/post/stylish-customizable-aluminum-enclosure-for-nvidia-jetson-nano"
+    },
+    {
+      "domain": "boingboing.net",
+      "count": 1,
+      "max_score": 27,
+      "topic": "cnc",
+      "example_url": "http://boingboing.net/2014/01/06/high-end-cnc-machines-cant-b.html"
+    },
+    {
+      "domain": "stylus.dev",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://stylus.dev/"
+    },
+    {
+      "domain": "causality-lab.vercel.app",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://causality-lab.vercel.app/"
+    },
+    {
+      "domain": "turkishminute.com",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://www.turkishminute.com/2026/12/23/turkey-to-require-adults-to-verify-age-on-social-media-under-child-protection-rules/"
+    },
+    {
+      "domain": "siddhantkhare.com",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+    },
+    {
+      "domain": "youtrack.jetbrains.com",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin"
+    },
+    {
+      "domain": "kffhealthnews.org",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/"
+    },
+    {
+      "domain": "woodworkingspareparts.com",
+      "count": 1,
+      "max_score": 45,
+      "topic": "https",
+      "example_url": "https://www.woodworkingspareparts.com/"
+    },
+    {
+      "domain": "viborc.com",
+      "count": 1,
+      "max_score": 13,
+      "topic": "https",
+      "example_url": "https://viborc.com/croatia-krk-lng-terminal/"
+    },
+    {
+      "domain": "news.artnet.com",
+      "count": 1,
+      "max_score": 13,
+      "topic": "https",
+      "example_url": "https://news.artnet.com/artnet-bulletin/leonardo-last-supper-tickets-dec-16-2850073"
+    },
+    {
+      "domain": "detroitnews.com",
+      "count": 1,
+      "max_score": 13,
+      "topic": "https",
+      "example_url": "https://www.detroitnews.com/story/business/autos/chrysler/2026/12/16/stellantis-delays-some-payments-to-suppliers/93262897007/?taid=6b22f27437a46f0001487fa3&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+    },
+    {
+      "domain": "bmjopen.bmj.com",
+      "count": 1,
+      "max_score": 9,
+      "topic": "https",
+      "example_url": "https://bmjopen.bmj.com/content/2/1/e000653"
+    },
+    {
+      "domain": "securitylab.amnesty.org",
+      "count": 1,
+      "max_score": 27,
+      "topic": "https",
+      "example_url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+    },
+    {
+      "domain": "theguardian.com",
+      "count": 1,
+      "max_score": 9,
+      "topic": "https",
+      "example_url": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis"
+    },
+    {
+      "domain": "messynessychic.com",
+      "count": 1,
+      "max_score": 13,
+      "topic": "https",
+      "example_url": "https://www.messynessychic.com/2021/07/08/the-secret-world-of-ghost-shift-midnight-manufacturing/"
+    },
+    {
+      "domain": "manufacturing.net",
+      "count": 1,
+      "max_score": 9,
+      "topic": "https",
+      "example_url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks"
+    },
+    {
+      "domain": "wired.com",
+      "count": 1,
+      "max_score": 9,
+      "topic": "https",
+      "example_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+    },
+    {
+      "domain": "elixicad.realised.io",
+      "count": 1,
+      "max_score": 9,
+      "topic": "https",
+      "example_url": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly"
+    }
+  ],
+  "item_count": 207,
+  "query_count": 18,
+  "corpus_sample_count": 246
+}

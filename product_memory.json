@@ -1,0 +1,144 @@
+{
+  "updated_at": "2026-12-24T17:54:46.188803+00:00",
+  "product_name": "Velrix Hunter",
+  "current_focus": {
+    "dominant_signal": "UNKNOWN",
+    "dominant_country": "UNKNOWN",
+    "dominant_company": "UNKNOWN",
+    "hot_rfq": 0,
+    "manual_lookup_queue": 0
+  },
+  "recurring_problems": [],
+  "recommended_direction": "Continue collecting signal and testing message variants",
+  "experiments": [
+    {
+      "id": "subject_line_a_b_c",
+      "status": "active",
+      "hypothesis": "Short, benchmark-driven subject lines increase reply rate.",
+      "variants": [
+        "benchmark-first",
+        "pain-first",
+        "social-proof-first"
+      ],
+      "metric": "reply_rate",
+      "signal": 1.0
+    },
+    {
+      "id": "followup_speed",
+      "status": "active",
+      "hypothesis": "Earlier follow-ups lift hot RFQ conversion.",
+      "variants": [
+        "24h",
+        "48h",
+        "72h"
+      ],
+      "metric": "hot_rfq_share",
+      "signal": 0.0
+    },
+    {
+      "id": "manual_lookup_prefixes",
+      "status": "active",
+      "hypothesis": "Better role-prefix guesses improve manual lookup yield.",
+      "variants": [
+        "info",
+        "contact",
+        "sales",
+        "engineering",
+        "rfq",
+        "procurement",
+        "hello",
+        "office"
+      ],
+      "metric": "exact_domain_match_rate",
+      "signal": 0.0
+    },
+    {
+      "id": "brief_format",
+      "status": "active",
+      "hypothesis": "A compact brief with top actions increases operator response speed.",
+      "variants": [
+        "compact",
+        "dense",
+        "executive"
+      ],
+      "metric": "time_to_action",
+      "signal": 1.0
+    },
+    {
+      "id": "hot_lead_alert_threshold",
+      "status": "active",
+      "hypothesis": "Lower alert thresholds catch more high-intent leads earlier.",
+      "variants": [
+        "1",
+        "2",
+        "3"
+      ],
+      "metric": "alerted_hot_leads",
+      "signal": 0
+    }
+  ],
+  "next_best_actions": [
+    {
+      "priority": 2,
+      "action": "Deduplicate lead sources",
+      "reason": "Duplicate contacts and domains reduce campaign quality.",
+      "owner": "data_ops"
+    },
+    {
+      "priority": 3,
+      "action": "Review experiment subject_line_a_b_c",
+      "reason": "Short, benchmark-driven subject lines increase reply rate.",
+      "owner": "growth"
+    }
+  ],
+  "product_backlog": [
+    {
+      "epic": "telemetry_bus",
+      "priority": 1,
+      "why": "Need one canonical event log for product, outreach, and outcomes.",
+      "next_step": "Create event schema with source, entity, action, outcome, and persona."
+    },
+    {
+      "epic": "outcome_attribution",
+      "priority": 1,
+      "why": "We need to know which signal or content drives meetings and closed-won deals.",
+      "next_step": "Link content_id -> lead_id -> meeting -> proposal -> win."
+    },
+    {
+      "epic": "customer_problem_memory",
+      "priority": 1,
+      "why": "Recurring pains should be stored as reusable product intelligence.",
+      "next_step": "Convert support pain phrases into normalized problem clusters."
+    },
+    {
+      "epic": "next_best_action_engine",
+      "priority": 1,
+      "why": "The system should tell operators what to do next for each lead or customer.",
+      "next_step": "Rank actions by urgency, intent, stage, and expected value."
+    },
+    {
+      "epic": "experiment_registry",
+      "priority": 2,
+      "why": "Prompt, subject, and follow-up variants need measurable versioning.",
+      "next_step": "Track variant, metric, winner, and rollback notes."
+    },
+    {
+      "epic": "feature_flags_and_rollout",
+      "priority": 2,
+      "why": "New product ideas should ship behind flags and small rollouts.",
+      "next_step": "Add per-tenant or per-persona rollout controls."
+    },
+    {
+      "epic": "support_intelligence",
+      "priority": 2,
+      "why": "Objections are product roadmap data.",
+      "next_step": "Cluster objections by pricing, UX, integration, and trust."
+    },
+    {
+      "epic": "data_quality_guard",
+      "priority": 2,
+      "why": "Duplicate, invalid, and incomplete rows reduce automation quality.",
+      "next_step": "Automate dedupe, missing-field scoring, and suppression hygiene."
+    }
+  ]
+}

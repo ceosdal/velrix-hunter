@@ -1,0 +1,56 @@
+[
+  {
+    "epic": "telemetry_bus",
+    "priority": 1,
+    "why": "Need one canonical event log for product, outreach, and outcomes.",
+    "next_step": "Create event schema with source, entity, action, outcome, and persona."
+  },
+  {
+    "epic": "outcome_attribution",
+    "priority": 1,
+    "why": "We need to know which signal or content drives meetings and closed-won deals.",
+    "next_step": "Link content_id -> lead_id -> meeting -> proposal -> win."
+  },
+  {
+    "epic": "customer_problem_memory",
+    "priority": 1,
+    "why": "Recurring pains should be stored as reusable product intelligence.",
+    "next_step": "Convert support pain phrases into normalized problem clusters."
+  },
+  {
+    "epic": "next_best_action_engine",
+    "priority": 1,
+    "why": "The system should tell operators what to do next for each lead or customer.",
+    "next_step": "Rank actions by urgency, intent, stage, and expected value."
+  },
+  {
+    "epic": "experiment_registry",
+    "priority": 2,
+    "why": "Prompt, subject, and follow-up variants need measurable versioning.",
+    "next_step": "Track variant, metric, winner, and rollback notes."
+  },
+  {
+    "epic": "feature_flags_and_rollout",
+    "priority": 2,
+    "why": "New product ideas should ship behind flags and small rollouts.",
+    "next_step": "Add per-tenant or per-persona rollout controls."
+  },
+  {
+    "epic": "support_intelligence",
+    "priority": 2,
+    "why": "Objections are product roadmap data.",
+    "next_step": "Cluster objections by pricing, UX, integration, and trust."
+  },
+  {
+    "epic": "data_quality_guard",
+    "priority": 2,
+    "why": "Duplicate, invalid, and incomplete rows reduce automation quality.",
+    "next_step": "Automate dedupe, missing-field scoring, and suppression hygiene."
+  },
+  {
+    "epic": "knowledge_graph",
+    "priority": 3,
+    "why": "Entity relationships will let Velrix infer patterns across people, companies, and pains.",
+    "next_step": "Model company-person-problem-content-touchpoint relationships."
+  }
+]

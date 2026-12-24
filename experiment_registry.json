@@ -1,0 +1,67 @@
+[
+  {
+    "id": "subject_line_a_b_c",
+    "status": "active",
+    "hypothesis": "Short, benchmark-driven subject lines increase reply rate.",
+    "variants": [
+      "benchmark-first",
+      "pain-first",
+      "social-proof-first"
+    ],
+    "metric": "reply_rate",
+    "signal": 1.0
+  },
+  {
+    "id": "followup_speed",
+    "status": "active",
+    "hypothesis": "Earlier follow-ups lift hot RFQ conversion.",
+    "variants": [
+      "24h",
+      "48h",
+      "72h"
+    ],
+    "metric": "hot_rfq_share",
+    "signal": 0.0
+  },
+  {
+    "id": "manual_lookup_prefixes",
+    "status": "active",
+    "hypothesis": "Better role-prefix guesses improve manual lookup yield.",
+    "variants": [
+      "info",
+      "contact",
+      "sales",
+      "engineering",
+      "rfq",
+      "procurement",
+      "hello",
+      "office"
+    ],
+    "metric": "exact_domain_match_rate",
+    "signal": 0.0
+  },
+  {
+    "id": "brief_format",
+    "status": "active",
+    "hypothesis": "A compact brief with top actions increases operator response speed.",
+    "variants": [
+      "compact",
+      "dense",
+      "executive"
+    ],
+    "metric": "time_to_action",
+    "signal": 1.0
+  },
+  {
+    "id": "hot_lead_alert_threshold",
+    "status": "active",
+    "hypothesis": "Lower alert thresholds catch more high-intent leads earlier.",
+    "variants": [
+      "1",
+      "2",
+      "3"
+    ],
+    "metric": "alerted_hot_leads",
+    "signal": 0
+  }
+]
