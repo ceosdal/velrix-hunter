@@ -2,6 +2,7 @@
 
 ## What runs automatically
 
+- `platform_self_dev_engine.py` refreshes `lead_queries.json` before expansion so the next cycle searches smarter
 - `lead_expander.py` grows `buyers.csv` and `suppliers.csv`
 - `orchestrator.py` runs the full 33-step pipeline
 - `health_watchdog.py` checks freshness, writes heartbeat files, and can alert on missing or stale outputs
@@ -40,6 +41,7 @@
 ## Local run
 
 ```bash
+python platform_self_dev_engine.py
 python lead_expander.py
 python orchestrator.py
 python health_watchdog.py
@@ -57,6 +59,11 @@ Or on Windows PowerShell:
 - `suppliers.csv`
 - `product_outputs/lead_pool.json`
 - `product_outputs/lead_expander_report.md`
+- `product_outputs/platform_self_dev_plan.json`
+- `product_outputs/platform_self_dev_backlog.csv`
+- `product_outputs/platform_self_dev_brief.md`
+- `product_outputs/platform_self_dev_patch_plan.md`
+- `product_outputs/platform_self_dev_changes.txt`
 - `product_outputs/velrix_autosend_log.csv`
 - `product_outputs/velrix_reply_loop_updates.csv`
 - `product_outputs/velrix_control_tower.json`
