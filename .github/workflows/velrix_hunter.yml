@@ -1,4 +1,4 @@
-﻿name: Velrix Hunter 7/24 Cloud Engine
+name: Velrix Hunter 7/24 Cloud Engine
 
 on:
   schedule:
@@ -9,19 +9,36 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: velrix-hunter
+  cancel-in-progress: true
+
 jobs:
   run-hunter:
     runs-on: ubuntu-latest
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Python 3.12 kur
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: 9 adimli otonom motoru calistir
+      - name: Python bagimliliklarini kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: En güncel main'i al
+        run: |
+          git config user.name "Velrix Hunter Bot"
+          git config user.email "bot@velrix-ai.com"
+          git pull --rebase --autostash origin main
+
+      - name: Otonom motoru calistir
         env:
           VELRIX_SMTP_HOST: ${{ secrets.SMTP_HOST }}
           VELRIX_SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -37,4 +54,4 @@ jobs:
           git config user.email "bot@velrix-ai.com"
           git add -A
           git diff --staged --quiet || git commit -m "chore: automated 15m intel & pipeline update"
-          git push
+          git push origin HEAD:main
