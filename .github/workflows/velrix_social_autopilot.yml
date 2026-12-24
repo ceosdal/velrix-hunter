@@ -35,10 +35,17 @@ jobs:
         run: |
           python social_media_engine.py
 
+      - name: Sosyal medya yayin motorunu calistir
+        env:
+          SOCIAL_PUBLISH_WEBHOOK_URL: ${{ secrets.SOCIAL_PUBLISH_WEBHOOK_URL }}
+          SOCIAL_PUBLISH_TOKEN: ${{ secrets.SOCIAL_PUBLISH_TOKEN }}
+        run: |
+          python social_publish_engine.py
+
       - name: Sosyal medya ciktilarini GitHub'a kaydet
         run: |
           git config user.name "Velrix Social Bot"
           git config user.email "bot@velrix-ai.com"
-          git add social_media_config.json product_outputs/social_media_memory.json product_outputs/social_media_trend_feed.json product_outputs/social_media_queue.csv product_outputs/social_media_brief.md product_outputs/social_media_storyboards.md
+          git add social_media_config.json product_outputs/social_media_memory.json product_outputs/social_media_trend_feed.json product_outputs/social_media_queue.csv product_outputs/social_media_brief.md product_outputs/social_media_storyboards.md product_outputs/social_media_publish_log.csv product_outputs/social_media_published.json product_outputs/social_media_publish_brief.md
           git diff --staged --quiet || git commit -m "chore: social media content refresh"
           git push origin HEAD:main
