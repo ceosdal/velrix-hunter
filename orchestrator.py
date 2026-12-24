@@ -45,12 +45,26 @@ def main() -> None:
     print(f"\n############################################################")
     print(f"  VELRIX HUNTER TURBO ({len(STEPS)} ADIMLI OTONOM) - {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     print(f"############################################################\n")
+
+    failures: list[tuple[str, int]] = []
     for title, script in STEPS:
         print(f"\n--- {title} ({script}) ---")
         try:
-            subprocess.run([sys.executable, script], check=False)
+            result = subprocess.run([sys.executable, script], check=False)
+            if result.returncode != 0:
+                failures.append((script, result.returncode))
+                print(f"[HATA] {script} return code: {result.returncode}")
         except Exception as exc:
+            failures.append((script, 1))
             print(f"[HATA] {script} calistirilamadi: {exc}")
+
+    if failures:
+        print("\n############################################################")
+        print("  HATA OZETI")
+        print("############################################################")
+        for script, code in failures:
+            print(f"- {script}: exit {code}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
