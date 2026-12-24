@@ -49,6 +49,10 @@ jobs:
           VELRIX_SMTP_USER: ${{ secrets.EMAIL_USER }}
           VELRIX_SMTP_PASS: ${{ secrets.EMAIL_PASS }}
           VELRIX_REPLY_TO: ${{ secrets.EMAIL_USER }}
+          VELRIX_IMAP_HOST: ${{ secrets.IMAP_HOST }}
+          VELRIX_IMAP_PORT: ${{ secrets.IMAP_PORT }}
+          VELRIX_IMAP_USER: ${{ secrets.IMAP_USER }}
+          VELRIX_IMAP_PASS: ${{ secrets.IMAP_PASS }}
         run: |
           python orchestrator.py
 
