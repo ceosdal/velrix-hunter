@@ -1,92 +1,91 @@
 # Social Storyboards
 
-## ROI ve kârlılık | AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - WCM Newsroom
+## Üretim operasyonları | Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
 - format: short_video
-- trend: AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - WCM Newsroom
+- trend: Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
 - cue: industrial ambient
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance
+## Üretim operasyonları | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 - format: carousel
-- trend: Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance
+- trend: AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 - cue: not applicable
 
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding - Newsweek
+## Üretim operasyonları | In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
 - format: story
-- trend: OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding - Newsweek
+- trend: In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
 - cue: soft background music
 
-- Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- Frame 3: verimlilik ile nakit etkisi
-- Frame 4: Rakam konuşsun, varsayım değil.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop
+## Üretim operasyonları | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos
 - format: post
-- trend: Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop
+- trend: 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
 
-## Trend reaksiyon | Anthropic hisseleri 2 trilyon doları aştı: Yapay zeka ajanları birbirini yönetiyor - Investing.com Türkiye
+## Üretim operasyonları | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
 - format: short_video
-- trend: Anthropic hisseleri 2 trilyon doları aştı: Yapay zeka ajanları birbirini yönetiyor - Investing.com Türkiye
-- cue: minimal tech beat
+- trend: Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
+- cue: industrial ambient
 
-- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers - The Hacker News
+## Üretim operasyonları | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
 - format: carousel
-- trend: PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers - The Hacker News
+- trend: Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
 - cue: not applicable
 
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## Trend reaksiyon | Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı - Webrazzi
-- format: short_video
-- trend: Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı - Webrazzi
-- cue: minimal tech beat
+## Üretim operasyonları | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
+- format: story
+- trend: An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
+- cue: soft background music
 
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## Trend reaksiyon | Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu - Hürriyet
+## Üretim operasyonları | UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
 - format: post
-- trend: Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu - Hürriyet
+- trend: UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
 - cue: not applicable
 
-Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
-Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Trendi kopyalama, yorumla.
+Bir sonraki vardiyada kaybı görünür yap.

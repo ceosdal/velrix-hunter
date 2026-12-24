@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-24T19:52:40.035602+00:00`
+Generated at: `2026-12-24T23:59:11.769948+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,28 +8,26 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- ff6ba51e49d0364d | webhook_primary | skipped | ROI ve kârlılık | AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - WCM Newsroom
+- cd01711206d52c48 | webhook_primary | skipped | Üretim operasyonları | Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive 
+- d45d991af10a2189 | webhook_primary | skipped | Üretim operasyonları | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 
-Türkiye’de en b
-- 420fbccd3eff49c2 | webhook_primary | skipped | ROI ve kârlılık | Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance
+Bir operasyon pla
+- b861944f89ae4ff7 | webhook_primary | skipped | Üretim operasyonları | In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
 
-Bir operasyon platformu g
-- d30136b277e48487 | webhook_primary | skipped | ROI ve kârlılık | OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding - Newsweek
+Bugün hangi kayıp görünmez?
 
-3 slaytta problem–çözüm:
 
-Vel
-- f461011d99ca8cbe | webhook_primary | skipped | ROI ve kârlılık | Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop
+- 9225b286d6c5f764 | webhook_primary | skipped | Üretim operasyonları | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC Ne
+- ba3a31d16877dbff | webhook_primary | skipped | Üretim operasyonları | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
 
-İyi o
-- cc4bdbe38b073440 | webhook_primary | skipped | Trend reaksiyon | Anthropic hisseleri 2 trilyon doları aştı: Yapay zeka ajanları birbirini yönetiyor - Investing.com Tür
-- 355ee9e0b9ae61a1 | webhook_primary | skipped | ROI ve kârlılık | PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers - The Hacker News
+Türkiye’de en
+- 98913ef48ff4788b | webhook_primary | skipped | Üretim operasyonları | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
+- 4c56848dfa239e01 | webhook_primary | skipped | Üretim operasyonları | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
 
-Doğr
-- 2fb53787a6305265 | webhook_primary | skipped | Trend reaksiyon | Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı - Webra
-- 3747e6670aa8762a | webhook_primary | skipped | Trend reaksiyon | Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu - Hürriyet
+Bug
+- 8a3a3ba1cd937b66 | webhook_primary | skipped | Üretim operasyonları | UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
 
-Bir problem tekrar
+İyi otomasyon hız, ka
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
