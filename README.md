@@ -13,7 +13,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, and product dashboards
+- Learns from outcomes through telemetry, attribution, dashboards, and product generation
 
 ## Main pipeline
 
@@ -31,7 +31,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 10. Daily briefing
 11. Product improvement
 12. Telemetry + attribution
-13. Product dashboard
+13. Product generation
+14. Product dashboard
 
 ## Files that matter
 
@@ -47,7 +48,17 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_dashboard.py` — learning loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_dashboard.py` — learning and product-creation loop
+
+## Product generation outputs
+
+`product_generator.py` writes:
+
+- `product_outputs/velrix_product_plan.json`
+- `product_outputs/velrix_product_backlog.csv`
+- `product_outputs/velrix_product_brief.md`
+- `product_outputs/velrix_prd.md`
+- `product_outputs/velrix_product_actions.txt`
 
 ## How to run
 
@@ -81,3 +92,4 @@ Install the Python dependencies from `requirements.txt`.
 - Supplier and lead schemas should stay aligned with the matcher output.
 - Demo data requests are drafted only; they are not automatically sent without review.
 - Autonomous research writes its own memory, query, and watchlist files for the next run.
+- Product generation turns telemetry and research into backlog, PRD, and release actions.
