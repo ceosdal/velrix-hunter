@@ -9,6 +9,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Cleans noisy leads and removes duplicate or blocked sources
 - Discovers public contact emails and manual lookup candidates
 - Matches buyers with suppliers using a score-based engine
+- Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
 - Learns from outcomes through telemetry, attribution, and product dashboards
@@ -21,13 +22,14 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 2. Lead qualification
 3. Contact enrichment
 4. Supplier matching
-5. Outreach sending
-6. Follow-up drafting
-7. Evidence capture
-8. Daily briefing
-9. Product improvement
-10. Telemetry + attribution
-11. Product dashboard
+5. Demo data request drafting
+6. Outreach sending
+7. Follow-up drafting
+8. Evidence capture
+9. Daily briefing
+10. Product improvement
+11. Telemetry + attribution
+12. Product dashboard
 
 ## Files that matter
 
@@ -36,6 +38,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `clean_leads.py` — removes noisy rows
 - `discover_local.py` / `finder.py` — email discovery helpers
 - `matcher.py` — buyer/supplier matching and email personalization
+- `demo_data_request.py` — pilot / demo data request draft generator
 - `sender_v2.py` — SMTP sending with score gates
 - `followup_eml.py` / `followup.py` — follow-up automation
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
@@ -73,3 +76,4 @@ Install the Python dependencies from `requirements.txt`.
 - The system is designed to be safe-by-default and to keep suppression / opt-out records respected.
 - New signals should be normalized before matching or sending.
 - Supplier and lead schemas should stay aligned with the matcher output.
+- Demo data requests are drafted only; they are not automatically sent without review.
