@@ -1,0 +1,8 @@
+{
+  "brand_name": "Velrix AI",
+  "timezone_offset_hours": 3,
+  "publish_days": 7,
+  "items_per_run": 8,
+  "max_recent_items": 80,
+  "min_similarity": 0.72
+}
