@@ -4,12 +4,14 @@
 
 - `lead_expander.py` grows `buyers.csv` and `suppliers.csv`
 - `orchestrator.py` runs the full 33-step pipeline
+- `health_watchdog.py` checks freshness, writes heartbeat files, and can alert on missing or stale outputs
 - Telegram notification is sent if secrets are present
 - GitHub Actions commits generated outputs back to `main`
 
-## Workflow name
+## Workflow names
 
-`Velrix Hunter Autopilot`
+- `Velrix Hunter Autopilot`
+- `Velrix Hunter Watchdog`
 
 ## Required GitHub secrets
 
@@ -33,12 +35,14 @@
 - `VELRIX_CONTROL_TOWER_STALE_HOURS=8`
 - `VELRIX_CONTROL_TOWER_RETRY_HOURS=24`
 - `VELRIX_CONTROL_TOWER_HOT_THRESHOLD=80`
+- `VELRIX_WATCHDOG_STALE_MINUTES=25`
 
 ## Local run
 
 ```bash
 python lead_expander.py
 python orchestrator.py
+python health_watchdog.py
 ```
 
 Or on Windows PowerShell:
@@ -59,3 +63,6 @@ Or on Windows PowerShell:
 - `product_outputs/velrix_control_tower_retry_queue.csv`
 - `product_outputs/velrix_control_tower_dead_letter.csv`
 - `product_outputs/velrix_control_tower_stale_queue.csv`
+- `product_outputs/velrix_watchdog.json`
+- `product_outputs/velrix_watchdog.md`
+- `product_outputs/velrix_watchdog_alerts.txt`
