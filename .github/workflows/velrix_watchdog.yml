@@ -1,0 +1,47 @@
+name: Velrix Hunter Watchdog
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: velrix-hunter-watchdog
+  cancel-in-progress: true
+
+jobs:
+  run-watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python bagimliliklarini kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Watchdog calistir
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python health_watchdog.py
+
+      - name: Watchdog raporlarini GitHub'a kaydet
+        run: |
+          git config user.name "Velrix Hunter Bot"
+          git config user.email "bot@velrix-ai.com"
+          git add product_outputs/velrix_watchdog.json product_outputs/velrix_watchdog.md product_outputs/velrix_watchdog_alerts.txt
+          git diff --staged --quiet || git commit -m "chore: watchdog heartbeat and freshness report"
+          git push origin HEAD:main
