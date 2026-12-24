@@ -20,6 +20,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Learns objection patterns from outbound and reply-loop signals
 - Checks release readiness with a quality gate before later-stage actions
 - Detects stale work, retry candidates, and dead-letter items with a control tower
+- Runs a separate watchdog workflow that checks freshness, writes heartbeat files, and can alert on missing or stale outputs
 
 ## Main pipeline
 
@@ -64,6 +65,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
 - `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_reply_loop_engine.py` / `account_memory_engine.py` / `objection_learning_engine.py` / `quality_gate_engine.py` / `control_tower_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, autosend, reply-loop, memory, objection learning, control tower, and quality loop
+- `health_watchdog.py` — freshness watchdog and heartbeat alerts
 
 ## Product generation outputs
 
@@ -160,6 +162,12 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_control_tower_stale_queue.csv`
 - `product_outputs/velrix_control_tower_alerts.txt`
 
+`health_watchdog.py` writes:
+
+- `product_outputs/velrix_watchdog.json`
+- `product_outputs/velrix_watchdog.md`
+- `product_outputs/velrix_watchdog_alerts.txt`
+
 ## How to run
 
 ### Full run
@@ -170,7 +178,9 @@ python orchestrator.py
 
 ### Manual GitHub Actions run
 
-Open the **Velrix Hunter 7/24 Cloud Engine** workflow and click **Run workflow**.
+Open the **Velrix Hunter Autopilot** workflow and click **Run workflow**.
+
+Open the **Velrix Hunter Watchdog** workflow if you want a freshness-only check.
 
 ## Required environment variables
 
@@ -187,6 +197,11 @@ For reply-loop and inbox tracking, IMAP credentials may also be used if configur
 - `IMAP_PORT`
 - `IMAP_USER`
 - `IMAP_PASS`
+
+For Telegram alerts, these secrets can be set:
+
+- `TELEGRAM_BOT_TOKEN`
+- `TELEGRAM_CHAT_ID`
 
 ## Runtime requirements
 
@@ -209,3 +224,4 @@ Install the Python dependencies from `requirements.txt`.
 - Objection learning turns outbound and reply-loop language into better future playbooks.
 - Quality gating checks readiness before later-stage actions and release-related work.
 - Control tower detects stale work, retry candidates, and dead-letter items so the pipeline keeps moving.
+- Watchdog creates heartbeat files and alerts when key artifacts go missing or stale.
