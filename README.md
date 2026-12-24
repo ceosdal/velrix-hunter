@@ -13,9 +13,12 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, product deployment, product actions, autosend, and reply-loop automation
+- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, product deployment, product actions, autosend, reply-loop automation, account memory, objection learning, and quality gating
 - Sends eligible outreach actions automatically with SMTP when the queue is ready
 - Reads inbox replies, classifies hot RFQs / opt-outs / bounces, updates suppression, and creates next-step actions
+- Tracks account memory so every company keeps a running history of touches, replies, and next steps
+- Learns objection patterns from outbound and reply-loop signals
+- Checks release readiness with a quality gate before later-stage actions
 
 ## Main pipeline
 
@@ -39,7 +42,10 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 16. Product action engine
 17. Product autosend engine
 18. Product reply loop engine
-19. Product dashboard
+19. Account memory engine
+20. Objection learning engine
+21. Quality gate engine
+22. Product dashboard
 
 ## Files that matter
 
@@ -55,7 +61,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_reply_loop_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, autosend, and reply-loop loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_reply_loop_engine.py` / `account_memory_engine.py` / `objection_learning_engine.py` / `quality_gate_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, autosend, reply-loop, memory, objection learning, and quality loop
 
 ## Product generation outputs
 
@@ -124,6 +130,24 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_reply_loop_bounces.csv`
 - `product_outputs/velrix_reply_loop_updates.csv`
 
+`account_memory_engine.py` writes:
+
+- `product_outputs/velrix_account_memory.json`
+- `product_outputs/velrix_account_memory.csv`
+- `product_outputs/velrix_account_memory.md`
+
+`objection_learning_engine.py` writes:
+
+- `product_outputs/velrix_objection_learning.json`
+- `product_outputs/velrix_objection_learning.csv`
+- `product_outputs/velrix_objection_learning.md`
+
+`quality_gate_engine.py` writes:
+
+- `product_outputs/velrix_quality_gate.json`
+- `product_outputs/velrix_quality_gate.csv`
+- `product_outputs/velrix_quality_gate.md`
+
 ## How to run
 
 ### Full run
@@ -169,3 +193,6 @@ Install the Python dependencies from `requirements.txt`.
 - Product actions turn accounts into CRM tasks, follow-up queues, proposals, meeting packs, and payment reminders.
 - Product autosend turns eligible queue items into live SMTP sends with suppression respected.
 - Product reply loop reads inbox replies, classifies intent, updates suppression, and creates next-step CRM actions.
+- Account memory keeps each company’s running context and next best action.
+- Objection learning turns outbound and reply-loop language into better future playbooks.
+- Quality gating checks readiness before later-stage actions and release-related work.
