@@ -1,0 +1,46 @@
+{
+  "candidate_name": "İlkay Yıldız",
+  "location": "Türkiye / Europe-Istanbul",
+  "timezone_offset_hours": 3,
+  "remote_only": true,
+  "preferred_currencies": ["USD", "EUR"],
+  "salary_preferences": {
+    "USD": {"floor": 2500, "target": 3500, "ceiling": 5000},
+    "EUR": {"floor": 2200, "target": 3200, "ceiling": 4600}
+  },
+  "portfolio_url": "https://sites.google.com/view/ilkay-yildiz-portfolio/full-page-embed",
+  "github_url": "https://github.com/ceosdal",
+  "linkedin_url": "",
+  "target_roles": [
+    "Frontend Engineer",
+    "Full Stack Engineer",
+    "Product Engineer",
+    "Automation Engineer",
+    "AI Automation Engineer",
+    "Growth Engineer"
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Git",
+    "GitHub",
+    "Figma",
+    "AI tools",
+    "PLC",
+    "TwinCAT",
+    "Arduino",
+    "CAD",
+    "automation",
+    "workflow design"
+  ],
+  "strengths": [
+    "builds and ships systems quickly",
+    "strong product thinking around operations and growth",
+    "comfortable with automation, integrations, and iterative delivery",
+    "wants a positive remote environment with room to improve English"
+  ],
+  "bio": "Founder of Velrix AI and Velrix Media. Mechatronics background with software, automation, product, and growth experience. Strong remote contributor for engineering and automation-heavy roles."
+}
