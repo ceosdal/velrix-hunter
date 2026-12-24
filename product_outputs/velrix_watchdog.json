@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-24T19:09:24.562621+00:00",
+  "severity": "red",
+  "critical_files": [
+    "lead_expander.py",
+    "orchestrator.py",
+    ".github/workflows/velrix_hunter.yml",
+    ".github/workflows/velrix_watchdog.yml",
+    "buyers.csv",
+    "suppliers.csv",
+    "product_outputs/lead_pool.json",
+    "product_outputs/velrix_autosend_log.csv",
+    "product_outputs/velrix_reply_loop_updates.csv",
+    "product_outputs/velrix_control_tower.json",
+    "health_report.json"
+  ],
+  "findings": [
+    {
+      "path": "lead_expander.py",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": "orchestrator.py",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": ".github/workflows/velrix_hunter.yml",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": ".github/workflows/velrix_watchdog.yml",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": "buyers.csv",
+      "status": "MISSING",
+      "age_minutes": null,
+      "reason": "file missing"
+    },
+    {
+      "path": "suppliers.csv",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": "product_outputs/lead_pool.json",
+      "status": "MISSING",
+      "age_minutes": null,
+      "reason": "file missing"
+    },
+    {
+      "path": "product_outputs/velrix_autosend_log.csv",
+      "status": "MISSING",
+      "age_minutes": null,
+      "reason": "file missing"
+    },
+    {
+      "path": "product_outputs/velrix_reply_loop_updates.csv",
+      "status": "MISSING",
+      "age_minutes": null,
+      "reason": "file missing"
+    },
+    {
+      "path": "product_outputs/velrix_control_tower.json",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    },
+    {
+      "path": "health_report.json",
+      "status": "OK",
+      "age_minutes": 0.07,
+      "reason": "fresh"
+    }
+  ],
+  "summary": {
+    "missing": 4,
+    "stale": 0,
+    "ok": 7,
+    "alerts_sent": 0
+  },
+  "settings": {
+    "stale_minutes": 25,
+    "alert_on_missing": true,
+    "alert_on_stale": true,
+    "dry_run": false
+  }
+}
