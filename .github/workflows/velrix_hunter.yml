@@ -32,15 +32,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Platform self-dev engine
-        run: |
-          python platform_self_dev_engine.py
-
       - name: En güncel main'i al
         run: |
           git config user.name "Velrix Hunter Bot"
           git config user.email "bot@velrix-ai.com"
           git pull --rebase --autostash origin main
+
+      - name: Platform self-dev engine
+        run: |
+          python platform_self_dev_engine.py
 
       - name: Lead havuzunu büyüt
         run: |
