@@ -13,7 +13,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, and product actions
+- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, product deployment, and product actions
+- Sends eligible outreach actions automatically with SMTP when the queue is ready
 
 ## Main pipeline
 
@@ -35,7 +36,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 14. Product development
 15. Product deployment
 16. Product action engine
-17. Product dashboard
+17. Product autosend engine
+18. Product dashboard
 
 ## Files that matter
 
@@ -51,7 +53,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, and action loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, and autosend loop
 
 ## Product generation outputs
 
@@ -104,6 +106,11 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_account_plan.md`
 - `product_outputs/velrix_next_actions.txt`
 
+`product_autosend_engine.py` writes:
+
+- `product_outputs/velrix_autosend_log.csv`
+- `product_outputs/velrix_autosend_brief.md`
+
 ## How to run
 
 ### Full run
@@ -140,3 +147,4 @@ Install the Python dependencies from `requirements.txt`.
 - Product development turns backlog and signals into sales assets, pilot plans, and support documentation.
 - Product deployment turns product artifacts into release gates, patch plans, distribution packs, revenue ops, and pilot integration outputs.
 - Product actions turn accounts into CRM tasks, follow-up queues, proposals, meeting packs, and payment reminders.
+- Product autosend turns eligible queue items into live SMTP sends with suppression respected.
