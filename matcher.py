@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import os
 import re
 from datetime import datetime
@@ -28,6 +28,61 @@ COMPANY_OVERRIDES = {
     "auto-tehnika.fr": ("Auto-Tehnika", "CNC manufacturing"),
     "precisionindparts.fr": ("Precision Ind Parts", "precision machined components"),
 }
+
+
+def _first_non_empty(row, *keys):
+    for key in keys:
+        value = (row.get(key) or "").strip()
+        if value:
+            return value
+    return ""
+
+
+def _to_int(value, default=14):
+    raw = str(value or "").strip()
+    if not raw:
+        return default
+    m = re.search(r"\d+", raw)
+    if not m:
+        return default
+    try:
+        return int(m.group(0))
+    except ValueError:
+        return default
+
+
+def _supplier_name(supplier):
+    return _first_non_empty(supplier, "company_name", "company", "name", "supplier_name") or "Unknown Supplier"
+
+
+def _supplier_region(supplier):
+    return _first_non_empty(supplier, "city", "region", "location", "hub") or "Türkiye"
+
+
+def _supplier_capabilities(supplier):
+    return _first_non_empty(supplier, "capabilities", "detected_capabilities", "focus_area", "description")
+
+
+def _supplier_certifications(supplier):
+    return _first_non_empty(supplier, "certifications", "certification", "certs") or "TO_VERIFY"
+
+
+def _supplier_commission_pct(supplier):
+    return _first_non_empty(supplier, "commission_rate_pct", "commission_pct", "commission") or "0"
+
+
+def _supplier_lead_time_days(supplier):
+    return _to_int(_first_non_empty(supplier, "lead_time_days", "lead_time", "turnaround_days", "delivery_days"), 14)
+
+
+def _supplier_capacity_status(supplier):
+    raw = _first_non_empty(supplier, "capacity_status", "status", "partner_send_status")
+    if not raw:
+        return "OPEN"
+    raw = raw.strip().upper()
+    if raw in {"READY_TO_PARTNER", "READY", "AVAILABLE", "ACTIVE", "OPEN", "YES", "OK"}:
+        return "OPEN"
+    return raw
 
 
 def load_previous_sent():
@@ -67,24 +122,25 @@ def tokenize(text):
 def score_match(lead, supplier):
     score = 0
     reasons = []
-    if (supplier.get("capacity_status") or "").upper() != "OPEN":
-        return 0, ["Kapasite kapalı"]
+    capacity_status = _supplier_capacity_status(supplier)
+    if capacity_status not in {"OPEN", "AVAILABLE", "READY_TO_PARTNER"}:
+        return 0, [f"Kapasite durumu kapalı ({capacity_status})"]
 
-    lead_text = f"{lead.get('signal_title', '')} {lead.get('company', '')} {lead.get('domain', '')}"
+    lead_text = f"{lead.get('signal_title', '')} {lead.get('company', '')} {lead.get('domain', '')} {lead.get('country', '')}"
     lead_tokens = tokenize(lead_text)
-    cap_tokens = tokenize(supplier.get("capabilities", ""))
+    cap_tokens = tokenize(_supplier_capabilities(supplier))
 
     overlap = sorted(lead_tokens.intersection(cap_tokens))
     if overlap:
-        score += min(len(overlap) * 20, 50)
-        reasons.append(f"Teknik eşleşme: {', '.join(overlap)}")
+        score += min(len(overlap) * 18, 54)
+        reasons.append(f"Teknik eşleşme: {', '.join(overlap[:5])}")
     else:
-        score += 15
+        score += 12
         reasons.append("Genel sanayi uyumu")
 
-    certs = (supplier.get("certifications") or "").upper()
+    certs = _supplier_certifications(supplier).upper()
     if "ISO 9001" in certs:
-        score += 20
+        score += 18
         reasons.append("ISO 9001 onaylı")
     if "AS9100" in certs and any(k in lead_tokens for k in ("optics", "aerospace", "defense", "mynaric")):
         score += 15
@@ -98,13 +154,19 @@ def score_match(lead, supplier):
         score += 10
         reasons.append("Kurumsal mail doğrulanmış")
 
-    try:
-        lt = int(supplier.get("lead_time_days", "30"))
-        if lt <= 14:
-            score += 10
-            reasons.append(f"Hızlı teslim ({lt} gün)")
-    except ValueError:
-        pass
+    lead_country = (lead.get("country") or "").strip().lower()
+    supplier_region = _supplier_region(supplier).lower()
+    if lead_country and supplier_region and any(x in supplier_region for x in ("turkiye", "türkiye", "kocaeli", "istanbul", "europe")):
+        score += 5
+        reasons.append(f"Bölgesel avantaj ({supplier_region})")
+
+    lead_time_days = _supplier_lead_time_days(supplier)
+    if lead_time_days <= 7:
+        score += 15
+        reasons.append(f"Çok hızlı teslim ({lead_time_days} gün)")
+    elif lead_time_days <= 14:
+        score += 10
+        reasons.append(f"Hızlı teslim ({lead_time_days} gün)")
 
     return min(score, 100), reasons
 
@@ -114,9 +176,9 @@ def build_personalized_email(lead, supplier):
     country = (lead.get("country") or "Europe").strip()
     company_clean, focus_area = clean_company_name(lead.get("company", ""), domain)
 
-    certs = supplier.get("certifications", "ISO 9001")
-    lead_time = supplier.get("lead_time_days", "10")
-    city = supplier.get("city", "Gebze, Kocaeli")
+    certs = _supplier_certifications(supplier)
+    lead_time = _supplier_lead_time_days(supplier)
+    region = _supplier_region(supplier)
 
     # Ülkeye/bölgeye göre doğal açılış
     if country == "UK":
@@ -131,7 +193,7 @@ def build_personalized_email(lead, supplier):
 
 I came across your {focus_area} work {region_phrase} and wanted to reach out briefly—not with a generic sales pitch, just to see if you ever need a reliable backup partner during peak demand or tight lead times.
 
-We operate Velrix AI out of {city}, Türkiye's main industrial manufacturing hub, where we match European engineering teams with pre-vetted, {certs} certified shops that have open prototype and small-batch capacity (~{lead_time} business days).
+We operate Velrix AI from {region}, Türkiye, where we match European engineering teams with pre-vetted, {certs} certified shops that have open prototype and small-batch capacity (~{lead_time} business days).
 
 How we keep it low-risk:
 - We start with a mutual NCNDA before any drawing or BOM is shared.
@@ -192,9 +254,12 @@ def run_matcher():
             "buyer_country": lead.get("country", ""),
             "buyer_email": email,
             "supplier_id": best_supplier.get("supplier_id", ""),
-            "supplier_name": best_supplier.get("company_name", ""),
-            "supplier_certs": best_supplier.get("certifications", ""),
-            "commission_rate_pct": best_supplier.get("commission_rate_pct", ""),
+            "supplier_name": _supplier_name(best_supplier),
+            "supplier_region": _supplier_region(best_supplier),
+            "supplier_certs": _supplier_certifications(best_supplier),
+            "supplier_lead_time_days": str(_supplier_lead_time_days(best_supplier)),
+            "supplier_status": _supplier_capacity_status(best_supplier),
+            "commission_rate_pct": _supplier_commission_pct(best_supplier),
             "match_reasons": " | ".join(best_reasons),
             "email_subject": subj,
             "email_body": body,
@@ -211,10 +276,10 @@ def run_matcher():
     matches.sort(key=lambda x: x["match_score"], reverse=True)
     fieldnames = [
         "matched_at", "match_score", "buyer_company", "buyer_domain", "buyer_country",
-        "buyer_email", "supplier_id", "supplier_name", "supplier_certs",
-        "commission_rate_pct", "match_reasons", "email_subject", "email_body",
-        "ncnda_status", "rfq_status", "source_url", "send_status", "sent_at",
-        "followup_stage", "last_followup_at", "reply_status",
+        "buyer_email", "supplier_id", "supplier_name", "supplier_region", "supplier_certs",
+        "supplier_lead_time_days", "supplier_status", "commission_rate_pct", "match_reasons",
+        "email_subject", "email_body", "ncnda_status", "rfq_status", "source_url",
+        "send_status", "sent_at", "followup_stage", "last_followup_at", "reply_status",
     ]
     with open(OUTPUT_FILE, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
