@@ -13,12 +13,13 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, product deployment, product actions, autosend, reply-loop automation, account memory, objection learning, and quality gating
+- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, product deployment, product actions, autosend, reply-loop automation, account memory, objection learning, quality gating, and control-tower monitoring
 - Sends eligible outreach actions automatically with SMTP when the queue is ready
 - Reads inbox replies, classifies hot RFQs / opt-outs / bounces, updates suppression, and creates next-step actions
 - Tracks account memory so every company keeps a running history of touches, replies, and next steps
 - Learns objection patterns from outbound and reply-loop signals
 - Checks release readiness with a quality gate before later-stage actions
+- Detects stale work, retry candidates, and dead-letter items with a control tower
 
 ## Main pipeline
 
@@ -45,7 +46,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 19. Account memory engine
 20. Objection learning engine
 21. Quality gate engine
-22. Product dashboard
+22. Control tower engine
+23. Product dashboard
 
 ## Files that matter
 
@@ -61,7 +63,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_reply_loop_engine.py` / `account_memory_engine.py` / `objection_learning_engine.py` / `quality_gate_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, autosend, reply-loop, memory, objection learning, and quality loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_autosend_engine.py` / `product_reply_loop_engine.py` / `account_memory_engine.py` / `objection_learning_engine.py` / `quality_gate_engine.py` / `control_tower_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, action, autosend, reply-loop, memory, objection learning, control tower, and quality loop
 
 ## Product generation outputs
 
@@ -148,6 +150,16 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_quality_gate.csv`
 - `product_outputs/velrix_quality_gate.md`
 
+`control_tower_engine.py` writes:
+
+- `product_outputs/velrix_control_tower.json`
+- `product_outputs/velrix_control_tower_brief.md`
+- `product_outputs/velrix_control_tower_queue.csv`
+- `product_outputs/velrix_control_tower_retry_queue.csv`
+- `product_outputs/velrix_control_tower_dead_letter.csv`
+- `product_outputs/velrix_control_tower_stale_queue.csv`
+- `product_outputs/velrix_control_tower_alerts.txt`
+
 ## How to run
 
 ### Full run
@@ -196,3 +208,4 @@ Install the Python dependencies from `requirements.txt`.
 - Account memory keeps each company’s running context and next best action.
 - Objection learning turns outbound and reply-loop language into better future playbooks.
 - Quality gating checks readiness before later-stage actions and release-related work.
+- Control tower detects stale work, retry candidates, and dead-letter items so the pipeline keeps moving.
