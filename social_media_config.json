@@ -4,5 +4,40 @@
   "publish_days": 7,
   "items_per_run": 8,
   "max_recent_items": 80,
-  "min_similarity": 0.72
+  "min_similarity": 0.72,
+  "trend_sources": [
+    {
+      "name": "google_trends_tr",
+      "url": "https://trends.google.com/trends/trendingsearches/daily/rss?geo=TR",
+      "weight": 3,
+      "region": "TR"
+    },
+    {
+      "name": "google_trends_us",
+      "url": "https://trends.google.com/trends/trendingsearches/daily/rss?geo=US",
+      "weight": 2,
+      "region": "US"
+    },
+    {
+      "name": "google_news_ai",
+      "url": "https://news.google.com/rss/search?q=AI+OR+automation+OR+manufacturing+OR+factory&hl=en-US&gl=US&ceid=US:en",
+      "weight": 2,
+      "region": "global"
+    },
+    {
+      "name": "google_news_tr",
+      "url": "https://news.google.com/rss/search?q=yapay+zeka+OR+otomasyon+OR+sanayi+OR+uretim&hl=tr&gl=TR&ceid=TR:tr",
+      "weight": 2,
+      "region": "TR"
+    }
+  ],
+  "publish_targets": [
+    {
+      "name": "webhook_primary",
+      "enabled": true,
+      "endpoint_env": "SOCIAL_PUBLISH_WEBHOOK_URL",
+      "token_env": "SOCIAL_PUBLISH_TOKEN",
+      "method": "POST"
+    }
+  ]
 }
