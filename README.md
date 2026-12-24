@@ -13,7 +13,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, dashboards, and product generation
+- Learns from outcomes through telemetry, attribution, dashboards, product generation, and product development
 
 ## Main pipeline
 
@@ -32,7 +32,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 11. Product improvement
 12. Telemetry + attribution
 13. Product generation
-14. Product dashboard
+14. Product development
+15. Product dashboard
 
 ## Files that matter
 
@@ -48,7 +49,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_dashboard.py` — learning and product-creation loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_dashboard.py` — learning and product-creation loop
 
 ## Product generation outputs
 
@@ -59,6 +60,17 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_product_brief.md`
 - `product_outputs/velrix_prd.md`
 - `product_outputs/velrix_product_actions.txt`
+
+`product_engine.py` writes:
+
+- `product_outputs/velrix_product_engine_pack.json`
+- `product_outputs/velrix_product_engine_brief.md`
+- `product_outputs/velrix_release_notes.md`
+- `product_outputs/velrix_sales_pitch.md`
+- `product_outputs/velrix_roi_worksheet.csv`
+- `product_outputs/velrix_demo_script.md`
+- `product_outputs/velrix_pilot_plan.md`
+- `product_outputs/velrix_support_faq.md`
 
 ## How to run
 
@@ -93,3 +105,4 @@ Install the Python dependencies from `requirements.txt`.
 - Demo data requests are drafted only; they are not automatically sent without review.
 - Autonomous research writes its own memory, query, and watchlist files for the next run.
 - Product generation turns telemetry and research into backlog, PRD, and release actions.
+- Product development turns backlog and signals into sales assets, pilot plans, and support documentation.
