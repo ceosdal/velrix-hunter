@@ -1,0 +1,58 @@
+name: Velrix Career Autopilot
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: velrix-career-autopilot
+  cancel-in-progress: true
+
+jobs:
+  run-career:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python bagimliliklarini kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Kariyer motorunu calistir
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          IMAP_HOST: ${{ secrets.IMAP_HOST }}
+          IMAP_PORT: ${{ secrets.IMAP_PORT }}
+          IMAP_USER: ${{ secrets.IMAP_USER }}
+          IMAP_PASS: ${{ secrets.IMAP_PASS }}
+          CAREER_AUTO_APPLY: '1'
+          CAREER_DRY_RUN: '0'
+          CAREER_MIN_SCORE: '72'
+          CAREER_MAX_APPS_PER_RUN: '8'
+          CAREER_REQUIRE_REMOTE: '1'
+        run: |
+          python career_autopilot_engine.py
+
+      - name: Kariyer ciktilarini GitHub'a kaydet
+        run: |
+          git config user.name "Velrix Career Bot"
+          git config user.email "bot@velrix-ai.com"
+          git add career_profile.json career_queries.json career_blacklist.txt product_outputs/career_applied.json product_outputs/career_memory.json product_outputs/career_job_feed.json product_outputs/career_job_queue.csv product_outputs/career_application_packets.json product_outputs/career_application_log.csv product_outputs/career_reply_log.csv product_outputs/career_followups.csv product_outputs/career_brief.md product_outputs/career_resume_variants.md
+          git diff --staged --quiet || git commit -m "chore: career autopilot refresh"
+          git push origin HEAD:main
