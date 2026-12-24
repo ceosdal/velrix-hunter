@@ -1,4 +1,4 @@
-name: Velrix Hunter 7/24 Cloud Engine
+name: Velrix Hunter Autopilot
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: velrix-hunter
+  group: velrix-hunter-autopilot
   cancel-in-progress: true
 
 jobs:
@@ -38,6 +38,10 @@ jobs:
           git config user.email "bot@velrix-ai.com"
           git pull --rebase --autostash origin main
 
+      - name: Lead havuzunu büyüt
+        run: |
+          python lead_expander.py
+
       - name: Otonom motoru calistir
         env:
           VELRIX_SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -53,5 +57,20 @@ jobs:
           git config user.name "Velrix Hunter Bot"
           git config user.email "bot@velrix-ai.com"
           git add -A
-          git diff --staged --quiet || git commit -m "chore: automated 15m intel & pipeline update"
+          git diff --staged --quiet || git commit -m "chore: automated lead expansion and autopilot update"
           git push origin HEAD:main
+
+      - name: Telegram bildirimi gönder
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "${TELEGRAM_BOT_TOKEN}" ] && [ -n "${TELEGRAM_CHAT_ID}" ]; then
+            MESSAGE="Velrix Hunter Autopilot tamamlandı ✅ | repo: ceosdal/velrix-hunter | zaman: $(date -u +'%Y-%m-%d %H:%M UTC')"
+            curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              -d chat_id="${TELEGRAM_CHAT_ID}" \
+              --data-urlencode text="${MESSAGE}" >/dev/null
+          else
+            echo "Telegram secrets tanimli degil, bildirim atlanıyor."
+          fi
