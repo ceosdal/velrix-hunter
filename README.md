@@ -13,7 +13,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - Drafts professional demo data / pilot data requests
 - Sends personalized outreach by SMTP
 - Builds follow-up drafts, evidence snapshots, and daily briefs
-- Learns from outcomes through telemetry, attribution, dashboards, product generation, and product deployment
+- Learns from outcomes through telemetry, attribution, dashboards, product generation, product development, and product actions
 
 ## Main pipeline
 
@@ -34,7 +34,8 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 13. Product generation
 14. Product development
 15. Product deployment
-16. Product dashboard
+16. Product action engine
+17. Product dashboard
 
 ## Files that matter
 
@@ -50,7 +51,7 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `auto_tick.py` / `evidence_snapshot.py` — evidence and archive outputs
 - `daily_brief.py` — executive summary
 - `product_improver.py` — self-improvement layer
-- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_dashboard.py` — learning, product-creation, and deployment loop
+- `telemetry_bus.py` / `outcome_attribution.py` / `product_generator.py` / `product_engine.py` / `product_deployment_engine.py` / `product_action_engine.py` / `product_dashboard.py` — learning, product-creation, deployment, and action loop
 
 ## Product generation outputs
 
@@ -90,6 +91,19 @@ It discovers demand signals, qualifies leads, finds contact data, builds supplie
 - `product_outputs/velrix_landing_page_copy.md`
 - `product_outputs/velrix_crm_queue.csv`
 
+`product_action_engine.py` writes:
+
+- `product_outputs/velrix_action_engine_pack.json`
+- `product_outputs/velrix_action_engine_brief.md`
+- `product_outputs/velrix_action_queue.csv`
+- `product_outputs/velrix_crm_tasks.csv`
+- `product_outputs/velrix_followup_calendar.csv`
+- `product_outputs/velrix_proposal_pack.md`
+- `product_outputs/velrix_meeting_pack.md`
+- `product_outputs/velrix_payment_reminder_pack.md`
+- `product_outputs/velrix_account_plan.md`
+- `product_outputs/velrix_next_actions.txt`
+
 ## How to run
 
 ### Full run
@@ -125,3 +139,4 @@ Install the Python dependencies from `requirements.txt`.
 - Product generation turns telemetry and research into backlog, PRD, and release actions.
 - Product development turns backlog and signals into sales assets, pilot plans, and support documentation.
 - Product deployment turns product artifacts into release gates, patch plans, distribution packs, revenue ops, and pilot integration outputs.
+- Product actions turn accounts into CRM tasks, follow-up queues, proposals, meeting packs, and payment reminders.
