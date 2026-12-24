@@ -1,19 +1,22 @@
 {
-  "generated_at": "2026-12-24T17:54:46.188803+00:00",
+  "generated_at": "2026-12-24T18:19:40.083827+00:00",
   "lead_totals": {
-    "total_rows": 0,
-    "with_email": 0,
+    "total_rows": 29,
+    "with_email": 16,
     "missing_email": 0,
-    "needs_manual_lookup": 0,
+    "needs_manual_lookup": 13,
     "exact_domain_matches": 0,
     "opt_out": 0,
     "hot_rows": 0,
     "duplicate_emails": 0,
-    "duplicate_domains": 7,
-    "unique_emails": 44,
-    "unique_domains": 9
+    "duplicate_domains": 0,
+    "unique_emails": 18,
+    "unique_domains": 31
   },
-  "lead_status_breakdown": {},
+  "lead_status_breakdown": {
+    "READY_TO_SEND": 16,
+    "NEEDS_MANUAL_LOOKUP": 13
+  },
   "matches_totals": {
     "total_rows": 0,
     "sent": 0,
@@ -26,50 +29,117 @@
     "followup_stage_2": 0
   },
   "candidates_summary": {
-    "count": 42,
+    "count": 0,
     "high_confidence": 0,
-    "low_confidence": 42
+    "low_confidence": 0
   },
   "pipeline_rows": 2,
   "suppression_count": 1,
-  "top_companies": [],
+  "top_companies": [
+    {
+      "value": "Mynaric",
+      "count": 1
+    },
+    {
+      "value": "Lebus-germany",
+      "count": 1
+    },
+    {
+      "value": "Mtdcnc",
+      "count": 1
+    },
+    {
+      "value": "En",
+      "count": 1
+    },
+    {
+      "value": "Xflcnc",
+      "count": 1
+    },
+    {
+      "value": "Prnewswire",
+      "count": 1
+    },
+    {
+      "value": "Go4worldbusiness",
+      "count": 1
+    },
+    {
+      "value": "Icdrachten",
+      "count": 1
+    }
+  ],
   "top_domains": [
     {
+      "value": "mynaric.com",
+      "count": 1
+    },
+    {
+      "value": "lebus-germany.com",
+      "count": 1
+    },
+    {
+      "value": "mtdcnc.com",
+      "count": 1
+    },
+    {
       "value": "hb3dp.com",
-      "count": 6
+      "count": 1
     },
     {
       "value": "xflcnc.com",
-      "count": 6
+      "count": 1
     },
     {
-      "value": "derod.co.uk",
-      "count": 6
+      "value": "prnewswire.com",
+      "count": 1
     },
     {
-      "value": "spe.co.uk",
-      "count": 6
+      "value": "go4worldbusiness.com",
+      "count": 1
     },
     {
-      "value": "cnc-machine.fr",
-      "count": 6
-    },
-    {
-      "value": "press.siemens.com",
-      "count": 6
-    },
-    {
-      "value": "gf.com",
-      "count": 6
+      "value": "icdrachten.nl",
+      "count": 1
     }
   ],
-  "top_countries": [],
+  "top_countries": [
+    {
+      "value": "Europe",
+      "count": 7
+    },
+    {
+      "value": "UK",
+      "count": 6
+    },
+    {
+      "value": "Netherlands",
+      "count": 5
+    },
+    {
+      "value": "France",
+      "count": 5
+    },
+    {
+      "value": "Sweden",
+      "count": 4
+    },
+    {
+      "value": "Germany",
+      "count": 2
+    }
+  ],
   "top_signals": [],
   "support_intelligence": {
     "reply_status": {},
     "send_status": {},
     "follow_up_stage": {},
-    "signal_types": [],
+    "signal_types": [
+      [
+        "UNKNOWN",
+        29
+      ]
+    ],
     "recurring_pains": []
   },
   "health": {
@@ -77,42 +147,42 @@
       "leads_ready": {
         "path": "leads_ready.csv",
         "exists": true,
-        "row_count": 0,
-        "updated_at": "2026-12-24T17:54:45.877594+00:00"
+        "row_count": 29,
+        "updated_at": "2026-12-24T18:19:39.782491+00:00"
       },
       "matches_ready": {
         "path": "matches_ready.csv",
         "exists": true,
         "row_count": 0,
-        "updated_at": "2026-12-24T17:54:45.955203+00:00"
+        "updated_at": "2026-12-24T18:19:39.850238+00:00"
       },
       "candidates_review": {
         "path": "candidates_review.csv",
         "exists": true,
-        "row_count": 42,
-        "updated_at": "2026-12-24T17:51:17.978108+00:00"
+        "row_count": 0,
+        "updated_at": "2026-12-24T18:15:15.021466+00:00"
       },
       "velrix_pipeline": {
         "path": "velrix_pipeline.csv",
         "exists": true,
         "row_count": 2,
-        "updated_at": "2026-12-24T17:50:37.086911+00:00"
+        "updated_at": "2026-12-24T18:14:34.346709+00:00"
       },
       "alerted_hot_leads": {
         "path": "alerted_hot_leads.json",
         "exists": true,
         "row_count": 0,
-        "updated_at": "2026-12-24T17:51:17.931319+00:00"
+        "updated_at": "2026-12-24T18:15:14.983337+00:00"
       }
     },
     "recent_evidence": [
+      "velrix_evidence_20261224_1819.json",
       "velrix_evidence_20261224_1754.json",
-      "velrix_evidence_20261223_2217.json",
-      "velrix_evidence_20261223_2216.json"
+      "velrix_evidence_20261223_2217.json"
     ],
     "has_data": true,
     "summary_status": {
-      "total_leads": 0,
+      "total_leads": 29,
       "sent": 0,
       "hot_rfq": 0
     }

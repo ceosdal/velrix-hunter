@@ -1,32 +1,12 @@
 {
-  "generated_at": "2026-12-24T17:54:46.297827+00:00",
+  "generated_at": "2026-12-24T18:19:40.200683+00:00",
   "corpus_metrics": {
-    "files_read": 5,
-    "json_objects": 24,
-    "csv_rows": 2
+    "files_read": 6,
+    "json_objects": 40,
+    "csv_rows": 31
   },
-  "feature_count": 5,
+  "feature_count": 6,
   "top_features": [
-    {
-      "category": "matchmaking",
-      "title": "Üretici-Alıcı Eşleştirme",
-      "problem": "Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.",
-      "solution": "İhtiyaç ve kapasite skoru ile eşleşme önerileri üretir.",
-      "acceptance": [
-        "Eşleşme skoru 0-100 arası hesaplanır.",
-        "En az üç neden açıklaması üretilir.",
-        "Aynı hedef tekrar işlenmez."
-      ],
-      "metric": "Eşleşme başına yanıt oranı",
-      "priority_score": 50,
-      "reasons": [
-        "supplier:1",
-        "buyer:1",
-        "rfq:3",
-        "capacity:3",
-        "lead time:2"
-      ]
-    },
     {
       "category": "source_discovery",
       "title": "Otonom Kaynak Keşfi",
@@ -38,11 +18,32 @@
         "Kullanıcı watchlist çıktısını tek dosyada görebilir."
       ],
       "metric": "Yeni kaynak/hafta",
-      "priority_score": 30,
+      "priority_score": 60,
       "reasons": [
-        "source trust:2",
+        "source trust:33",
         "watchlist:1",
         "autonomous research:2"
+      ]
+    },
+    {
+      "category": "matchmaking",
+      "title": "Üretici-Alıcı Eşleştirme",
+      "problem": "Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.",
+      "solution": "İhtiyaç ve kapasite skoru ile eşleşme önerileri üretir.",
+      "acceptance": [
+        "Eşleşme skoru 0-100 arası hesaplanır.",
+        "En az üç neden açıklaması üretilir.",
+        "Aynı hedef tekrar işlenmez."
+      ],
+      "metric": "Eşleşme başına yanıt oranı",
+      "priority_score": 55,
+      "reasons": [
+        "match:1",
+        "supplier:2",
+        "buyer:6",
+        "rfq:5",
+        "capacity:31",
+        "lead time:4"
       ]
     },
     {
@@ -56,27 +57,12 @@
         "Süreçler için insan diliyle anlatım sağlanır."
       ],
       "metric": "Tahmini net fayda",
-      "priority_score": 25,
+      "priority_score": 55,
       "reasons": [
-        "value:1",
-        "cost:2",
-        "hours:2"
-      ]
-    },
-    {
-      "category": "product_feedback",
-      "title": "Ürün Geri Besleme Döngüsü",
-      "problem": "Sahadan gelen sinyaller ürüne otomatik geri yazılmazsa öğrenme yavaşlar.",
-      "solution": "Telemetry ve outcome sinyallerini backlog maddelerine dönüştürür.",
-      "acceptance": [
-        "Her backlog maddesi bir kaynak kanıtı ile ilişkilidir.",
-        "Öncelik ve sahiplik alanları bulunur.",
-        "PRD ve aksiyon listesi otomatik üretilir."
-      ],
-      "metric": "Backlog-to-release cycle time",
-      "priority_score": 13,
-      "reasons": [
-        "attribution:1"
+        "value:2",
+        "cost:31",
+        "hours:31",
+        "time:1"
       ]
     },
     {
@@ -90,9 +76,46 @@
         "Kuyruk CSV ve md brief üretilir."
       ],
       "metric": "Pilot dönüşüm oranı",
+      "priority_score": 40,
+      "reasons": [
+        "priority:1",
+        "queue:1",
+        "trust_score:4",
+        "recommended_action:2"
+      ]
+    },
+    {
+      "category": "product_feedback",
+      "title": "Ürün Geri Besleme Döngüsü",
+      "problem": "Sahadan gelen sinyaller ürüne otomatik geri yazılmazsa öğrenme yavaşlar.",
+      "solution": "Telemetry ve outcome sinyallerini backlog maddelerine dönüştürür.",
+      "acceptance": [
+        "Her backlog maddesi bir kaynak kanıtı ile ilişkilidir.",
+        "Öncelik ve sahiplik alanları bulunur.",
+        "PRD ve aksiyon listesi otomatik üretilir."
+      ],
+      "metric": "Backlog-to-release cycle time",
+      "priority_score": 18,
+      "reasons": [
+        "telemetry:1",
+        "attribution:1"
+      ]
+    },
+    {
+      "category": "objection_handling",
+      "title": "İtiraz Zekâsı",
+      "problem": "ERP var, bütçe yok, şimdi zamanı değil gibi itirazlar cevaplanmadığında satış kapanmaz.",
+      "solution": "Sık görülen itirazlara kısa, güven veren ve düşük baskılı cevaplar üretir.",
+      "acceptance": [
+        "En az 5 itiraz kategorisi desteklenir.",
+        "Her kategori için önerilen yanıt ve takip notu vardır.",
+        "Çıktı md ve json formatında saklanır."
+      ],
+      "metric": "İtiraz sonrası görüşme oranı",
       "priority_score": 10,
       "reasons": [
-        "trust_score:2"
+        "trust:1",
+        "integration:1"
       ]
     }
   ]

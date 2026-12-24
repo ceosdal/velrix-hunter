@@ -1,15 +1,16 @@
 # Velrix Product Generation Brief
 
-Generated at: `2026-12-24T17:54:46.297827+00:00`
+Generated at: `2026-12-24T18:19:40.200683+00:00`
 
-Feature count: **5**
+Feature count: **6**
 
 ## Top priorities
-- Üretici-Alıcı Eşleştirme (50/100)
-- Otonom Kaynak Keşfi (30/100)
-- ROI Hikâyesi (25/100)
-- Ürün Geri Besleme Döngüsü (13/100)
-- Pilot Önceliklendirme (10/100)
+- Otonom Kaynak Keşfi (60/100)
+- Üretici-Alıcı Eşleştirme (55/100)
+- ROI Hikâyesi (55/100)
+- Pilot Önceliklendirme (40/100)
+- Ürün Geri Besleme Döngüsü (18/100)
+- İtiraz Zekâsı (10/100)
 
 ## Outputs
 - `velrix_product_plan.json`

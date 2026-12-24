@@ -1,9 +1,9 @@
 [
   {
-    "priority": 2,
-    "action": "Deduplicate lead sources",
-    "reason": "Duplicate contacts and domains reduce campaign quality.",
-    "owner": "data_ops"
+    "priority": 1,
+    "action": "Run domain / role email discovery",
+    "reason": "13 rows still need enrichment.",
+    "owner": "research"
   },
   {
     "priority": 3,

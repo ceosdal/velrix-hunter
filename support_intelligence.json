@@ -2,6 +2,11 @@
   "reply_status": {},
   "send_status": {},
   "follow_up_stage": {},
-  "signal_types": [],
+  "signal_types": [
+    [
+      "UNKNOWN",
+      29
+    ]
+  ],
   "recurring_pains": []
 }

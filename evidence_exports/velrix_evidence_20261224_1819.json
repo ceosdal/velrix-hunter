@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-24T18:19:40",
+  "total_records": 29,
+  "status_counts": {
+    "READY_TO_SEND": 16,
+    "NEEDS_MANUAL_LOOKUP": 13
+  },
+  "follow_up_stage_counts": {
+    "0": 29
+  },
+  "outbox_eml_count": 11,
+  "outbox_followup_eml_count": 0
+}

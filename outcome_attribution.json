@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:54:46.262901+00:00",
+  "generated_at": "2026-12-24T18:19:40.157305+00:00",
   "funnel": {
-    "lead_rows": 0,
+    "lead_rows": 29,
     "matches_rows": 0,
-    "candidate_rows": 42,
+    "candidate_rows": 0,
     "pipeline_rows": 2,
     "sent": 0,
     "hot_rfq": 0,
@@ -11,12 +11,279 @@
     "opt_out": 0,
     "bounced": 0
   },
-  "by_signal": [],
-  "by_persona": [],
-  "by_country": [],
-  "by_domain": [],
-  "by_company": [],
+  "by_signal": [
+    {
+      "signal": "job_posting",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "mechanical processing & cnc in finning | lebus® germany",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "manual_lookup",
+      "rows": 13,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 100.0
+    },
+    {
+      "signal": "cnc machines buyers & importers in germany - go4worldbusiness",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "procurement manager - icdrachten.nl",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "pcb-productie & smt-assemblage nederland",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "sub contract precision cnc machining | cwm engineering ltd",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "iso 9001 subcontract machining company for quality parts",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "precision engineering suppliers uk: the buyer's guide",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "cnc machining & contract manufacturing in sweden | hestra teknik",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "lmab – contract manufacturing in wood | cnc, finishing, sweden",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "cnc manufacturing ab - cnc manufacturing",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "cnc machining & milling - fredriksons",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "sous-traitance usinage cnc pour la france – pièces tournées ...",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "certifications qualité en usinage cnc | iso 9001, iatf 16949 ...",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "le guide des certifications iso pour la sous-traitance de ...",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "usinage cnc de précision pour la france | precisionindparts",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    }
+  ],
+  "by_persona": [
+    {
+      "persona": "unknown",
+      "count": 29
+    }
+  ],
+  "by_country": [
+    {
+      "country": "Europe",
+      "count": 7
+    },
+    {
+      "country": "UK",
+      "count": 6
+    },
+    {
+      "country": "Netherlands",
+      "count": 5
+    },
+    {
+      "country": "France",
+      "count": 5
+    },
+    {
+      "country": "Sweden",
+      "count": 4
+    },
+    {
+      "country": "Germany",
+      "count": 2
+    }
+  ],
+  "by_domain": [
+    {
+      "domain": "mynaric.com",
+      "count": 1
+    },
+    {
+      "domain": "lebus-germany.com",
+      "count": 1
+    },
+    {
+      "domain": "mtdcnc.com",
+      "count": 1
+    },
+    {
+      "domain": "hb3dp.com",
+      "count": 1
+    },
+    {
+      "domain": "xflcnc.com",
+      "count": 1
+    },
+    {
+      "domain": "prnewswire.com",
+      "count": 1
+    },
+    {
+      "domain": "go4worldbusiness.com",
+      "count": 1
+    },
+    {
+      "domain": "icdrachten.nl",
+      "count": 1
+    }
+  ],
+  "by_company": [
+    {
+      "company": "Mynaric",
+      "count": 1
+    },
+    {
+      "company": "Lebus-germany",
+      "count": 1
+    },
+    {
+      "company": "Mtdcnc",
+      "count": 1
+    },
+    {
+      "company": "En",
+      "count": 1
+    },
+    {
+      "company": "Xflcnc",
+      "count": 1
+    },
+    {
+      "company": "Prnewswire",
+      "count": 1
+    },
+    {
+      "company": "Go4worldbusiness",
+      "count": 1
+    },
+    {
+      "company": "Icdrachten",
+      "count": 1
+    }
+  ],
   "recommendations": [
-    "Continue gathering signal; current volume is too small for strong attribution."
+    "Double down on job_posting because it has the strongest hot RFQ / reply signal."
   ]
 }

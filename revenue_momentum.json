@@ -1,8 +1,59 @@
 {
-  "generated_at": "2026-12-24T17:54:46.262896+00:00",
+  "generated_at": "2026-12-24T18:19:40.157301+00:00",
   "weighted_health_score": 0,
-  "signal_leadership": [],
+  "signal_leadership": [
+    {
+      "signal": "job_posting",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "mechanical processing & cnc in finning | lebus® germany",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "manual_lookup",
+      "rows": 13,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 100.0
+    },
+    {
+      "signal": "cnc machines buyers & importers in germany - go4worldbusiness",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    },
+    {
+      "signal": "procurement manager - icdrachten.nl",
+      "rows": 1,
+      "sent_rate": 0.0,
+      "reply_rate": 0.0,
+      "hot_rfq_rate": 0.0,
+      "opt_out_rate": 0.0,
+      "bounce_rate": 0.0,
+      "manual_lookup_rate": 0.0
+    }
+  ],
   "top_recommendations": [
-    "Continue gathering signal; current volume is too small for strong attribution."
+    "Double down on job_posting because it has the strongest hot RFQ / reply signal."
   ]
 }

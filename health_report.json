@@ -1,45 +1,23 @@
 {
-  "files": {
-    "leads_ready": {
-      "path": "leads_ready.csv",
-      "exists": true,
-      "row_count": 0,
-      "updated_at": "2026-12-24T17:54:45.877594+00:00"
-    },
-    "matches_ready": {
-      "path": "matches_ready.csv",
-      "exists": true,
-      "row_count": 0,
-      "updated_at": "2026-12-24T17:54:45.955203+00:00"
-    },
-    "candidates_review": {
-      "path": "candidates_review.csv",
-      "exists": true,
-      "row_count": 42,
-      "updated_at": "2026-12-24T17:51:17.978108+00:00"
-    },
-    "velrix_pipeline": {
-      "path": "velrix_pipeline.csv",
-      "exists": true,
-      "row_count": 2,
-      "updated_at": "2026-12-24T17:50:37.086911+00:00"
-    },
-    "alerted_hot_leads": {
-      "path": "alerted_hot_leads.json",
-      "exists": true,
-      "row_count": 0,
-      "updated_at": "2026-12-24T17:51:17.931319+00:00"
-    }
-  },
-  "recent_evidence": [
-    "velrix_evidence_20261224_1754.json",
-    "velrix_evidence_20261223_2217.json",
-    "velrix_evidence_20261223_2216.json"
-  ],
-  "has_data": true,
-  "summary_status": {
-    "total_leads": 0,
+  "generated_at": "2026-12-24T18:19:40.863388+00:00",
+  "severity": "green",
+  "counts": {
+    "action_queue": 0,
+    "retry_candidates": 0,
+    "dead_letters": 0,
+    "stale_items": 0,
+    "hot_replies": 0,
+    "replied": 0,
+    "opt_out": 0,
+    "bounced": 0,
     "sent": 0,
-    "hot_rfq": 0
+    "accounts_tracked": 0,
+    "suppression_count": 1
+  },
+  "thresholds": {
+    "stale_hours": 8,
+    "retry_hours": 24,
+    "hot_threshold": 80,
+    "max_retry_per_run": 40
   }
 }

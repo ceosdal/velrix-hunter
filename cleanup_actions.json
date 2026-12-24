@@ -1,12 +1,8 @@
-{
-  "generated_at": "2026-12-24T17:54:46.188803+00:00",
-  "dedupe_needed": true,
-  "missing_email_rows": 0,
-  "suppression_count": 1,
-  "manual_lookup_rows": 0,
-  "recommended_actions": [
-    "dedupe_email_and_domain_records",
-    "refresh_suppression_list",
-    "enrich_manual_lookup_records"
-  ]
-}
+[
+  {
+    "priority": 3,
+    "action": "Continue normal 15m pipeline",
+    "reason": "no stale, retry, or dead-letter items detected",
+    "owner": "velrix-autopilot"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-24T18:19:40.302867+00:00",
+  "target_count": 0,
+  "signal_count": 39,
+  "action_count": 0,
+  "priorities": [
+    {
+      "action_type": "followup",
+      "label": "Follow-up cadence",
+      "description": "Schedule the next touchpoint and set a concrete reminder.",
+      "priority_score": 89
+    },
+    {
+      "action_type": "crm_task",
+      "label": "CRM hygiene",
+      "description": "Open or update the account record, log context, and assign follow-up owner.",
+      "priority_score": 63
+    },
+    {
+      "action_type": "proposal",
+      "label": "Proposal pack",
+      "description": "Prepare a short proposal or pilot packet.",
+      "priority_score": 33
+    },
+    {
+      "action_type": "meeting",
+      "label": "Meeting pack",
+      "description": "Prepare a meeting brief and agenda.",
+      "priority_score": 18
+    },
+    {
+      "action_type": "payment_reminder",
+      "label": "Payment readiness",
+      "description": "Prepare payment follow-up wording and invoice readiness.",
+      "priority_score": 8
+    }
+  ],
+  "top_targets": [],
+  "default_actions": [
+    "Create CRM record and assign owner",
+    "Send personalized intro email",
+    "Schedule first follow-up",
+    "Prepare proposal / pilot packet",
+    "Prepare meeting briefing pack"
+  ]
+}

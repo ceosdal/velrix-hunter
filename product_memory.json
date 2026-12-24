@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T17:54:46.188803+00:00",
+  "updated_at": "2026-12-24T18:19:40.083827+00:00",
   "product_name": "Velrix Hunter",
   "current_focus": {
     "dominant_signal": "UNKNOWN",
-    "dominant_country": "UNKNOWN",
-    "dominant_company": "UNKNOWN",
+    "dominant_country": "Europe",
+    "dominant_company": "Mynaric",
     "hot_rfq": 0,
-    "manual_lookup_queue": 0
+    "manual_lookup_queue": 13
   },
   "recurring_problems": [],
-  "recommended_direction": "Continue collecting signal and testing message variants",
+  "recommended_direction": "Prioritize hot RFQ follow-up and domain enrichment",
   "experiments": [
     {
       "id": "subject_line_a_b_c",
@@ -79,10 +79,10 @@
   ],
   "next_best_actions": [
     {
-      "priority": 2,
-      "action": "Deduplicate lead sources",
-      "reason": "Duplicate contacts and domains reduce campaign quality.",
-      "owner": "data_ops"
+      "priority": 1,
+      "action": "Run domain / role email discovery",
+      "reason": "13 rows still need enrichment.",
+      "owner": "research"
     },
     {
       "priority": 3,
@@ -92,6 +92,12 @@
     }
   ],
   "product_backlog": [
+    {
+      "epic": "manual_lookup_acceleration",
+      "priority": 1,
+      "why": "There are lead rows that still need domain / email discovery.",
+      "next_step": "Run discover_local.py and enrich missing domains."
+    },
     {
       "epic": "telemetry_bus",
       "priority": 1,
@@ -133,12 +139,6 @@
       "priority": 2,
       "why": "Objections are product roadmap data.",
       "next_step": "Cluster objections by pricing, UX, integration, and trust."
-    },
-    {
-      "epic": "data_quality_guard",
-      "priority": 2,
-      "why": "Duplicate, invalid, and incomplete rows reduce automation quality.",
-      "next_step": "Automate dedupe, missing-field scoring, and suppression hygiene."
     }
   ]
 }

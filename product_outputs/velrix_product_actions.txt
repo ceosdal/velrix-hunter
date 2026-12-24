@@ -1,22 +1,26 @@
 Velrix Product Actions
 
-1. Build Üretici-Alıcı Eşleştirme — priority 50/100
-   - problem: Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.
-   - metric: Eşleşme başına yanıt oranı
-   - evidence: supplier:1, buyer:1, rfq:3, capacity:3, lead time:2
-2. Build Otonom Kaynak Keşfi — priority 30/100
+1. Build Otonom Kaynak Keşfi — priority 60/100
    - problem: Statik kaynak listeleri çabuk eskir ve yeni fırsatlar kaçırılır.
    - metric: Yeni kaynak/hafta
-   - evidence: source trust:2, watchlist:1, autonomous research:2
-3. Build ROI Hikâyesi — priority 25/100
+   - evidence: source trust:33, watchlist:1, autonomous research:2
+2. Build Üretici-Alıcı Eşleştirme — priority 55/100
+   - problem: Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.
+   - metric: Eşleşme başına yanıt oranı
+   - evidence: match:1, supplier:2, buyer:6, rfq:5, capacity:31, lead time:4
+3. Build ROI Hikâyesi — priority 55/100
    - problem: Ürün değerini sayı ile anlatmayan ekipler yatırım ve satışta zorlanır.
    - metric: Tahmini net fayda
-   - evidence: value:1, cost:2, hours:2
-4. Build Ürün Geri Besleme Döngüsü — priority 13/100
-   - problem: Sahadan gelen sinyaller ürüne otomatik geri yazılmazsa öğrenme yavaşlar.
-   - metric: Backlog-to-release cycle time
-   - evidence: attribution:1
-5. Build Pilot Önceliklendirme — priority 10/100
+   - evidence: value:2, cost:31, hours:31, time:1
+4. Build Pilot Önceliklendirme — priority 40/100
    - problem: Tüm adaylar aynı öncelikte değerlendirilirse satış ve pilot döngüsü yavaşlar.
    - metric: Pilot dönüşüm oranı
-   - evidence: trust_score:2
+   - evidence: priority:1, queue:1, trust_score:4, recommended_action:2
+5. Build Ürün Geri Besleme Döngüsü — priority 18/100
+   - problem: Sahadan gelen sinyaller ürüne otomatik geri yazılmazsa öğrenme yavaşlar.
+   - metric: Backlog-to-release cycle time
+   - evidence: telemetry:1, attribution:1
+6. Build İtiraz Zekâsı — priority 10/100
+   - problem: ERP var, bütçe yok, şimdi zamanı değil gibi itirazlar cevaplanmadığında satış kapanmaz.
+   - metric: İtiraz sonrası görüşme oranı
+   - evidence: trust:1, integration:1

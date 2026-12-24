@@ -1,5 +1,11 @@
 [
   {
+    "epic": "manual_lookup_acceleration",
+    "priority": 1,
+    "why": "There are lead rows that still need domain / email discovery.",
+    "next_step": "Run discover_local.py and enrich missing domains."
+  },
+  {
     "epic": "telemetry_bus",
     "priority": 1,
     "why": "Need one canonical event log for product, outreach, and outcomes.",

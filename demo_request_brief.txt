@@ -1,3 +1,11 @@
-=== VELRIX DEMO DATA REQUESTS (2026-12-24 17:54) ===
-Hedeflenen kayıt sayısı: 0
+=== VELRIX DEMO DATA REQUESTS (2026-12-24 18:19) ===
+Hedeflenen kayıt sayısı: 8
 
+- Auto-tehnika | France | info@auto-tehnika.com | lead | Velrix AI pilot çalışması için örnek süreç verisi — Auto-tehnika
+- Claro | UK | peter@claro.co.uk | lead | Velrix AI pilot çalışması için örnek süreç verisi — Claro
+- Cncmanufacturing | Sweden | info@cncmanufacturing.se | lead | Velrix AI pilot çalışması için örnek süreç verisi — Cncmanufacturing
+- Cwmengineering | UK | info@cwmengineering.co.uk | lead | Velrix AI pilot çalışması için örnek süreç verisi — Cwmengineering
+- Fredriksons | Sweden | information@fredriksons.se | lead | Velrix AI pilot çalışması için örnek süreç verisi — Fredriksons
+- Go4worldbusiness | Germany | shivrekhaventures@gmail.com | lead | Velrix AI pilot çalışması için örnek süreç verisi — Go4worldbusiness
+- Hestrateknik | Sweden | info@hestrateknik.se | lead | Velrix AI pilot çalışması için örnek süreç verisi — Hestrateknik
+- Icdrachten | Netherlands | info@icdrachten.nl | lead | Velrix AI pilot çalışması için örnek süreç verisi — Icdrachten

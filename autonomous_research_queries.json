@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-24T17:51:00.127378+00:00",
+  "generated_at": "2026-12-24T18:15:00.139975+00:00",
   "queries": [
-    {
-      "topic": "cnc",
-      "query": "cnc RFQ",
-      "intent": "sourcing"
-    },
-    {
-      "topic": "cnc",
-      "query": "cnc supplier",
-      "intent": "sourcing"
-    },
-    {
-      "topic": "cnc",
-      "query": "cnc manufacturer",
-      "intent": "market_research"
-    },
-    {
-      "topic": "cnc",
-      "query": "cnc Europe",
-      "intent": "market_research"
-    },
-    {
-      "topic": "cnc",
-      "query": "cnc Türkiye",
-      "intent": "market_research"
-    },
-    {
-      "topic": "cnc",
-      "query": "cnc benchmark",
-      "intent": "competitive_intel"
-    },
     {
       "topic": "https",
       "query": "https RFQ",
@@ -59,6 +29,36 @@
     {
       "topic": "https",
       "query": "https benchmark",
+      "intent": "competitive_intel"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc RFQ",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc supplier",
+      "intent": "sourcing"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc manufacturer",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc Europe",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc Türkiye",
+      "intent": "market_research"
+    },
+    {
+      "topic": "cnc",
+      "query": "cnc benchmark",
       "intent": "competitive_intel"
     },
     {

@@ -1,123 +1,130 @@
 {
-  "generated_at": "2026-12-24T17:51:00.128138+00:00",
+  "generated_at": "2026-12-24T18:15:00.140672+00:00",
   "memory": {
-    "generated_at": "2026-12-24T17:51:00.127164+00:00",
+    "generated_at": "2026-12-24T18:15:00.139771+00:00",
     "seed_terms": [
-      "cnc",
       "https",
+      "cnc",
       "com",
       "iso",
-      "velrix",
-      "machining",
-      "benchmark",
-      "sourcing",
-      "pcb",
-      "manufacturing",
-      "germany",
-      "kocaeli",
-      "capacity",
       "news",
       "signal",
-      "audited",
-      "initial",
-      "reply"
+      "velrix",
+      "machining",
+      "germany",
+      "supplier",
+      "sourcing",
+      "articles",
+      "google",
+      "rss",
+      "pcb",
+      "manufacturing",
+      "kocaeli",
+      "benchmark"
     ],
     "top_terms": [
       {
-        "term": "cnc",
-        "count": 358
+        "term": "https",
+        "count": 245
       },
       {
-        "term": "https",
-        "count": 343
+        "term": "cnc",
+        "count": 238
       },
       {
         "term": "com",
-        "count": 301
+        "count": 223
       },
       {
         "term": "iso",
-        "count": 269
-      },
-      {
-        "term": "velrix",
-        "count": 256
-      },
-      {
-        "term": "machining",
-        "count": 184
-      },
-      {
-        "term": "benchmark",
-        "count": 180
-      },
-      {
-        "term": "sourcing",
-        "count": 177
-      },
-      {
-        "term": "pcb",
-        "count": 175
-      },
-      {
-        "term": "manufacturing",
-        "count": 159
-      },
-      {
-        "term": "germany",
-        "count": 149
-      },
-      {
-        "term": "kocaeli",
-        "count": 146
-      },
-      {
-        "term": "capacity",
-        "count": 134
+        "count": 150
       },
       {
         "term": "news",
-        "count": 133
+        "count": 126
       },
       {
         "term": "signal",
+        "count": 123
+      },
+      {
+        "term": "velrix",
+        "count": 121
+      },
+      {
+        "term": "machining",
         "count": 120
       },
       {
-        "term": "audited",
-        "count": 116
-      },
-      {
-        "term": "initial",
-        "count": 116
-      },
-      {
-        "term": "reply",
-        "count": 116
+        "term": "germany",
+        "count": 115
       },
       {
         "term": "supplier",
         "count": 114
       },
       {
+        "term": "sourcing",
+        "count": 113
+      },
+      {
         "term": "articles",
-        "count": 110
+        "count": 109
+      },
+      {
+        "term": "google",
+        "count": 106
+      },
+      {
+        "term": "rss",
+        "count": 106
+      },
+      {
+        "term": "pcb",
+        "count": 105
+      },
+      {
+        "term": "manufacturing",
+        "count": 103
+      },
+      {
+        "term": "kocaeli",
+        "count": 99
+      },
+      {
+        "term": "benchmark",
+        "count": 92
+      },
+      {
+        "term": "quality",
+        "count": 68
+      },
+      {
+        "term": "procurement",
+        "count": 68
       }
     ],
     "top_source_candidates": [
       {
         "domain": "news.google.com",
-        "count": 138,
+        "count": 136,
         "max_score": 60,
         "topic": "com",
-        "example_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUVfRlF2eWZKdkg1ZUdaWGxFR1lZMWx4SnI1TkNOLWNCdTROd1ZPYmM4aVNYSFJfWm1acXRXS2hBUnZPeTg0UTJ0NkhEN3MxUDBiUEJRZXFmWkFfY2VPM0U2WXAwcHYwYmhNTkhNVjUtY0Y3ZUFTVlBrTGNuQ2k0U1ZqSFpOekxyTzYwNEl3T2g5aUZ1Yi1BejhwczZJdF80XzRzektSVmVuT3Rja0cwZ0ZFSU82b0dmWjhJSTVRcHZLby15blE?oc=5"
+        "example_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUota2RUVjl3cnlwdFRfLTJFRjVxUGs0SW52QnhzdWJRNE9sV0l0MXRHb0ZtSmpDVU9pNnRhU0FNQWpCQUI0enhXczJJWGpDU0tGT1gzaDdfQ2YtWTVVd0d5WVZGS1FZSktEVE9oMVdaenpBZWVmc241NzdjZDM3Umdxc0FnQWktQU9fZ0lLNEFYSncxTkI4U0xQdm0?oc=5"
       },
       {
         "domain": "github.com",
         "count": 8,
         "max_score": 53,
         "topic": "com",
-        "example_url": "https://github.com/solenopsys/converged"
+        "example_url": "https://github.com/ayoubighissou99/AssemblyAPI"
+      },
+      {
+        "domain": "tomshardware.com",
+        "count": 3,
+        "max_score": 27,
+        "topic": "com",
+        "example_url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions"
       },
       {
         "domain": "nytimes.com",
@@ -127,39 +134,11 @@
         "example_url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html"
       },
       {
-        "domain": "elimkeys.com",
+        "domain": "forbes.com",
         "count": 1,
         "max_score": 27,
-        "topic": "cnc",
-        "example_url": "https://www.elimkeys.com/"
-      },
-      {
-        "domain": "compassrouter.com",
-        "count": 1,
-        "max_score": 27,
-        "topic": "cnc",
-        "example_url": "https://www.compassrouter.com"
-      },
-      {
-        "domain": "build.link",
-        "count": 1,
-        "max_score": 27,
-        "topic": "cnc",
-        "example_url": "https://build.link/"
-      },
-      {
-        "domain": "getubo.com",
-        "count": 1,
-        "max_score": 9,
-        "topic": "cnc",
-        "example_url": "https://www.getubo.com/post/stylish-customizable-aluminum-enclosure-for-nvidia-jetson-nano"
-      },
-      {
-        "domain": "boingboing.net",
-        "count": 1,
-        "max_score": 27,
-        "topic": "cnc",
-        "example_url": "http://boingboing.net/2014/01/06/high-end-cnc-machines-cant-b.html"
+        "topic": "https",
+        "example_url": "https://www.forbes.com/sites/guneyyildiz/2026/10/23/before-an-ai-agent-answers-serenedb-and-the-20-million-request-problem/"
       },
       {
         "domain": "stylus.dev",
@@ -253,37 +232,58 @@
         "example_url": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis"
       },
       {
-        "domain": "messynessychic.com",
-        "count": 1,
-        "max_score": 13,
-        "topic": "https",
-        "example_url": "https://www.messynessychic.com/2021/07/08/the-secret-world-of-ghost-shift-midnight-manufacturing/"
-      },
-      {
-        "domain": "manufacturing.net",
-        "count": 1,
-        "max_score": 9,
-        "topic": "https",
-        "example_url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks"
-      },
-      {
-        "domain": "wired.com",
-        "count": 1,
-        "max_score": 9,
-        "topic": "https",
-        "example_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-      },
-      {
         "domain": "elixicad.realised.io",
         "count": 1,
         "max_score": 9,
         "topic": "https",
         "example_url": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly"
+      },
+      {
+        "domain": "petapixel.com",
+        "count": 1,
+        "max_score": 9,
+        "topic": "https",
+        "example_url": "https://petapixel.com/2026/12/09/kodak-to-manufacture-microfilm-once-more-amid-data-loss-and-cyberattack-threats/"
+      },
+      {
+        "domain": "wsj.com",
+        "count": 1,
+        "max_score": 9,
+        "topic": "https",
+        "example_url": "https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b"
+      },
+      {
+        "domain": "economist.com",
+        "count": 1,
+        "max_score": 9,
+        "topic": "https",
+        "example_url": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more"
+      },
+      {
+        "domain": "warnthecanary.com",
+        "count": 1,
+        "max_score": 9,
+        "topic": "https",
+        "example_url": "https://warnthecanary.com"
+      },
+      {
+        "domain": "en.wikipedia.org",
+        "count": 1,
+        "max_score": 9,
+        "topic": "https",
+        "example_url": "https://en.wikipedia.org/wiki/Manufactured_housing"
+      },
+      {
+        "domain": "theconversation.com",
+        "count": 1,
+        "max_score": 27,
+        "topic": "https",
+        "example_url": "https://theconversation.com/krampus-the-horned-and-furry-holiday-figure-of-european-tradition-has-taken-on-new-life-in-the-us-296213"
       }
     ],
     "item_count": 207,
     "query_count": 18,
-    "corpus_sample_count": 246
+    "corpus_sample_count": 215
   },
   "watchlist_size": 207
 }
