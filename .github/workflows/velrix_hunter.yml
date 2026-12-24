@@ -32,6 +32,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Platform self-dev engine
+        run: |
+          python platform_self_dev_engine.py
+
       - name: En güncel main'i al
         run: |
           git config user.name "Velrix Hunter Bot"
