@@ -1,0 +1,44 @@
+name: Velrix Social Autopilot
+
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: velrix-social-autopilot
+  cancel-in-progress: true
+
+jobs:
+  run-social:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python bagimliliklarini kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Sosyal medya motorunu calistir
+        run: |
+          python social_media_engine.py
+
+      - name: Sosyal medya ciktilarini GitHub'a kaydet
+        run: |
+          git config user.name "Velrix Social Bot"
+          git config user.email "bot@velrix-ai.com"
+          git add social_media_config.json product_outputs/social_media_memory.json product_outputs/social_media_trend_feed.json product_outputs/social_media_queue.csv product_outputs/social_media_brief.md product_outputs/social_media_storyboards.md
+          git diff --staged --quiet || git commit -m "chore: social media content refresh"
+          git push origin HEAD:main
