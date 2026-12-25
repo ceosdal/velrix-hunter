@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: velrix-hunter-autopilot
+  group: velrix-hunter-autopilot-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
