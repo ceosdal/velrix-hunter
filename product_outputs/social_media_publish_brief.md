@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-25T15:33:39.445998+00:00`
+Generated at: `2026-12-25T21:11:15.149596+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,28 +8,32 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 60fab937193d70e7 | webhook_primary | skipped | Kurucu / build in public | AI chatbots can give safe medical advice — until they get pushback - STAT
+- 2d25ffadea72af2b | webhook_primary | skipped | Güven ve kanıt | A Sonnet for Another Machine - OpenAI
 
-Türkiye’de en büyü
-- 1d442c3fb1a73af3 | webhook_primary | skipped | Kurucu / build in public | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
+Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
 
-Doğru alıcıyı
-- 617cbbb3cc94e086 | webhook_primary | skipped | Kurucu / build in public | Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseSco
-- 8a17a0c78eebcbf8 | webhook_primary | skipped | Kurucu / build in public | İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız 
-- 35ab588d916796e3 | webhook_primary | skipped | Kurucu / build in public | Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e
 
-Doğru eşleşme bul
-- da10d6032310daca | webhook_primary | skipped | Kurucu / build in public | Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters
+- 39879537a3596d7b | webhook_primary | skipped | Güven ve kanıt | AI Santa chatbots becoming a holiday trend - NBC News
 
-Bu 5 hata ROI’yi 
-- 38ee0e262bccd667 | webhook_primary | skipped | Kurucu / build in public | AI Santa chatbots becoming a holiday trend - NBC News
+Bu 5 hata ROI’yi sessizce bitiriyor.
 
-Bugün hangi kayıp görünmez?
+Velrix AI 
+- fd4ecc082479808e | webhook_primary | skipped | Güven ve kanıt | As contractors embrace AI to write proposals, agencies turn to live presentations - Federal News Networ
+- 1bb49b4955cc93c2 | webhook_primary | skipped | Güven ve kanıt | Gen Z’s love affair with AI is hitting a wall - The Hill
 
-Velrix AI
-- d7bf525586561ff7 | webhook_primary | skipped | Kurucu / build in public | İran'dan yapay zeka altyapısına saldırı tehdidi - Hürriyet
+Bir problem tekrar ediyorsa, çoğu zaman veri 
+- 396c3e097bf4e9eb | webhook_primary | skipped | Güven ve kanıt | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
 
-Bir problem tekrar ediyorsa, çoğu
+Aynı kay
+- 4dfc9d8487144928 | webhook_primary | skipped | Güven ve kanıt | Yapay zeka çağında üniversitelerin geleceği: 4 senaryo ortaya kondu - Euronews.com
+
+Neden bazı fabrikal
+- b634a02367f78aa6 | webhook_primary | skipped | Güven ve kanıt | İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız - Rudaw
+
+T
+- fce4377379ffa9db | webhook_primary | skipped | Güven ve kanıt | Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e
+
+Bir problem tekrar ediyorsa
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
