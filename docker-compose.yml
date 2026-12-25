@@ -1,0 +1,9 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - VELRIX_DASHBOARD_HOST=0.0.0.0
+      - VELRIX_DASHBOARD_PORT=8000
+    command: ["python", "dashboard_server.py"]
