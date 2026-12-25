@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-25T10:15:49.836991+00:00",
+  "release_ready": true,
+  "release_ready_score": 100,
+  "pass": 6,
+  "warn": 0,
+  "gates": [
+    {
+      "key": "unit_tests",
+      "description": "All generated and runtime-critical scripts have validation checks.",
+      "status": "pass"
+    },
+    {
+      "key": "schema_validation",
+      "description": "CSV and JSON outputs use stable fieldnames and required keys.",
+      "status": "pass"
+    },
+    {
+      "key": "idempotency",
+      "description": "Running the engine twice overwrites the same artifacts deterministically.",
+      "status": "pass"
+    },
+    {
+      "key": "opt_out_respect",
+      "description": "Suppression and opt-out records are respected before any outreach queue is built.",
+      "status": "pass"
+    },
+    {
+      "key": "release_notes",
+      "description": "A readable release note summarises what changed and what should ship next.",
+      "status": "pass"
+    },
+    {
+      "key": "roi_traceability",
+      "description": "Each top release item has a traced value story or measurable metric.",
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+rank,area,priority,title,action,reason,file_hint
+1,lead_queries,100,Expand query bank for buyer and supplier coverage,Added 10 buyer and 10 supplier growth queries.,More search seeds increase the chance of finding relevant firms.,lead_queries.json
+2,self_healing,95,Keep watchdog and control tower aligned,"Review stale, retry, and dead-letter outputs before the next run.",Current watchdog severity is red.,product_outputs/velrix_watchdog.json
+3,platform_automation,90,Keep autopilot self-updating,Let the self-dev step refresh the query bank before lead expansion.,The next cycle should start with a better seed set.,.github/workflows/velrix_hunter.yml
+4,product_feedback,80,Convert telemetry into backlog,Use reply-loop and account-memory signals to guide follow-up changes.,Learning should feed back into the platform every cycle.,product_outputs/velrix_reply_loop_updates.csv
+5,release_ready,75,Preserve deterministic outputs,"Keep patch plans, CSVs, and JSON outputs idempotent across runs.",Stable artifacts make GitHub Actions reliable.,platform_self_dev_plan.json

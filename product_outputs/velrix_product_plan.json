@@ -1,122 +1,77 @@
 {
-  "generated_at": "2026-12-24T18:19:40.200683+00:00",
-  "corpus_metrics": {
-    "files_read": 6,
-    "json_objects": 40,
-    "csv_rows": 31
-  },
-  "feature_count": 6,
-  "top_features": [
+  "generated_at": "2026-12-25T10:15:49.773674+00:00",
+  "items": [
     {
-      "category": "source_discovery",
-      "title": "Otonom Kaynak Keşfi",
-      "problem": "Statik kaynak listeleri çabuk eskir ve yeni fırsatlar kaçırılır.",
-      "solution": "Sistem yeni kaynakları kendi bulur, skorlar ve watchlist oluşturur.",
-      "acceptance": [
-        "Yeni kaynak en az iki farklı public feed veya yerel veri dosyasından önerilebilir.",
-        "Her kaynak için güven skoru, konu etiketi ve son görülme zamanı vardır.",
-        "Kullanıcı watchlist çıktısını tek dosyada görebilir."
+      "key": "source_discovery",
+      "feature": "Kaynak keşfi ve watchlist",
+      "priority_score": 100,
+      "problem": "Yeni fırsatlar için statik kaynaklara bağımlılık.",
+      "metric": "week-over-week new source growth",
+      "acceptance_criteria": [
+        "Kaynak keşfi yeni feed ve yerel dosyalardan otomatik üretilir.",
+        "Her kaynak için güven skoru ve kanıt saklanır."
       ],
-      "metric": "Yeni kaynak/hafta",
-      "priority_score": 60,
-      "reasons": [
-        "source trust:33",
-        "watchlist:1",
-        "autonomous research:2"
-      ]
+      "notes": "hits=119; action=continue"
     },
     {
-      "category": "matchmaking",
-      "title": "Üretici-Alıcı Eşleştirme",
-      "problem": "Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.",
-      "solution": "İhtiyaç ve kapasite skoru ile eşleşme önerileri üretir.",
-      "acceptance": [
-        "Eşleşme skoru 0-100 arası hesaplanır.",
-        "En az üç neden açıklaması üretilir.",
-        "Aynı hedef tekrar işlenmez."
+      "key": "matchmaking",
+      "feature": "Alıcı-üretici eşleştirme",
+      "priority_score": 100,
+      "problem": "Talep ile kapasite elle eşleşiyor.",
+      "metric": "match response rate",
+      "acceptance_criteria": [
+        "Eşleşme skoru 0-100 aralığında hesaplanır.",
+        "Her eşleşme için en az üç gerekçe gösterilir."
       ],
-      "metric": "Eşleşme başına yanıt oranı",
-      "priority_score": 55,
-      "reasons": [
-        "match:1",
-        "supplier:2",
-        "buyer:6",
-        "rfq:5",
-        "capacity:31",
-        "lead time:4"
-      ]
+      "notes": "hits=264; action=continue"
     },
     {
-      "category": "roi_story",
-      "title": "ROI Hikâyesi",
-      "problem": "Ürün değerini sayı ile anlatmayan ekipler yatırım ve satışta zorlanır.",
-      "solution": "Saat, hata, gecikme ve maliyet kazanımını tek çatı altında raporlar.",
-      "acceptance": [
-        "Tahmini kazanç TL veya EUR bazında ifade edilir.",
-        "Ürün briefinde önce/sonra etkisi bulunur.",
-        "Süreçler için insan diliyle anlatım sağlanır."
+      "key": "pilot_priority",
+      "feature": "Pilot önceliklendirme",
+      "priority_score": 100,
+      "problem": "Pilot hedefleri yeterince önceliklenmiyor.",
+      "metric": "pilot conversion rate",
+      "acceptance_criteria": [
+        "En yüksek fırsatlı hedefler otomatik sıralanır.",
+        "Her hedef için recommended_action alanı bulunur."
       ],
-      "metric": "Tahmini net fayda",
-      "priority_score": 55,
-      "reasons": [
-        "value:2",
-        "cost:31",
-        "hours:31",
-        "time:1"
-      ]
+      "notes": "hits=94; action=continue"
     },
     {
-      "category": "pilot_priority",
-      "title": "Pilot Önceliklendirme",
-      "problem": "Tüm adaylar aynı öncelikte değerlendirilirse satış ve pilot döngüsü yavaşlar.",
-      "solution": "Trust, urgency ve match skorunu birleştirerek ilk 10 hedefi seçer.",
-      "acceptance": [
-        "Pilot puanı 0-100 aralığında hesaplanır.",
-        "Hedefler recommended_action ile sınıflanır.",
-        "Kuyruk CSV ve md brief üretilir."
+      "key": "objection_handling",
+      "feature": "İtiraz yanıtı ve playbook",
+      "priority_score": 100,
+      "problem": "Sık itirazlar standart ve güven veren bir yapıya dönmüyor.",
+      "metric": "reply-after-objection rate",
+      "acceptance_criteria": [
+        "En az beş itiraz kategorisi desteklenir.",
+        "Kısa cevap ve takip notu üretilir."
       ],
-      "metric": "Pilot dönüşüm oranı",
-      "priority_score": 40,
-      "reasons": [
-        "priority:1",
-        "queue:1",
-        "trust_score:4",
-        "recommended_action:2"
-      ]
+      "notes": "hits=29; action=continue"
     },
     {
-      "category": "product_feedback",
-      "title": "Ürün Geri Besleme Döngüsü",
-      "problem": "Sahadan gelen sinyaller ürüne otomatik geri yazılmazsa öğrenme yavaşlar.",
-      "solution": "Telemetry ve outcome sinyallerini backlog maddelerine dönüştürür.",
-      "acceptance": [
-        "Her backlog maddesi bir kaynak kanıtı ile ilişkilidir.",
-        "Öncelik ve sahiplik alanları bulunur.",
-        "PRD ve aksiyon listesi otomatik üretilir."
+      "key": "roi_story",
+      "feature": "ROI hikâyesi ve değer anlatımı",
+      "priority_score": 100,
+      "problem": "Değer anlatımı sayısal ve operasyonel değil.",
+      "metric": "estimated net value",
+      "acceptance_criteria": [
+        "Tahmini tasarruf TL/EUR bazında verilir.",
+        "Önce/sonra etkisi tek sayfada görünür."
       ],
-      "metric": "Backlog-to-release cycle time",
-      "priority_score": 18,
-      "reasons": [
-        "telemetry:1",
-        "attribution:1"
-      ]
+      "notes": "hits=106; action=continue"
     },
     {
-      "category": "objection_handling",
-      "title": "İtiraz Zekâsı",
-      "problem": "ERP var, bütçe yok, şimdi zamanı değil gibi itirazlar cevaplanmadığında satış kapanmaz.",
-      "solution": "Sık görülen itirazlara kısa, güven veren ve düşük baskılı cevaplar üretir.",
-      "acceptance": [
-        "En az 5 itiraz kategorisi desteklenir.",
-        "Her kategori için önerilen yanıt ve takip notu vardır.",
-        "Çıktı md ve json formatında saklanır."
+      "key": "product_feedback",
+      "feature": "Ürün geri besleme döngüsü",
+      "priority_score": 100,
+      "problem": "Sahadan gelen sinyal otomatik ürün geliştirmeye dönüşmüyor.",
+      "metric": "backlog-to-release cycle time",
+      "acceptance_criteria": [
+        "Telemetry maddeleri backlog'a dönüşür.",
+        "Backlog maddeleri kanıt ile ilişkilidir."
       ],
-      "metric": "İtiraz sonrası görüşme oranı",
-      "priority_score": 10,
-      "reasons": [
-        "trust:1",
-        "integration:1"
-      ]
+      "notes": "hits=23; action=continue"
     }
   ]
 }

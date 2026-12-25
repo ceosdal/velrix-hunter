@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T18:19:40.832747+00:00",
+  "generated_at": "2026-12-25T10:15:50.865797+00:00",
   "release_ready": false,
-  "pass_count": 3,
-  "warn_count": 5,
+  "pass_count": 6,
+  "warn_count": 2,
   "checks": [
     {
       "artifact": "velrix_action_queue.csv",
@@ -36,21 +36,21 @@
     },
     {
       "artifact": "velrix_quality_gate.json",
-      "status": "WARN",
-      "size_bytes": 0,
-      "note": "missing or empty"
+      "status": "PASS",
+      "size_bytes": 1360,
+      "note": "available"
     },
     {
       "artifact": "velrix_deployment_plan.json",
-      "status": "WARN",
-      "size_bytes": 0,
-      "note": "missing or empty"
+      "status": "PASS",
+      "size_bytes": 3160,
+      "note": "available"
     },
     {
       "artifact": "velrix_product_engine_pack.json",
-      "status": "WARN",
-      "size_bytes": 0,
-      "note": "missing or empty"
+      "status": "PASS",
+      "size_bytes": 2826,
+      "note": "available"
     }
   ],
   "account_memory_exists": true,

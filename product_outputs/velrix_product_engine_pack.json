@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-25T10:15:49.772870+00:00",
+  "summary": {
+    "signals_observed": 47,
+    "feature_count": 6,
+    "top_feature": "Kaynak keşfi ve watchlist"
+  },
+  "features": [
+    {
+      "key": "source_discovery",
+      "feature": "Kaynak keşfi ve watchlist",
+      "priority_score": 100,
+      "problem": "Yeni fırsatlar için statik kaynaklara bağımlılık.",
+      "metric": "week-over-week new source growth",
+      "acceptance_criteria": [
+        "Kaynak keşfi yeni feed ve yerel dosyalardan otomatik üretilir.",
+        "Her kaynak için güven skoru ve kanıt saklanır."
+      ],
+      "notes": "hits=119; action=continue"
+    },
+    {
+      "key": "matchmaking",
+      "feature": "Alıcı-üretici eşleştirme",
+      "priority_score": 100,
+      "problem": "Talep ile kapasite elle eşleşiyor.",
+      "metric": "match response rate",
+      "acceptance_criteria": [
+        "Eşleşme skoru 0-100 aralığında hesaplanır.",
+        "Her eşleşme için en az üç gerekçe gösterilir."
+      ],
+      "notes": "hits=264; action=continue"
+    },
+    {
+      "key": "pilot_priority",
+      "feature": "Pilot önceliklendirme",
+      "priority_score": 100,
+      "problem": "Pilot hedefleri yeterince önceliklenmiyor.",
+      "metric": "pilot conversion rate",
+      "acceptance_criteria": [
+        "En yüksek fırsatlı hedefler otomatik sıralanır.",
+        "Her hedef için recommended_action alanı bulunur."
+      ],
+      "notes": "hits=94; action=continue"
+    },
+    {
+      "key": "objection_handling",
+      "feature": "İtiraz yanıtı ve playbook",
+      "priority_score": 100,
+      "problem": "Sık itirazlar standart ve güven veren bir yapıya dönmüyor.",
+      "metric": "reply-after-objection rate",
+      "acceptance_criteria": [
+        "En az beş itiraz kategorisi desteklenir.",
+        "Kısa cevap ve takip notu üretilir."
+      ],
+      "notes": "hits=29; action=continue"
+    },
+    {
+      "key": "roi_story",
+      "feature": "ROI hikâyesi ve değer anlatımı",
+      "priority_score": 100,
+      "problem": "Değer anlatımı sayısal ve operasyonel değil.",
+      "metric": "estimated net value",
+      "acceptance_criteria": [
+        "Tahmini tasarruf TL/EUR bazında verilir.",
+        "Önce/sonra etkisi tek sayfada görünür."
+      ],
+      "notes": "hits=106; action=continue"
+    },
+    {
+      "key": "product_feedback",
+      "feature": "Ürün geri besleme döngüsü",
+      "priority_score": 100,
+      "problem": "Sahadan gelen sinyal otomatik ürün geliştirmeye dönüşmüyor.",
+      "metric": "backlog-to-release cycle time",
+      "acceptance_criteria": [
+        "Telemetry maddeleri backlog'a dönüşür.",
+        "Backlog maddeleri kanıt ile ilişkilidir."
+      ],
+      "notes": "hits=23; action=continue"
+    }
+  ]
+}

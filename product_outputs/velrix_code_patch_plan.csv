@@ -1,0 +1,7 @@
+rank,category,change_target,patch_type,source_evidence,status
+1,platform_research,Expand source discovery loop,implementation_plan,watchlist | source | discover,ready_for_code_or_prompt_update
+2,core_product,Improve buyer-supplier matching,implementation_plan,match | supplier | buyer,ready_for_code_or_prompt_update
+3,sales_motion,Rank pilots by ROI,implementation_plan,pilot | priority | queue,ready_for_code_or_prompt_update
+4,sales_motion,Standardize objection replies,implementation_plan,objection | budget | integration,ready_for_code_or_prompt_update
+5,sales_motion,Strengthen ROI story,implementation_plan,roi | value | cost,ready_for_code_or_prompt_update
+6,learning_loop,Close the feedback loop,implementation_plan,telemetry | attribution | dashboard,ready_for_code_or_prompt_update

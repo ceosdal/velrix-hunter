@@ -1,0 +1,7 @@
+feature,estimated_hours_saved_per_month,quality_gain_score,value_statement,priority_score
+Kaynak keşfi ve watchlist,13,10.0,Yeni fırsatlar için statik kaynaklara bağımlılık.,100
+Alıcı-üretici eşleştirme,13,10.0,Talep ile kapasite elle eşleşiyor.,100
+Pilot önceliklendirme,13,10.0,Pilot hedefleri yeterince önceliklenmiyor.,100
+İtiraz yanıtı ve playbook,13,10.0,Sık itirazlar standart ve güven veren bir yapıya dönmüyor.,100
+ROI hikâyesi ve değer anlatımı,13,10.0,Değer anlatımı sayısal ve operasyonel değil.,100
+Ürün geri besleme döngüsü,13,10.0,Sahadan gelen sinyal otomatik ürün geliştirmeye dönüşmüyor.,100

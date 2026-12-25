@@ -3,15 +3,15 @@ Velrix Product Actions
 1. Build Otonom Kaynak Keşfi — priority 60/100
    - problem: Statik kaynak listeleri çabuk eskir ve yeni fırsatlar kaçırılır.
    - metric: Yeni kaynak/hafta
-   - evidence: source trust:33, watchlist:1, autonomous research:2
+   - evidence: source trust:33, watchlist:1, autonomous research:3, discovery:1
 2. Build Üretici-Alıcı Eşleştirme — priority 55/100
    - problem: Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.
    - metric: Eşleşme başına yanıt oranı
-   - evidence: match:1, supplier:2, buyer:6, rfq:5, capacity:31, lead time:4
+   - evidence: match:1, supplier:2, buyer:7, rfq:5, capacity:31, lead time:4
 3. Build ROI Hikâyesi — priority 55/100
    - problem: Ürün değerini sayı ile anlatmayan ekipler yatırım ve satışta zorlanır.
    - metric: Tahmini net fayda
-   - evidence: value:2, cost:31, hours:31, time:1
+   - evidence: value:2, cost:31, hours:32, time:1
 4. Build Pilot Önceliklendirme — priority 40/100
    - problem: Tüm adaylar aynı öncelikte değerlendirilirse satış ve pilot döngüsü yavaşlar.
    - metric: Pilot dönüşüm oranı

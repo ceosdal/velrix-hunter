@@ -1,9 +1,9 @@
 # Velrix Quality Gate
 
-Generated at: `2026-12-24T18:19:40.832747+00:00`
+Generated at: `2026-12-25T10:15:50.865797+00:00`
 
 Release ready: **False**
-Pass: **3** | Warn: **5**
+Pass: **6** | Warn: **2**
 
 | Artifact | Status | Size | Note |
 |---|---|---:|---|
@@ -12,6 +12,6 @@ Pass: **3** | Warn: **5**
 | velrix_reply_loop_updates.csv | WARN | 0 | missing or empty |
 | velrix_account_memory.json | PASS | 16540 | available |
 | velrix_objection_learning.json | PASS | 2619 | available |
-| velrix_quality_gate.json | WARN | 0 | missing or empty |
-| velrix_deployment_plan.json | WARN | 0 | missing or empty |
-| velrix_product_engine_pack.json | WARN | 0 | missing or empty |
+| velrix_quality_gate.json | PASS | 1360 | available |
+| velrix_deployment_plan.json | PASS | 3160 | available |
+| velrix_product_engine_pack.json | PASS | 2826 | available |

@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24T18:19:40.302867+00:00",
+  "generated_at": "2026-12-25T10:15:49.939713+00:00",
   "target_count": 0,
-  "signal_count": 39,
+  "signal_count": 53,
   "action_count": 0,
   "priorities": [
-    {
-      "action_type": "followup",
-      "label": "Follow-up cadence",
-      "description": "Schedule the next touchpoint and set a concrete reminder.",
-      "priority_score": 89
-    },
     {
       "action_type": "crm_task",
       "label": "CRM hygiene",
       "description": "Open or update the account record, log context, and assign follow-up owner.",
-      "priority_score": 63
+      "priority_score": 100
+    },
+    {
+      "action_type": "followup",
+      "label": "Follow-up cadence",
+      "description": "Schedule the next touchpoint and set a concrete reminder.",
+      "priority_score": 97
     },
     {
       "action_type": "proposal",
       "label": "Proposal pack",
       "description": "Prepare a short proposal or pilot packet.",
-      "priority_score": 33
+      "priority_score": 45
     },
     {
       "action_type": "meeting",
       "label": "Meeting pack",
       "description": "Prepare a meeting brief and agenda.",
-      "priority_score": 18
+      "priority_score": 20
     },
     {
       "action_type": "payment_reminder",

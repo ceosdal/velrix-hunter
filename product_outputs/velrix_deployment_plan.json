@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-25T10:15:49.837008+00:00",
+  "source_files": [
+    "product_outputs/velrix_product_plan.json",
+    "product_outputs/velrix_product_backlog.csv",
+    "product_outputs/velrix_product_brief.md",
+    "product_outputs/velrix_prd.md",
+    "product_outputs/velrix_product_actions.txt",
+    "product_outputs/velrix_product_engine_pack.json",
+    "product_outputs/velrix_product_engine_brief.md",
+    "product_outputs/velrix_release_notes.md",
+    "product_outputs/velrix_sales_pitch.md",
+    "product_outputs/velrix_roi_worksheet.csv",
+    "product_outputs/velrix_demo_script.md",
+    "product_outputs/velrix_pilot_plan.md",
+    "product_outputs/velrix_support_faq.md",
+    "autonomous_research.json",
+    "autonomous_research_brief.md",
+    "telemetry_snapshot.json",
+    "outcome_attribution.json",
+    "product_dashboard.json",
+    "velrix_brief.txt",
+    "velrix_pipeline.csv",
+    "leads_ready.csv",
+    "matches_ready.csv"
+  ],
+  "task_count": 6,
+  "top_tasks": [
+    {
+      "category": "platform_research",
+      "key": "source_discovery",
+      "title": "Expand source discovery loop",
+      "priority_score": 100,
+      "evidence": [
+        "watchlist",
+        "source",
+        "discover"
+      ],
+      "recommendation": "connect product outputs to a lightweight implementation tracker"
+    },
+    {
+      "category": "core_product",
+      "key": "matchmaking",
+      "title": "Improve buyer-supplier matching",
+      "priority_score": 100,
+      "evidence": [
+        "match",
+        "supplier",
+        "buyer"
+      ],
+      "recommendation": "push release candidates only after quality gates pass"
+    },
+    {
+      "category": "sales_motion",
+      "key": "pilot_priority",
+      "title": "Rank pilots by ROI",
+      "priority_score": 100,
+      "evidence": [
+        "pilot",
+        "priority",
+        "queue"
+      ],
+      "recommendation": "generate CRM tasks from pilot and demo queues"
+    },
+    {
+      "category": "sales_motion",
+      "key": "objection_handling",
+      "title": "Standardize objection replies",
+      "priority_score": 100,
+      "evidence": [
+        "objection",
+        "budget",
+        "integration"
+      ],
+      "recommendation": "maintain a single source of truth for roadmap decisions"
+    },
+    {
+      "category": "sales_motion",
+      "key": "roi_story",
+      "title": "Strengthen ROI story",
+      "priority_score": 100,
+      "evidence": [
+        "roi",
+        "value",
+        "cost"
+      ],
+      "recommendation": "link telemetry outcomes to backlog priority changes"
+    },
+    {
+      "category": "learning_loop",
+      "key": "product_feedback",
+      "title": "Close the feedback loop",
+      "priority_score": 100,
+      "evidence": [
+        "telemetry",
+        "attribution",
+        "dashboard"
+      ],
+      "recommendation": "link telemetry outcomes to backlog priority changes"
+    }
+  ],
+  "quality_gate_score": 100,
+  "distribution_channels": [
+    "linkedin",
+    "email",
+    "website",
+    "pitch",
+    "pilot"
+  ],
+  "revenue_modes": [
+    "pilot_fee",
+    "setup_fee",
+    "monthly_subscription",
+    "success_fee",
+    "consulting_package"
+  ]
+}

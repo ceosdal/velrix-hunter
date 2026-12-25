@@ -3,124 +3,687 @@
     {
       "label": "EU industrial buyers",
       "query": "industrial buyer RFQ Europe manufacturing machinery OEM supplier",
-      "countries": ["Germany", "Italy", "France", "Netherlands", "Spain", "Poland"],
-      "keywords": ["RFQ", "quote", "supplier", "OEM", "contract manufacturing"]
+      "countries": [
+        "Germany",
+        "Italy",
+        "France",
+        "Netherlands",
+        "Spain",
+        "Poland"
+      ],
+      "keywords": [
+        "RFQ",
+        "quote",
+        "supplier",
+        "OEM",
+        "contract manufacturing"
+      ]
     },
     {
       "label": "Automotive tier buyers",
       "query": "automotive tier 1 tier 2 sourcing buyer Europe supplier",
-      "countries": ["Germany", "Czech Republic", "Slovakia", "Hungary", "Romania"],
-      "keywords": ["Tier 1", "Tier 2", "sourcing", "PPAP", "APQP"]
+      "countries": [
+        "Germany",
+        "Czech Republic",
+        "Slovakia",
+        "Hungary",
+        "Romania"
+      ],
+      "keywords": [
+        "Tier 1",
+        "Tier 2",
+        "sourcing",
+        "PPAP",
+        "APQP"
+      ]
     },
     {
       "label": "White goods buyers",
       "query": "home appliance procurement buyer manufacturing supplier Europe",
-      "countries": ["Germany", "Poland", "Italy", "Turkey"],
-      "keywords": ["appliance", "procurement", "manufacturer", "volume order"]
+      "countries": [
+        "Germany",
+        "Poland",
+        "Italy",
+        "Turkey"
+      ],
+      "keywords": [
+        "appliance",
+        "procurement",
+        "manufacturer",
+        "volume order"
+      ]
     },
     {
       "label": "Metal fabrication buyers",
       "query": "sheet metal fabrication buyer Europe laser cutting bending supplier",
-      "countries": ["Germany", "Austria", "Switzerland", "Belgium"],
-      "keywords": ["laser cutting", "sheet metal", "abkant", "CNC", "fabrication"]
+      "countries": [
+        "Germany",
+        "Austria",
+        "Switzerland",
+        "Belgium"
+      ],
+      "keywords": [
+        "laser cutting",
+        "sheet metal",
+        "abkant",
+        "CNC",
+        "fabrication"
+      ]
     },
     {
       "label": "Packaging buyers",
       "query": "packaging materials buyer Europe carton film label supplier",
-      "countries": ["Germany", "France", "Italy", "Netherlands"],
-      "keywords": ["packaging", "carton", "film", "label", "printing"]
+      "countries": [
+        "Germany",
+        "France",
+        "Italy",
+        "Netherlands"
+      ],
+      "keywords": [
+        "packaging",
+        "carton",
+        "film",
+        "label",
+        "printing"
+      ]
     },
     {
       "label": "Food processing buyers",
       "query": "food processing equipment buyer Europe industrial supplier",
-      "countries": ["Germany", "France", "Spain", "Italy"],
-      "keywords": ["food processing", "equipment", "industrial", "line", "hygienic"]
+      "countries": [
+        "Germany",
+        "France",
+        "Spain",
+        "Italy"
+      ],
+      "keywords": [
+        "food processing",
+        "equipment",
+        "industrial",
+        "line",
+        "hygienic"
+      ]
     },
     {
       "label": "Textile buyers",
       "query": "textile sourcing buyer apparel manufacturing supplier Europe",
-      "countries": ["Italy", "Spain", "Portugal", "France"],
-      "keywords": ["textile", "apparel", "garment", "sourcing", "manufacturing"]
+      "countries": [
+        "Italy",
+        "Spain",
+        "Portugal",
+        "France"
+      ],
+      "keywords": [
+        "textile",
+        "apparel",
+        "garment",
+        "sourcing",
+        "manufacturing"
+      ]
     },
     {
       "label": "Construction buyers",
       "query": "construction materials buyer Europe supplier RFQ",
-      "countries": ["Germany", "Netherlands", "Belgium", "France"],
-      "keywords": ["construction", "materials", "RFQ", "project", "tender"]
+      "countries": [
+        "Germany",
+        "Netherlands",
+        "Belgium",
+        "France"
+      ],
+      "keywords": [
+        "construction",
+        "materials",
+        "RFQ",
+        "project",
+        "tender"
+      ]
     },
     {
       "label": "Medical device buyers",
       "query": "medical device procurement buyer manufacturing supplier Europe",
-      "countries": ["Germany", "Switzerland", "France", "Ireland"],
-      "keywords": ["medical device", "procurement", "ISO", "quality", "supplier"]
+      "countries": [
+        "Germany",
+        "Switzerland",
+        "France",
+        "Ireland"
+      ],
+      "keywords": [
+        "medical device",
+        "procurement",
+        "ISO",
+        "quality",
+        "supplier"
+      ]
     },
     {
       "label": "Spare parts buyers",
       "query": "industrial spare parts buyer Europe sourcing supplier",
-      "countries": ["Germany", "Poland", "Italy", "Czech Republic"],
-      "keywords": ["spare parts", "sourcing", "industrial", "maintenance", "procurement"]
+      "countries": [
+        "Germany",
+        "Poland",
+        "Italy",
+        "Czech Republic"
+      ],
+      "keywords": [
+        "spare parts",
+        "sourcing",
+        "industrial",
+        "maintenance",
+        "procurement"
+      ]
+    },
+    {
+      "label": "Industrial automation buyers",
+      "query": "industrial automation buyer Europe PLC robotics controls supplier",
+      "countries": [
+        "Germany",
+        "Italy",
+        "France",
+        "Netherlands"
+      ],
+      "keywords": [
+        "automation",
+        "PLC",
+        "robotics",
+        "controls",
+        "supplier"
+      ]
+    },
+    {
+      "label": "HVAC buyers",
+      "query": "HVAC procurement buyer Europe climate systems supplier",
+      "countries": [
+        "Germany",
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "keywords": [
+        "HVAC",
+        "climate",
+        "ventilation",
+        "heating",
+        "cooling"
+      ]
+    },
+    {
+      "label": "Renewable energy buyers",
+      "query": "renewable energy procurement buyer Europe solar wind supplier",
+      "countries": [
+        "Germany",
+        "Spain",
+        "Portugal",
+        "Netherlands"
+      ],
+      "keywords": [
+        "renewable",
+        "solar",
+        "wind",
+        "inverter",
+        "components"
+      ]
+    },
+    {
+      "label": "Warehouse equipment buyers",
+      "query": "warehouse equipment buyer Europe racking conveyor supplier",
+      "countries": [
+        "Germany",
+        "Poland",
+        "Netherlands",
+        "Belgium"
+      ],
+      "keywords": [
+        "warehouse",
+        "racking",
+        "conveyor",
+        "material handling",
+        "logistics"
+      ]
+    },
+    {
+      "label": "Agricultural machinery buyers",
+      "query": "agricultural machinery buyer Europe equipment supplier",
+      "countries": [
+        "Germany",
+        "France",
+        "Italy",
+        "Poland"
+      ],
+      "keywords": [
+        "agricultural",
+        "tractor",
+        "harvester",
+        "machinery",
+        "equipment"
+      ]
+    },
+    {
+      "label": "Packaging machinery buyers",
+      "query": "packaging machinery buyer Europe automation supplier",
+      "countries": [
+        "Germany",
+        "Italy",
+        "France",
+        "Spain"
+      ],
+      "keywords": [
+        "packaging machinery",
+        "automation",
+        "filling",
+        "labeling",
+        "carton"
+      ]
+    },
+    {
+      "label": "Measurement buyers",
+      "query": "measurement instrumentation buyer Europe sensors supplier",
+      "countries": [
+        "Germany",
+        "Switzerland",
+        "France",
+        "Austria"
+      ],
+      "keywords": [
+        "measurement",
+        "instrumentation",
+        "sensor",
+        "calibration",
+        "test"
+      ]
+    },
+    {
+      "label": "Food machinery buyers",
+      "query": "food machinery procurement buyer Europe industrial equipment supplier",
+      "countries": [
+        "Germany",
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "keywords": [
+        "food machinery",
+        "processing",
+        "industrial equipment",
+        "hygienic",
+        "line"
+      ]
+    },
+    {
+      "label": "Cable harness buyers",
+      "query": "cable harness procurement buyer Europe electrical assembly supplier",
+      "countries": [
+        "Germany",
+        "Poland",
+        "Czech Republic",
+        "Romania"
+      ],
+      "keywords": [
+        "cable harness",
+        "wire",
+        "electrical assembly",
+        "OEM",
+        "wiring"
+      ]
+    },
+    {
+      "label": "Rail equipment buyers",
+      "query": "rail equipment procurement buyer Europe supplier",
+      "countries": [
+        "Germany",
+        "France",
+        "Austria",
+        "Poland"
+      ],
+      "keywords": [
+        "rail",
+        "rolling stock",
+        "track",
+        "maintenance",
+        "supplier"
+      ]
     }
   ],
   "supplier_queries": [
     {
       "label": "Turkish metal fabrication",
       "query": "Turkey metal fabrication laser cutting bending CNC manufacturer",
-      "regions": ["Kocaeli", "Istanbul", "Bursa", "Izmir", "Konya"],
-      "keywords": ["laser cutting", "bending", "CNC", "fabrication", "sheet metal"]
+      "regions": [
+        "Kocaeli",
+        "Istanbul",
+        "Bursa",
+        "Izmir",
+        "Konya"
+      ],
+      "keywords": [
+        "laser cutting",
+        "bending",
+        "CNC",
+        "fabrication",
+        "sheet metal"
+      ]
     },
     {
       "label": "Turkish automotive suppliers",
       "query": "Turkey automotive parts manufacturer Tier 1 Tier 2 supplier",
-      "regions": ["Bursa", "Kocaeli", "Sakarya", "Istanbul"],
-      "keywords": ["automotive", "parts", "tier 1", "tier 2", "production"]
+      "regions": [
+        "Bursa",
+        "Kocaeli",
+        "Sakarya",
+        "Istanbul"
+      ],
+      "keywords": [
+        "automotive",
+        "parts",
+        "tier 1",
+        "tier 2",
+        "production"
+      ]
     },
     {
       "label": "Turkish packaging suppliers",
       "query": "Turkey packaging manufacturer carton film label supplier",
-      "regions": ["Istanbul", "Kocaeli", "Izmir", "Bursa"],
-      "keywords": ["packaging", "carton", "film", "label", "printing"]
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Izmir",
+        "Bursa"
+      ],
+      "keywords": [
+        "packaging",
+        "carton",
+        "film",
+        "label",
+        "printing"
+      ]
     },
     {
       "label": "Turkish plastic injection",
       "query": "Turkey plastic injection molding manufacturer supplier",
-      "regions": ["Istanbul", "Bursa", "Kocaeli", "Tekirdag"],
-      "keywords": ["injection molding", "plastic", "mold", "supplier", "OEM"]
+      "regions": [
+        "Istanbul",
+        "Bursa",
+        "Kocaeli",
+        "Tekirdag"
+      ],
+      "keywords": [
+        "injection molding",
+        "plastic",
+        "mold",
+        "supplier",
+        "OEM"
+      ]
     },
     {
       "label": "Turkish machining",
       "query": "Turkey machining cnc turning milling manufacturer supplier",
-      "regions": ["Kocaeli", "Bursa", "Konya", "Ankara"],
-      "keywords": ["machining", "turning", "milling", "CNC", "precision"]
+      "regions": [
+        "Kocaeli",
+        "Bursa",
+        "Konya",
+        "Ankara"
+      ],
+      "keywords": [
+        "machining",
+        "turning",
+        "milling",
+        "CNC",
+        "precision"
+      ]
     },
     {
       "label": "Turkish textile manufacturing",
       "query": "Turkey textile garment manufacturer supplier",
-      "regions": ["Istanbul", "Bursa", "Izmir", "Denizli"],
-      "keywords": ["textile", "garment", "apparel", "supplier", "manufacturing"]
+      "regions": [
+        "Istanbul",
+        "Bursa",
+        "Izmir",
+        "Denizli"
+      ],
+      "keywords": [
+        "textile",
+        "garment",
+        "apparel",
+        "supplier",
+        "manufacturing"
+      ]
     },
     {
       "label": "Turkish electronics assembly",
       "query": "Turkey electronics assembly manufacturer contract manufacturing supplier",
-      "regions": ["Istanbul", "Kocaeli", "Ankara", "Izmir"],
-      "keywords": ["electronics", "assembly", "EMS", "contract manufacturing", "PCBA"]
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Ankara",
+        "Izmir"
+      ],
+      "keywords": [
+        "electronics",
+        "assembly",
+        "EMS",
+        "contract manufacturing",
+        "PCBA"
+      ]
     },
     {
       "label": "Turkish food manufacturing",
       "query": "Turkey food manufacturing supplier producer export",
-      "regions": ["Mersin", "Gaziantep", "Konya", "Istanbul"],
-      "keywords": ["food", "producer", "export", "factory", "supplier"]
+      "regions": [
+        "Mersin",
+        "Gaziantep",
+        "Konya",
+        "Istanbul"
+      ],
+      "keywords": [
+        "food",
+        "producer",
+        "export",
+        "factory",
+        "supplier"
+      ]
     },
     {
       "label": "Turkish industrial equipment",
       "query": "Turkey industrial equipment manufacturer supplier OEM",
-      "regions": ["Istanbul", "Kocaeli", "Ankara", "Izmir"],
-      "keywords": ["industrial equipment", "OEM", "supplier", "factory", "production"]
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Ankara",
+        "Izmir"
+      ],
+      "keywords": [
+        "industrial equipment",
+        "OEM",
+        "supplier",
+        "factory",
+        "production"
+      ]
     },
     {
       "label": "Turkish contract manufacturing",
       "query": "Turkey contract manufacturing OEM private label supplier",
-      "regions": ["Istanbul", "Bursa", "Kocaeli", "Izmir"],
-      "keywords": ["contract manufacturing", "OEM", "private label", "supplier", "factory"]
+      "regions": [
+        "Istanbul",
+        "Bursa",
+        "Kocaeli",
+        "Izmir"
+      ],
+      "keywords": [
+        "contract manufacturing",
+        "OEM",
+        "private label",
+        "supplier",
+        "factory"
+      ]
+    },
+    {
+      "label": "Turkish industrial automation",
+      "query": "Turkey industrial automation manufacturer PLC panel robotics supplier",
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Bursa",
+        "Izmir"
+      ],
+      "keywords": [
+        "automation",
+        "PLC",
+        "panel",
+        "robotics",
+        "manufacturer"
+      ]
+    },
+    {
+      "label": "Turkish HVAC suppliers",
+      "query": "Turkey HVAC manufacturer climate control supplier",
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Bursa",
+        "Ankara"
+      ],
+      "keywords": [
+        "HVAC",
+        "climate",
+        "ventilation",
+        "heating",
+        "cooling"
+      ]
+    },
+    {
+      "label": "Turkish renewable components",
+      "query": "Turkey renewable energy components manufacturer solar inverter supplier",
+      "regions": [
+        "Istanbul",
+        "Izmir",
+        "Ankara",
+        "Konya"
+      ],
+      "keywords": [
+        "renewable",
+        "solar",
+        "inverter",
+        "energy",
+        "supplier"
+      ]
+    },
+    {
+      "label": "Turkish warehouse equipment",
+      "query": "Turkey warehouse equipment manufacturer conveyor racking supplier",
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Bursa",
+        "Izmir"
+      ],
+      "keywords": [
+        "warehouse",
+        "conveyor",
+        "racking",
+        "material handling",
+        "supplier"
+      ]
+    },
+    {
+      "label": "Turkish agricultural machinery",
+      "query": "Turkey agricultural machinery manufacturer supplier",
+      "regions": [
+        "Konya",
+        "Ankara",
+        "Bursa",
+        "Izmir"
+      ],
+      "keywords": [
+        "agricultural",
+        "tractor",
+        "harvester",
+        "machinery",
+        "manufacturer"
+      ]
+    },
+    {
+      "label": "Turkish packaging machinery",
+      "query": "Turkey packaging machinery manufacturer filling labeling carton supplier",
+      "regions": [
+        "Istanbul",
+        "Bursa",
+        "Kocaeli",
+        "Izmir"
+      ],
+      "keywords": [
+        "packaging machinery",
+        "filling",
+        "labeling",
+        "carton",
+        "manufacturer"
+      ]
+    },
+    {
+      "label": "Turkish sensor assembly",
+      "query": "Turkey sensor assembly electronics measurement manufacturer supplier",
+      "regions": [
+        "Istanbul",
+        "Kocaeli",
+        "Ankara",
+        "Izmir"
+      ],
+      "keywords": [
+        "sensor",
+        "measurement",
+        "electronics",
+        "assembly",
+        "manufacturer"
+      ]
+    },
+    {
+      "label": "Turkish food machinery",
+      "query": "Turkey food machinery manufacturer hygienic processing supplier",
+      "regions": [
+        "Istanbul",
+        "Konya",
+        "Mersin",
+        "Gaziantep"
+      ],
+      "keywords": [
+        "food machinery",
+        "processing",
+        "hygienic",
+        "industrial",
+        "supplier"
+      ]
+    },
+    {
+      "label": "Turkish cable harness",
+      "query": "Turkey cable harness manufacturer wire assembly supplier",
+      "regions": [
+        "Bursa",
+        "Kocaeli",
+        "Istanbul",
+        "Tekirdag"
+      ],
+      "keywords": [
+        "cable harness",
+        "wire",
+        "electrical assembly",
+        "OEM",
+        "supplier"
+      ]
+    },
+    {
+      "label": "Turkish metal forging",
+      "query": "Turkey metal forging casting machining supplier",
+      "regions": [
+        "Kocaeli",
+        "Bursa",
+        "Konya",
+        "Ankara"
+      ],
+      "keywords": [
+        "forging",
+        "casting",
+        "machining",
+        "metal",
+        "supplier"
+      ]
     }
   ],
   "rules": {

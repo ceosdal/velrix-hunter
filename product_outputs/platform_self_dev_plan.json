@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-25T10:15:49.342044+00:00",
+  "watchdog_severity": "red",
+  "counts_before": {
+    "buyers_count": 0,
+    "suppliers_count": 0
+  },
+  "query_counts_before": {
+    "buyers": 10,
+    "suppliers": 10
+  },
+  "query_counts_after": {
+    "buyers": 20,
+    "suppliers": 20
+  },
+  "added_queries": {
+    "buyers": [
+      "Industrial automation buyers",
+      "HVAC buyers",
+      "Renewable energy buyers",
+      "Warehouse equipment buyers",
+      "Agricultural machinery buyers",
+      "Packaging machinery buyers",
+      "Measurement buyers",
+      "Food machinery buyers",
+      "Cable harness buyers",
+      "Rail equipment buyers"
+    ],
+    "suppliers": [
+      "Turkish industrial automation",
+      "Turkish HVAC suppliers",
+      "Turkish renewable components",
+      "Turkish warehouse equipment",
+      "Turkish agricultural machinery",
+      "Turkish packaging machinery",
+      "Turkish sensor assembly",
+      "Turkish food machinery",
+      "Turkish cable harness",
+      "Turkish metal forging"
+    ]
+  },
+  "health": {
+    "watchdog_severity": "red",
+    "watchdog_summary": {
+      "missing": 4,
+      "stale": 0,
+      "ok": 7,
+      "alerts_sent": 0
+    },
+    "control_tower_summary": {}
+  },
+  "changed": true,
+  "next_actions": [
+    "Run lead_expander with the updated query bank.",
+    "Let the main autopilot collect richer matches and outreach signals.",
+    "Use reply-loop and control tower signals to decide the next self-dev iteration."
+  ]
+}
