@@ -43,10 +43,6 @@ jobs:
         run: |
           python platform_self_dev_engine.py
 
-      - name: Lead havuzunu büyüt
-        run: |
-          python lead_expander.py
-
       - name: Otonom motoru calistir
         env:
           VELRIX_ORCHESTRATOR_MODE: scheduled
@@ -68,7 +64,7 @@ jobs:
           git config user.name "Velrix Hunter Bot"
           git config user.email "bot@velrix-ai.com"
           git add -A
-          git diff --staged --quiet || git commit -m "chore: automated lead expansion and autopilot update"
+          git diff --staged --quiet || git commit -m "chore: automated autopilot update"
           git push origin HEAD:main
 
       - name: Telegram bildirimi gönder
