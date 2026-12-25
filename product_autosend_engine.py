@@ -77,15 +77,28 @@ def _load_suppression() -> set[str]:
 
 def _smtp_connection() -> smtplib.SMTP:
     ctx = ssl.create_default_context()
-    if SMTP_PORT == 465:
-        conn = smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=30, context=ctx)
-    else:
-        conn = smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=30)
-        conn.ehlo()
-        conn.starttls(context=ctx)
-        conn.ehlo()
-    conn.login(SMTP_USER, SMTP_PASS)
-    return conn
+    ports = [int(SMTP_PORT)]
+    if 587 not in ports:
+        ports.append(587)
+    if 465 not in ports:
+        ports.append(465)
+    last_exc = None
+    for port in ports:
+        try:
+            if port == 465:
+                conn = smtplib.SMTP_SSL(SMTP_HOST, port, timeout=30, context=ctx)
+            else:
+                conn = smtplib.SMTP(SMTP_HOST, port, timeout=30)
+                conn.ehlo()
+                conn.starttls(context=ctx)
+                conn.ehlo()
+            conn.login(SMTP_USER, SMTP_PASS)
+            print(f'[autosend] SMTP connected on {SMTP_HOST}:{port}')
+            return conn
+        except (OSError, smtplib.SMTPException) as exc:
+            last_exc = exc
+            print(f'[autosend] SMTP failed on {SMTP_HOST}:{port} -> {exc.__class__.__name__}: {exc}')
+    raise last_exc if last_exc else smtplib.SMTPServerDisconnected('No SMTP port worked')
 
 
 def _compose_subject(row: dict[str, str]) -> str:
