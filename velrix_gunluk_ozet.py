@@ -76,7 +76,10 @@ def main() -> None:
         email = pick(row, ("email", "contact_email", "mail"), "")
         site = pick(row, ("website", "url", "domain", "site"), "")
         country = pick(row, ("country", "location", "region"), "Global")
-        blob_dom = f"{company} {email} {site}".lower()`n        if any(b in blob_dom for b in BAD_DOMAINS):`n            continue`n        if not (company or email or site):
+        blob_dom = f"{company} {email} {site}".lower()
+        if any(b in blob_dom for b in BAD_DOMAINS):
+            continue
+        if not (company or email or site):
             continue
         lid = make_id(company, email, site)
         fresh_leads.append({
@@ -88,7 +91,6 @@ def main() -> None:
             "is_new": lid not in seen,
         })
 
-    # Once yeni firmalar, sonra digerleri
     fresh_leads.sort(key=lambda x: (x["is_new"], bool(x["email"])), reverse=True)
     selected = fresh_leads[:MAX_DAILY]
     for s in selected:
@@ -98,7 +100,7 @@ def main() -> None:
     today = datetime.now().strftime("%d.%m.%Y %H:%M")
     wa_lines = [
         f"Velrix Hunter — Günlük Satış & Outreach Özeti ({today})",
-        f"Hazır Lead: {len(leads)} | TR Tedarikçi: {len(tr_suppliers)} | Hazır .eml: {len(eml_files)}",
+        f"Hazır Lead: {len(leads)} (temiz: {len(fresh_leads)}) | TR Tedarikçi: {len(tr_suppliers)} | Hazır .eml: {len(eml_files)}",
         "",
         "--- BUGÜN ULAŞILACAK İLK 15 LEAD ---",
     ]
@@ -110,15 +112,17 @@ def main() -> None:
     if tr_suppliers:
         wa_lines.append("")
         wa_lines.append("--- TÜRKİYE TEMİZ TEDARİKÇİLER ---")
-        for i, row in enumerate(tr_suppliers[:10], 1):
-            comp = pick(row, ("company", "company_name", "name"), "Firma")
-            contact = pick(row, ("email", "phone", "website", "url"), "-")
-            wa_lines.append(f"{i}) {comp} — {contact}")
+        for i, row in enumerate(tr_suppliers[:12], 1):
+            comp = pick(row, ("candidate_name", "company", "company_name", "name"), "Firma")
+            src = pick(row, ("source",), "")
+            link = pick(row, ("link", "url", "website"), "-")
+            src_lbl = f" ({src})" if src else ""
+            wa_lines.append(f"{i}) {comp}{src_lbl} — {link}")
 
     md_lines = [
         f"# Velrix Hunter — Günlük Onay & Outreach Listesi ({today})",
         "",
-        f"- **Toplam hazır lead:** {len(leads)}",
+        f"- **Toplam hazır lead:** {len(leads)} (dizin/gürültü hariç: **{len(fresh_leads)}**)",
         f"- **Temiz TR tedarikçi:** {len(tr_suppliers)}",
         f"- **Hazır `.eml` taslak:** {len(eml_files)}",
         "",
@@ -131,11 +135,24 @@ def main() -> None:
         contact = item["email"] or item["site"] or "-"
         md_lines.append(f"| {badge} | {item['company']} | {item['country']} | {contact} |")
 
+    if tr_suppliers:
+        md_lines.extend([
+            "",
+            "## Türkiye Temiz Tedarikçiler",
+            "| Firma | Kaynak | Link |",
+            "|---|---|---|",
+        ])
+        for row in tr_suppliers[:12]:
+            comp = pick(row, ("candidate_name", "company", "name"), "Firma")
+            src = pick(row, ("source",), "-")
+            link = pick(row, ("link", "url", "website"), "")
+            link_md = f"[Aç]({link})" if link else "-"
+            md_lines.append(f"| {comp} | {src} | {link_md} |")
+
     WA_PATH.write_text("\n".join(wa_lines).strip() + "\n", encoding="utf-8")
     MD_PATH.write_text("\n".join(md_lines).strip() + "\n", encoding="utf-8")
-    print(f"[velrix_ozet] leads={len(leads)} tr={len(tr_suppliers)} eml={len(eml_files)} selected={len(selected)}")
+    print(f"[velrix_ozet] leads={len(leads)} clean={len(fresh_leads)} tr={len(tr_suppliers)} eml={len(eml_files)} selected={len(selected)}")
 
 
 if __name__ == "__main__":
     main()
-
