@@ -16,6 +16,19 @@ Sonra tarayıcıda aç:
 http://127.0.0.1:8000
 ```
 
+## Docker ile çalıştırma
+
+```bash
+docker build -t velrix-hunter-dashboard .
+docker run --rm -p 8000:8000 velrix-hunter-dashboard
+```
+
+veya:
+
+```bash
+docker compose up --build
+```
+
 ## API uçları
 
 - `GET /` → canlı HTML panel
