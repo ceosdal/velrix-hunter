@@ -10,9 +10,9 @@ MATCHES_FILE = "matches_ready.csv"
 SUPPRESSION_FILE = "suppression_list.txt"
 
 # Güvenlik Kilitleri
-DRY_RUN = False          # Gerçek gönderim için False yap
-FU1_DAYS = 3            # 1. takip günü
-FU2_DAYS = 7            # 2. (son) takip günü
+DRY_RUN = False  # Gerçek gönderim için False yap
+FU1_DAYS = 3  # 1. takip günü
+FU2_DAYS = 7  # 2. (son) takip günü
 MAX_PER_RUN = 3
 DELAY_SECONDS = 8
 
@@ -142,23 +142,27 @@ def run_followup():
         return
 
     sent = 0
-    with connect_smtp() as smtp:
-        for idx, (r, stg, _) in enumerate(to_process):
-            subj, body = build_followup(r, stg)
-            msg = EmailMessage()
-            msg["From"] = f"İlkay Yıldız | Velrix AI <{SMTP_USER}>"
-            msg["To"] = r["buyer_email"]
-            msg["Reply-To"] = REPLY_TO
-            msg["Subject"] = subj
-            msg.set_content(body)
-            smtp.send_message(msg)
+    try:
+        with connect_smtp() as smtp:
+            for idx, (r, stg, _) in enumerate(to_process):
+                subj, body = build_followup(r, stg)
+                msg = EmailMessage()
+                msg["From"] = f"İlkay Yıldız | Velrix AI <{SMTP_USER}>"
+                msg["To"] = r["buyer_email"]
+                msg["Reply-To"] = REPLY_TO
+                msg["Subject"] = subj
+                msg.set_content(body)
+                smtp.send_message(msg)
 
-            r["followup_stage"] = str(stg)
-            r["last_followup_at"] = datetime.now().strftime("%Y-%m-%d %H:%M")
-            sent += 1
-            print(f"[FU{stg} SENT] {r['buyer_email']} ({r['buyer_company']})")
-            if idx < len(to_process) - 1:
-                time.sleep(DELAY_SECONDS)
+                r["followup_stage"] = str(stg)
+                r["last_followup_at"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+                sent += 1
+                print(f"[FU{stg} SENT] {r['buyer_email']} ({r['buyer_company']})")
+                if idx < len(to_process) - 1:
+                    time.sleep(DELAY_SECONDS)
+    except (OSError, smtplib.SMTPException) as exc:
+        print(f"[HATA] SMTP takip gönderimi yapılamadı: {exc}")
+        return
 
     with open(MATCHES_FILE, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -170,4 +174,3 @@ def run_followup():
 
 if __name__ == "__main__":
     run_followup()
-
