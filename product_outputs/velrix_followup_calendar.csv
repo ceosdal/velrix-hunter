@@ -1,40 +1,40 @@
 followup_id,company,email,subject,due_at,status,next_step
-ACT-0002,Cwm Engineering,info@cwmengineering.co.uk,Nazik takip | Cwm Engineering,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0007,Hestra Teknik,info@hestrateknik.se,Nazik takip | Hestra Teknik,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0012,Fredriksons,information@fredriksons.se,Nazik takip | Fredriksons,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0017,Claro Precision,peter@claro.co.uk,Nazik takip | Claro Precision,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0022,Industrialconnected,info@industrialconnected.com,Nazik takip | Industrialconnected,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0027,Lm Ab,info@amawood.se,Nazik takip | Lm Ab,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0032,Cncmanufacturing,info@cncmanufacturing.se,Nazik takip | Cncmanufacturing,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0003,Cwm Engineering,info@cwmengineering.co.uk,Teklif / pilot paketi | Cwm Engineering,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0008,Hestra Teknik,info@hestrateknik.se,Teklif / pilot paketi | Hestra Teknik,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0013,Fredriksons,information@fredriksons.se,Teklif / pilot paketi | Fredriksons,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0004,Cwm Engineering,info@cwmengineering.co.uk,Kısa görüşme notu | Cwm Engineering,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0009,Hestra Teknik,info@hestrateknik.se,Kısa görüşme notu | Hestra Teknik,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0014,Fredriksons,information@fredriksons.se,Kısa görüşme notu | Fredriksons,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0037,Lebus Germany,info@lebus-germany.com,Nazik takip | Lebus Germany,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0042,Auto Tehnika,info@auto-tehnika.com,Nazik takip | Auto Tehnika,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0047,Precisionindparts,admin@precisionindparts.com,Nazik takip | Precisionindparts,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0018,Claro Precision,peter@claro.co.uk,Teklif / pilot paketi | Claro Precision,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0023,Industrialconnected,info@industrialconnected.com,Teklif / pilot paketi | Industrialconnected,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0028,Lm Ab,info@amawood.se,Teklif / pilot paketi | Lm Ab,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0033,Cncmanufacturing,info@cncmanufacturing.se,Teklif / pilot paketi | Cncmanufacturing,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0052,Mynaric,info@mynaric.com,Nazik takip | Mynaric,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0057,Icdrachten,info@icdrachten.nl,Nazik takip | Icdrachten,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0062,Quoprod,contact@quoprod.com,Nazik takip | Quoprod,2026-12-28 20:44,READY,Send or schedule next touchpoint
-ACT-0019,Claro Precision,peter@claro.co.uk,Kısa görüşme notu | Claro Precision,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0024,Industrialconnected,info@industrialconnected.com,Kısa görüşme notu | Industrialconnected,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0029,Lm Ab,info@amawood.se,Kısa görüşme notu | Lm Ab,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0034,Cncmanufacturing,info@cncmanufacturing.se,Kısa görüşme notu | Cncmanufacturing,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0038,Lebus Germany,info@lebus-germany.com,Teklif / pilot paketi | Lebus Germany,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0043,Auto Tehnika,info@auto-tehnika.com,Teklif / pilot paketi | Auto Tehnika,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0048,Precisionindparts,admin@precisionindparts.com,Teklif / pilot paketi | Precisionindparts,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0053,Mynaric,info@mynaric.com,Teklif / pilot paketi | Mynaric,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0058,Icdrachten,info@icdrachten.nl,Teklif / pilot paketi | Icdrachten,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0063,Quoprod,contact@quoprod.com,Teklif / pilot paketi | Quoprod,2026-12-27 20:44,READY,Send or schedule next touchpoint
-ACT-0039,Lebus Germany,info@lebus-germany.com,Kısa görüşme notu | Lebus Germany,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0044,Auto Tehnika,info@auto-tehnika.com,Kısa görüşme notu | Auto Tehnika,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0049,Precisionindparts,admin@precisionindparts.com,Kısa görüşme notu | Precisionindparts,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0054,Mynaric,info@mynaric.com,Kısa görüşme notu | Mynaric,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0059,Icdrachten,info@icdrachten.nl,Kısa görüşme notu | Icdrachten,2026-12-26 20:44,READY,Send or schedule next touchpoint
-ACT-0064,Quoprod,contact@quoprod.com,Kısa görüşme notu | Quoprod,2026-12-26 20:44,READY,Send or schedule next touchpoint
+ACT-0002,Cwm Engineering,info@cwmengineering.co.uk,Nazik takip | Cwm Engineering,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0007,Hestra Teknik,info@hestrateknik.se,Nazik takip | Hestra Teknik,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0012,Fredriksons,information@fredriksons.se,Nazik takip | Fredriksons,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0017,Claro Precision,peter@claro.co.uk,Nazik takip | Claro Precision,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0022,Industrialconnected,info@industrialconnected.com,Nazik takip | Industrialconnected,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0027,Lm Ab,info@amawood.se,Nazik takip | Lm Ab,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0032,Cncmanufacturing,info@cncmanufacturing.se,Nazik takip | Cncmanufacturing,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0003,Cwm Engineering,info@cwmengineering.co.uk,Teklif / pilot paketi | Cwm Engineering,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0008,Hestra Teknik,info@hestrateknik.se,Teklif / pilot paketi | Hestra Teknik,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0013,Fredriksons,information@fredriksons.se,Teklif / pilot paketi | Fredriksons,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0004,Cwm Engineering,info@cwmengineering.co.uk,Kısa görüşme notu | Cwm Engineering,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0009,Hestra Teknik,info@hestrateknik.se,Kısa görüşme notu | Hestra Teknik,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0014,Fredriksons,information@fredriksons.se,Kısa görüşme notu | Fredriksons,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0037,Lebus Germany,info@lebus-germany.com,Nazik takip | Lebus Germany,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0042,Auto Tehnika,info@auto-tehnika.com,Nazik takip | Auto Tehnika,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0047,Precisionindparts,admin@precisionindparts.com,Nazik takip | Precisionindparts,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0018,Claro Precision,peter@claro.co.uk,Teklif / pilot paketi | Claro Precision,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0023,Industrialconnected,info@industrialconnected.com,Teklif / pilot paketi | Industrialconnected,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0028,Lm Ab,info@amawood.se,Teklif / pilot paketi | Lm Ab,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0033,Cncmanufacturing,info@cncmanufacturing.se,Teklif / pilot paketi | Cncmanufacturing,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0052,Mynaric,info@mynaric.com,Nazik takip | Mynaric,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0057,Icdrachten,info@icdrachten.nl,Nazik takip | Icdrachten,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0062,Quoprod,contact@quoprod.com,Nazik takip | Quoprod,2026-12-28 20:45,READY,Send or schedule next touchpoint
+ACT-0019,Claro Precision,peter@claro.co.uk,Kısa görüşme notu | Claro Precision,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0024,Industrialconnected,info@industrialconnected.com,Kısa görüşme notu | Industrialconnected,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0029,Lm Ab,info@amawood.se,Kısa görüşme notu | Lm Ab,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0034,Cncmanufacturing,info@cncmanufacturing.se,Kısa görüşme notu | Cncmanufacturing,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0038,Lebus Germany,info@lebus-germany.com,Teklif / pilot paketi | Lebus Germany,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0043,Auto Tehnika,info@auto-tehnika.com,Teklif / pilot paketi | Auto Tehnika,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0048,Precisionindparts,admin@precisionindparts.com,Teklif / pilot paketi | Precisionindparts,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0053,Mynaric,info@mynaric.com,Teklif / pilot paketi | Mynaric,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0058,Icdrachten,info@icdrachten.nl,Teklif / pilot paketi | Icdrachten,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0063,Quoprod,contact@quoprod.com,Teklif / pilot paketi | Quoprod,2026-12-27 20:45,READY,Send or schedule next touchpoint
+ACT-0039,Lebus Germany,info@lebus-germany.com,Kısa görüşme notu | Lebus Germany,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0044,Auto Tehnika,info@auto-tehnika.com,Kısa görüşme notu | Auto Tehnika,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0049,Precisionindparts,admin@precisionindparts.com,Kısa görüşme notu | Precisionindparts,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0054,Mynaric,info@mynaric.com,Kısa görüşme notu | Mynaric,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0059,Icdrachten,info@icdrachten.nl,Kısa görüşme notu | Icdrachten,2026-12-26 20:45,READY,Send or schedule next touchpoint
+ACT-0064,Quoprod,contact@quoprod.com,Kısa görüşme notu | Quoprod,2026-12-26 20:45,READY,Send or schedule next touchpoint
