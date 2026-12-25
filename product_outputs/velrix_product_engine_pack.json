@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:31:07.520526+00:00",
+  "generated_at": "2026-12-25T20:31:28.904877+00:00",
   "summary": {
     "signals_observed": 50,
     "feature_count": 6,
@@ -16,7 +16,7 @@
         "Kaynak keşfi yeni feed ve yerel dosyalardan otomatik üretilir.",
         "Her kaynak için güven skoru ve kanıt saklanır."
       ],
-      "notes": "hits=119; action=continue"
+      "notes": "hits=121; action=continue"
     },
     {
       "key": "matchmaking",
@@ -28,7 +28,7 @@
         "Eşleşme skoru 0-100 aralığında hesaplanır.",
         "Her eşleşme için en az üç gerekçe gösterilir."
       ],
-      "notes": "hits=305; action=continue"
+      "notes": "hits=311; action=continue"
     },
     {
       "key": "pilot_priority",
@@ -40,7 +40,7 @@
         "En yüksek fırsatlı hedefler otomatik sıralanır.",
         "Her hedef için recommended_action alanı bulunur."
       ],
-      "notes": "hits=94; action=continue"
+      "notes": "hits=96; action=continue"
     },
     {
       "key": "objection_handling",
