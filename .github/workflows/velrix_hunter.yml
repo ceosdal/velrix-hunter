@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: velrix-hunter-autopilot-${{ github.event_name }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   run-hunter:
