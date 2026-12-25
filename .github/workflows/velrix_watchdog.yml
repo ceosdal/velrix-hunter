@@ -10,11 +10,12 @@ permissions:
 
 concurrency:
   group: velrix-hunter-watchdog
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   run-watchdog:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
