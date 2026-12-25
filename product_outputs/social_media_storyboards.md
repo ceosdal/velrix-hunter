@@ -1,91 +1,91 @@
 # Social Storyboards
 
-## Üretim operasyonları | Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
+## Alıcı–üretici eşleştirme | AI chatbots can give safe medical advice — until they get pushback - STAT
 - format: short_video
-- trend: Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
-- cue: industrial ambient
+- trend: AI chatbots can give safe medical advice — until they get pushback - STAT
+- cue: tight lofi
 
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
+## Alıcı–üretici eşleştirme | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 - format: carousel
 - trend: AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 - cue: not applicable
 
-- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
+## Alıcı–üretici eşleştirme | The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
 - format: story
-- trend: In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
+- trend: The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
 - cue: soft background music
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: duruşların maliyeti
-- Frame 3: vardiya devrinde bilgi kaybı
-- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
+- Frame 3: doğru firmaya doğru mail
+- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos
+## Alıcı–üretici eşleştirme | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos
 - format: post
 - trend: 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos
 - cue: not applicable
 
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
 
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
 
-Bir sonraki vardiyada kaybı görünür yap.
+Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
+## Alıcı–üretici eşleştirme | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
 - format: short_video
 - trend: Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
 - cue: industrial ambient
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
+- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
+## Alıcı–üretici eşleştirme | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
 - format: carousel
 - trend: Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
 - cue: not applicable
 
 - 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
+## Alıcı–üretici eşleştirme | OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
 - format: story
-- trend: An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
+- trend: OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
 - cue: soft background music
 
-- Frame 1: Bugünün tek sorusu:
-- Frame 2: duruşların maliyeti
-- Frame 3: vardiya devrinde bilgi kaybı
-- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
+- Frame 1: 3 slaytta problem–çözüm:
+- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
+- Frame 3: doğru firmaya doğru mail
+- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
+## Alıcı–üretici eşleştirme | ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guardian
 - format: post
-- trend: UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
+- trend: ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guardian
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
 
-Bir sonraki vardiyada kaybı görünür yap.
+Doğru eşiği bul, konuşmayı hızlandır.

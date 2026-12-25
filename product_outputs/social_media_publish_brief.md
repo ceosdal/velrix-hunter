@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-24T23:59:11.769948+00:00`
+Generated at: `2026-12-25T05:45:15.478254+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,26 +8,24 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- cd01711206d52c48 | webhook_primary | skipped | Üretim operasyonları | Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive 
-- d45d991af10a2189 | webhook_primary | skipped | Üretim operasyonları | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
+- 19382492989339a7 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI chatbots can give safe medical advice — until they get pushback - STAT
 
-Bir operasyon pla
-- b861944f89ae4ff7 | webhook_primary | skipped | Üretim operasyonları | In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch
+Türkiye’de en büyü
+- 68e33353cdf6f048 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 
-Bugün hangi kayıp görünmez?
+Neden bazı fa
+- b39e7c514c8a1765 | webhook_primary | skipped | Alıcı–üretici eşleştirme | The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
 
+Bugünün tek so
+- a907b45286a5ba60 | webhook_primary | skipped | Alıcı–üretici eşleştirme | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - AB
+- 54b70d2fc0906f85 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
 
-- 9225b286d6c5f764 | webhook_primary | skipped | Üretim operasyonları | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC Ne
-- ba3a31d16877dbff | webhook_primary | skipped | Üretim operasyonları | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
+Bir fabri
+- d511178da6bf848b | webhook_primary | skipped | Alıcı–üretici eşleştirme | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT H
+- 8373d92b12368026 | webhook_primary | skipped | Alıcı–üretici eşleştirme | OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
 
-Türkiye’de en
-- 98913ef48ff4788b | webhook_primary | skipped | Üretim operasyonları | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT Haber
-- 4c56848dfa239e01 | webhook_primary | skipped | Üretim operasyonları | An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
-
-Bug
-- 8a3a3ba1cd937b66 | webhook_primary | skipped | Üretim operasyonları | UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer
-
-İyi otomasyon hız, ka
+3 
+- c5ceea13308f9b51 | webhook_primary | skipped | Alıcı–üretici eşleştirme | ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guar
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
