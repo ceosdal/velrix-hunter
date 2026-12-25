@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:15:51.434679+00:00",
+  "generated_at": "2026-12-25T20:31:08.509042+00:00",
   "release_ready": false,
   "pass_count": 6,
   "warn_count": 2,
@@ -7,7 +7,7 @@
     {
       "artifact": "velrix_action_queue.csv",
       "status": "PASS",
-      "size_bytes": 105,
+      "size_bytes": 31148,
       "note": "available"
     },
     {
@@ -25,13 +25,13 @@
     {
       "artifact": "velrix_account_memory.json",
       "status": "PASS",
-      "size_bytes": 16540,
+      "size_bytes": 25012,
       "note": "available"
     },
     {
       "artifact": "velrix_objection_learning.json",
       "status": "PASS",
-      "size_bytes": 2619,
+      "size_bytes": 3360,
       "note": "available"
     },
     {

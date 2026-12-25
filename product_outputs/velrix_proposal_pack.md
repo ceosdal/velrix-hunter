@@ -1,6 +1,6 @@
 # Velrix Proposal Pack
 
-Generated at: `2026-12-25T20:15:50.812744+00:00`
+Generated at: `2026-12-25T20:31:07.813673+00:00`
 
 ## Proposal structure
 - Problem
@@ -11,6 +11,11 @@ Generated at: `2026-12-25T20:15:50.812744+00:00`
 - Next steps
 
 ## Priority accounts
+- Cwm Engineering (UK)
+- Hestra Teknik (Sweden)
+- Fredriksons (Sweden)
+- Claro Precision (UK)
+- Industrialconnected (UK)
 
 ## Action cues
 - Keep proposal under one page for first contact.
@@ -20,3 +25,15 @@ Generated at: `2026-12-25T20:15:50.812744+00:00`
 ## Reference actions
 | Company | Action | Priority | Due |
 |---|---|---:|---|
+| Cwm Engineering | followup | 94.4 | 2026-12-28 20:31 |
+| Hestra Teknik | followup | 94.4 | 2026-12-28 20:31 |
+| Fredriksons | followup | 94.4 | 2026-12-28 20:31 |
+| Cwm Engineering | crm_task | 94.4 | 2026-12-25 20:31 |
+| Hestra Teknik | crm_task | 94.4 | 2026-12-25 20:31 |
+| Fredriksons | crm_task | 94.4 | 2026-12-25 20:31 |
+| Claro Precision | followup | 81.8 | 2026-12-28 20:31 |
+| Industrialconnected | followup | 81.8 | 2026-12-28 20:31 |
+| Lm Ab | followup | 81.8 | 2026-12-28 20:31 |
+| Cncmanufacturing | followup | 81.8 | 2026-12-28 20:31 |
+| Claro Precision | crm_task | 81.8 | 2026-12-25 20:31 |
+| Industrialconnected | crm_task | 81.8 | 2026-12-25 20:31 |

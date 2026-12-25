@@ -1,24 +1,30 @@
 {
-  "generated_at": "2026-12-25T20:15:51.379022+00:00",
-  "text_source_count": 61,
+  "generated_at": "2026-12-25T20:31:08.456693+00:00",
+  "text_source_count": 80,
   "top_objections": [
     {
       "category": "budget",
-      "hit_count": 29,
+      "hit_count": 42,
       "recommended_action": "Lead with ROI, small pilot, and concrete savings.",
-      "samples": "2026-12-24 18:15 mynaric mynaric.com germany strategic buyer – mechanics & optics (m/f/d) | jobs at mynaric https://mynaric.jobs.personio.de/job/2769733?language=en info@mynaric.co | 2026-12-24 18:15 lebus-germany lebus-germany.com europe mechanical processing & cnc in finning | lebus® germany https://lebus-germany.com/en/welding-turning-milling/ info@lebus-ger | 2026-12-24 18:15 mtdcnc mtdcnc.com europe major investment signals confidence in german manufacturing https://mtdcnc.com/news/emuge-franken-usa/major-investment-signals-confidence-"
+      "samples": "2026-12-25 23:29 92 cwm engineering cwmengineering.co.uk uk info@cwmengineering.co.uk erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, engineering, machining, precision  | 2026-12-25 23:29 92 hestra teknik hestrateknik.se sweden info@hestrateknik.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, manufacturing | iso 9001 onaylı | 2026-12-25 23:29 92 fredriksons fredriksons.se sweden information@fredriksons.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, milling | iso 9001 onaylı | "
     },
     {
       "category": "trust",
-      "hit_count": 29,
+      "hit_count": 42,
       "recommended_action": "Use a short trust-first intro, clear identity, and opt-out note.",
-      "samples": "2026-12-24 18:15 mynaric mynaric.com germany strategic buyer – mechanics & optics (m/f/d) | jobs at mynaric https://mynaric.jobs.personio.de/job/2769733?language=en info@mynaric.co | 2026-12-24 18:15 lebus-germany lebus-germany.com europe mechanical processing & cnc in finning | lebus® germany https://lebus-germany.com/en/welding-turning-milling/ info@lebus-ger | 2026-12-24 18:15 mtdcnc mtdcnc.com europe major investment signals confidence in german manufacturing https://mtdcnc.com/news/emuge-franken-usa/major-investment-signals-confidence-"
+      "samples": "2026-12-25 23:29 92 cwm engineering cwmengineering.co.uk uk info@cwmengineering.co.uk erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, engineering, machining, precision  | 2026-12-25 23:29 92 hestra teknik hestrateknik.se sweden info@hestrateknik.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, manufacturing | iso 9001 onaylı | 2026-12-25 23:29 92 fredriksons fredriksons.se sweden information@fredriksons.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, milling | iso 9001 onaylı | "
     },
     {
       "category": "hot_rfq",
-      "hit_count": 29,
+      "hit_count": 42,
       "recommended_action": "Escalate to meeting and proposal fast track.",
-      "samples": "2026-12-24 18:15 mynaric mynaric.com germany strategic buyer – mechanics & optics (m/f/d) | jobs at mynaric https://mynaric.jobs.personio.de/job/2769733?language=en info@mynaric.co | 2026-12-24 18:15 lebus-germany lebus-germany.com europe mechanical processing & cnc in finning | lebus® germany https://lebus-germany.com/en/welding-turning-milling/ info@lebus-ger | 2026-12-24 18:15 mtdcnc mtdcnc.com europe major investment signals confidence in german manufacturing https://mtdcnc.com/news/emuge-franken-usa/major-investment-signals-confidence-"
+      "samples": "2026-12-25 23:29 92 cwm engineering cwmengineering.co.uk uk info@cwmengineering.co.uk erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, engineering, machining, precision  | 2026-12-25 23:29 92 hestra teknik hestrateknik.se sweden info@hestrateknik.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, manufacturing | iso 9001 onaylı | 2026-12-25 23:29 92 fredriksons fredriksons.se sweden information@fredriksons.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, milling | iso 9001 onaylı | "
+    },
+    {
+      "category": "timing",
+      "hit_count": 13,
+      "recommended_action": "Offer a low-risk short pilot and a later follow-up date.",
+      "samples": "2026-12-25 23:29 92 cwm engineering cwmengineering.co.uk uk info@cwmengineering.co.uk erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, engineering, machining, precision  | 2026-12-25 23:29 92 hestra teknik hestrateknik.se sweden info@hestrateknik.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, manufacturing | iso 9001 onaylı | 2026-12-25 23:29 92 fredriksons fredriksons.se sweden information@fredriksons.se erbab otomat turkey iso 9001 14 open 5 teknik eşleşme: cnc, machining, milling | iso 9001 onaylı | "
     },
     {
       "category": "integration",

@@ -1,10 +1,10 @@
 # Velrix Control Tower
 
-Generated at: `2026-12-25T20:15:51.469777+00:00`
+Generated at: `2026-12-25T20:31:08.569780+00:00`
 Severity: **green**
 
 ## Counts
-- action_queue: 0
+- action_queue: 65
 - retry_candidates: 0
 - dead_letters: 0
 - stale_items: 0

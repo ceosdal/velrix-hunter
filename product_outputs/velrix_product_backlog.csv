@@ -1,7 +1,7 @@
 key,feature,priority_score,problem,metric,notes
 source_discovery,Kaynak keşfi ve watchlist,100,Yeni fırsatlar için statik kaynaklara bağımlılık.,week-over-week new source growth,hits=119; action=continue
-matchmaking,Alıcı-üretici eşleştirme,100,Talep ile kapasite elle eşleşiyor.,match response rate,hits=264; action=continue
+matchmaking,Alıcı-üretici eşleştirme,100,Talep ile kapasite elle eşleşiyor.,match response rate,hits=305; action=continue
 pilot_priority,Pilot önceliklendirme,100,Pilot hedefleri yeterince önceliklenmiyor.,pilot conversion rate,hits=94; action=continue
 objection_handling,İtiraz yanıtı ve playbook,100,Sık itirazlar standart ve güven veren bir yapıya dönmüyor.,reply-after-objection rate,hits=29; action=continue
-roi_story,ROI hikâyesi ve değer anlatımı,100,Değer anlatımı sayısal ve operasyonel değil.,estimated net value,hits=106; action=continue
+roi_story,ROI hikâyesi ve değer anlatımı,100,Değer anlatımı sayısal ve operasyonel değil.,estimated net value,hits=132; action=continue
 product_feedback,Ürün geri besleme döngüsü,100,Sahadan gelen sinyal otomatik ürün geliştirmeye dönüşmüyor.,backlog-to-release cycle time,hits=23; action=continue

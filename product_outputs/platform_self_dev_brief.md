@@ -1,11 +1,11 @@
 # Velrix Platform Self-Dev Brief
 
-Generated at: `2026-12-25T20:15:50.018394+00:00`
+Generated at: `2026-12-25T20:31:07.153182+00:00`
 Watchdog severity: **red**
 
 ## Current lead pool
 - buyers: **0**
-- suppliers: **0**
+- suppliers: **12**
 
 ## Added growth seeds
 - buyer queries added: **0**

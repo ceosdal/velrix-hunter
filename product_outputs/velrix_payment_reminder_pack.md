@@ -1,6 +1,6 @@
 # Velrix Payment Reminder Pack
 
-Generated at: `2026-12-25T20:15:50.812852+00:00`
+Generated at: `2026-12-25T20:31:07.813821+00:00`
 
 ## Reminder guidance
 - Use only after invoice / payment stage is valid.
@@ -17,3 +17,13 @@ Teşekkür ederim,
 Velrix AI
 
 ## Target accounts
+- Cwm Engineering — info@cwmengineering.co.uk
+- Hestra Teknik — info@hestrateknik.se
+- Fredriksons — information@fredriksons.se
+- Claro Precision — peter@claro.co.uk
+- Industrialconnected — info@industrialconnected.com
+- Lm Ab — info@amawood.se
+- Cncmanufacturing — info@cncmanufacturing.se
+- Lebus Germany — info@lebus-germany.com
+- Auto Tehnika — info@auto-tehnika.com
+- Precisionindparts — admin@precisionindparts.com

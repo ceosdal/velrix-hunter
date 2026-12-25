@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T20:15:50.174512+00:00",
+  "updated_at": "2026-12-25T20:31:07.264063+00:00",
   "product_name": "Velrix Hunter",
   "current_focus": {
     "dominant_signal": "UNKNOWN",
-    "dominant_country": "Europe",
+    "dominant_country": "UK",
     "dominant_company": "Mynaric",
     "hot_rfq": 0,
     "manual_lookup_queue": 13
@@ -83,6 +83,12 @@
       "action": "Run domain / role email discovery",
       "reason": "13 rows still need enrichment.",
       "owner": "research"
+    },
+    {
+      "priority": 2,
+      "action": "Deduplicate lead sources",
+      "reason": "Duplicate contacts and domains reduce campaign quality.",
+      "owner": "data_ops"
     },
     {
       "priority": 3,

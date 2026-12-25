@@ -7,11 +7,11 @@ Velrix Product Actions
 2. Build Üretici-Alıcı Eşleştirme — priority 55/100
    - problem: Alıcı ihtiyacı ile üretici kapasitesi elle eşleşir ve zaman kaybı oluşur.
    - metric: Eşleşme başına yanıt oranı
-   - evidence: match:1, supplier:2, buyer:7, rfq:5, capacity:31, lead time:4
+   - evidence: match:14, supplier:2, buyer:7, rfq:5, capacity:44, lead time:30
 3. Build ROI Hikâyesi — priority 55/100
    - problem: Ürün değerini sayı ile anlatmayan ekipler yatırım ve satışta zorlanır.
    - metric: Tahmini net fayda
-   - evidence: value:2, cost:31, hours:32, time:1
+   - evidence: value:2, cost:44, hours:45, time:14
 4. Build Pilot Önceliklendirme — priority 40/100
    - problem: Tüm adaylar aynı öncelikte değerlendirilirse satış ve pilot döngüsü yavaşlar.
    - metric: Pilot dönüşüm oranı

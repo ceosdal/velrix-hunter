@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T20:15:51.470155+00:00",
+  "generated_at": "2026-12-25T20:31:08.570165+00:00",
   "retry_rows": [],
   "dead_rows": [],
   "stale_rows": [],
   "health": {
-    "generated_at": "2026-12-25T20:15:51.469777+00:00",
+    "generated_at": "2026-12-25T20:31:08.569780+00:00",
     "severity": "green",
     "counts": {
-      "action_queue": 0,
+      "action_queue": 65,
       "retry_candidates": 0,
       "dead_letters": 0,
       "stale_items": 0,

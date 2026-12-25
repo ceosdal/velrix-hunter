@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:15:50.425175+00:00",
+  "generated_at": "2026-12-25T20:31:07.520526+00:00",
   "summary": {
-    "signals_observed": 47,
+    "signals_observed": 50,
     "feature_count": 6,
     "top_feature": "Kaynak keşfi ve watchlist"
   },
@@ -28,7 +28,7 @@
         "Eşleşme skoru 0-100 aralığında hesaplanır.",
         "Her eşleşme için en az üç gerekçe gösterilir."
       ],
-      "notes": "hits=264; action=continue"
+      "notes": "hits=305; action=continue"
     },
     {
       "key": "pilot_priority",
@@ -64,7 +64,7 @@
         "Tahmini tasarruf TL/EUR bazında verilir.",
         "Önce/sonra etkisi tek sayfada görünür."
       ],
-      "notes": "hits=106; action=continue"
+      "notes": "hits=132; action=continue"
     },
     {
       "key": "product_feedback",

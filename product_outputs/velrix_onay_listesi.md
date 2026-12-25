@@ -1,4 +1,4 @@
-# Velrix Hunter — Günlük Onay & Outreach Listesi (25.12.2026 23:26)
+# Velrix Hunter — Günlük Onay & Outreach Listesi (25.12.2026 20:31)
 
 - **Toplam hazır lead:** 29 (dizin/gürültü hariç: **24**)
 - **Temiz TR tedarikçi:** 12
@@ -7,21 +7,21 @@
 ## Bugünkü Öncelikli 15 Lead
 | Durum | Şirket | Ülke | İletişim / Web |
 |---|---|---|---|
-| 🆕 Yeni | Derod | UK | derod.co.uk |
-| 🆕 Yeni | Academicjobs | UK | academicjobs.com |
-| 🆕 Yeni | Spe | UK | spe.co.uk |
-| 🆕 Yeni | Hestrateknik | Sweden | hestrateknik.se |
-| 🆕 Yeni | Lm-ab | Sweden | lm-ab.se |
-| 🆕 Yeni | Cncmanufacturing | Sweden | cncmanufacturing.se |
-| 🆕 Yeni | Fredriksons | Sweden | fredriksons.se |
-| 🆕 Yeni | Auto-tehnika | France | auto-tehnika.com |
-| 🆕 Yeni | Sinbo-machining | France | sinbo-machining.com |
-| 🆕 Yeni | Cnc-machine | France | cnc-machine.fr |
-| 🆕 Yeni | Quoprod | France | quoprod.com |
-| 🆕 Yeni | Precisionindparts | France | precisionindparts.com |
-| 🆕 Yeni | Press | Europe | press.siemens.com |
-| 🆕 Yeni | Gf | Europe | gf.com |
 | Görüldü | Mynaric | Germany | mynaric.com |
+| Görüldü | Lebus-germany | Europe | lebus-germany.com |
+| Görüldü | En | Europe | hb3dp.com |
+| Görüldü | Xflcnc | Europe | xflcnc.com |
+| Görüldü | Icdrachten | Netherlands | icdrachten.nl |
+| Görüldü | Pcblib | Netherlands | pcblib.org |
+| Görüldü | Pcbassemblage | Netherlands | pcbassemblage.com |
+| Görüldü | Cwmengineering | UK | cwmengineering.co.uk |
+| Görüldü | Claro | UK | claro.co.uk |
+| Görüldü | Industrialconnected | UK | industrialconnected.com |
+| Görüldü | Derod | UK | derod.co.uk |
+| Görüldü | Academicjobs | UK | academicjobs.com |
+| Görüldü | Spe | UK | spe.co.uk |
+| Görüldü | Hestrateknik | Sweden | hestrateknik.se |
+| Görüldü | Lm-ab | Sweden | lm-ab.se |
 
 ## Türkiye Temiz Tedarikçiler
 | Firma | Kaynak | Link |

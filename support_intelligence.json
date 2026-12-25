@@ -1,7 +1,13 @@
 {
-  "reply_status": {},
-  "send_status": {},
-  "follow_up_stage": {},
+  "reply_status": {
+    "UNKNOWN": 13
+  },
+  "send_status": {
+    "UNKNOWN": 13
+  },
+  "follow_up_stage": {
+    "UNKNOWN": 13
+  },
   "signal_types": [
     [
       "UNKNOWN",

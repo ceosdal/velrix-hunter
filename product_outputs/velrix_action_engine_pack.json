@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T20:15:50.812272+00:00",
-  "target_count": 0,
-  "signal_count": 53,
-  "action_count": 0,
+  "generated_at": "2026-12-25T20:31:07.812031+00:00",
+  "target_count": 13,
+  "signal_count": 66,
+  "action_count": 65,
   "priorities": [
     {
       "action_type": "crm_task",
@@ -14,7 +14,7 @@
       "action_type": "followup",
       "label": "Follow-up cadence",
       "description": "Schedule the next touchpoint and set a concrete reminder.",
-      "priority_score": 97
+      "priority_score": 100
     },
     {
       "action_type": "proposal",
@@ -35,7 +35,128 @@
       "priority_score": 8
     }
   ],
-  "top_targets": [],
+  "top_targets": [
+    {
+      "company": "Cwm Engineering",
+      "email": "info@cwmengineering.co.uk",
+      "country": "UK",
+      "domain": "",
+      "priority_score": 92.0,
+      "match_score": 92.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://www.cwmengineering.co.uk/"
+    },
+    {
+      "company": "Hestra Teknik",
+      "email": "info@hestrateknik.se",
+      "country": "Sweden",
+      "domain": "",
+      "priority_score": 92.0,
+      "match_score": 92.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://www.hestrateknik.se/en/"
+    },
+    {
+      "company": "Fredriksons",
+      "email": "information@fredriksons.se",
+      "country": "Sweden",
+      "domain": "",
+      "priority_score": 92.0,
+      "match_score": 92.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://www.fredriksons.se/en/contract-manufacturing/cnc-machining"
+    },
+    {
+      "company": "Claro Precision",
+      "email": "peter@claro.co.uk",
+      "country": "UK",
+      "domain": "",
+      "priority_score": 74.0,
+      "match_score": 74.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://claro.co.uk/quality-assured/"
+    },
+    {
+      "company": "Industrialconnected",
+      "email": "info@industrialconnected.com",
+      "country": "UK",
+      "domain": "",
+      "priority_score": 74.0,
+      "match_score": 74.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://industrialconnected.com/guides/precision-engineering-suppliers-uk"
+    },
+    {
+      "company": "Lm Ab",
+      "email": "info@amawood.se",
+      "country": "Sweden",
+      "domain": "",
+      "priority_score": 74.0,
+      "match_score": 74.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://www.lm-ab.se/en/"
+    },
+    {
+      "company": "Cncmanufacturing",
+      "email": "info@cncmanufacturing.se",
+      "country": "Sweden",
+      "domain": "",
+      "priority_score": 74.0,
+      "match_score": 74.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://cncmanufacturing.se/"
+    },
+    {
+      "company": "Lebus Germany",
+      "email": "info@lebus-germany.com",
+      "country": "Europe",
+      "domain": "",
+      "priority_score": 56.0,
+      "match_score": 56.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://lebus-germany.com/en/welding-turning-milling/"
+    },
+    {
+      "company": "Auto Tehnika",
+      "email": "info@auto-tehnika.com",
+      "country": "France",
+      "domain": "",
+      "priority_score": 56.0,
+      "match_score": 56.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://auto-tehnika.com/Usinage-CNC-France.html"
+    },
+    {
+      "company": "Precisionindparts",
+      "email": "admin@precisionindparts.com",
+      "country": "France",
+      "domain": "",
+      "priority_score": 56.0,
+      "match_score": 56.0,
+      "trust_score": 50.0,
+      "recommended_action": "crm_task",
+      "reason": "Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)",
+      "source_url": "https://www.precisionindparts.com/en/geo/france"
+    }
+  ],
   "default_actions": [
     "Create CRM record and assign owner",
     "Send personalized intro email",
