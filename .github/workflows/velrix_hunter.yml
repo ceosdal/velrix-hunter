@@ -2,8 +2,8 @@ name: Velrix Hunter Autopilot
 
 on:
   schedule:
-    # Her 15 dakikada bir otomatik calisir (UTC)
-    - cron: '*/15 * * * *'
+    # Her 30 dakikada bir otomatik calisir (UTC)
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,6 +16,7 @@ concurrency:
 jobs:
   run-hunter:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
