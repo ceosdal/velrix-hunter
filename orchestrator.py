@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import subprocess
 import sys
 from datetime import datetime
@@ -41,21 +42,37 @@ STEPS = [
 ]
 
 
+def _selected_steps() -> list[tuple[str, str]]:
+    mode = os.environ.get("VELRIX_ORCHESTRATOR_MODE", "full").strip().lower()
+    if mode == "scheduled":
+        return STEPS[18:]
+    if mode == "fast":
+        return STEPS[23:]
+    return STEPS
+
+
 def main() -> None:
+    steps = _selected_steps()
+    mode = os.environ.get("VELRIX_ORCHESTRATOR_MODE", "full").strip().lower() or "full"
+    step_timeout = int(os.environ.get("VELRIX_STEP_TIMEOUT_SECONDS", "600"))
+
     print(f"\n############################################################")
-    print(f"  VELRIX HUNTER TURBO ({len(STEPS)} ADIMLI OTONOM) - {datetime.now().strftime('%Y-%m-%d %H:%M')}")
+    print(f"  VELRIX HUNTER TURBO ({len(steps)} ADIM / mode={mode}) - {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     print(f"############################################################\n")
 
-    failures: list[tuple[str, int]] = []
-    for title, script in STEPS:
+    failures: list[tuple[str, str]] = []
+    for title, script in steps:
         print(f"\n--- {title} ({script}) ---")
         try:
-            result = subprocess.run([sys.executable, script], check=False)
+            result = subprocess.run([sys.executable, script], check=False, timeout=step_timeout)
             if result.returncode != 0:
-                failures.append((script, result.returncode))
+                failures.append((script, f"exit {result.returncode}"))
                 print(f"[HATA] {script} return code: {result.returncode}")
+        except subprocess.TimeoutExpired:
+            failures.append((script, f"timeout after {step_timeout}s"))
+            print(f"[HATA] {script} {step_timeout}s sonra zaman aşımına uğradı")
         except Exception as exc:
-            failures.append((script, 1))
+            failures.append((script, f"exception: {exc}"))
             print(f"[HATA] {script} calistirilamadi: {exc}")
 
     if failures:
@@ -63,7 +80,7 @@ def main() -> None:
         print("  HATA OZETI")
         print("############################################################")
         for script, code in failures:
-            print(f"- {script}: exit {code}")
+            print(f"- {script}: {code}")
         sys.exit(1)
 
 
