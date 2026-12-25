@@ -1,0 +1,74 @@
+name: Velrix Lead Expander
+
+on:
+  schedule:
+    # Her 6 saatte bir otomatik calisir (UTC)
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: velrix-lead-expander-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  expand-leads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python bagimliliklarini kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: En güncel main'i al
+        run: |
+          git config user.name "Velrix Lead Bot"
+          git config user.email "bot@velrix-ai.com"
+          git pull --rebase --autostash origin main
+
+      - name: Lead havuzunu büyüt
+        env:
+          VELRIX_LEAD_TIMEOUT: '8'
+          VELRIX_LEAD_RESULTS_PER_QUERY: '3'
+          VELRIX_LEAD_MIN_ROWS: '10'
+          VELRIX_LEAD_MAX_ROWS: '15'
+          VELRIX_LEAD_SLEEP_SECONDS: '0.1'
+          VELRIX_LEAD_BUDGET_SECONDS: '240'
+        run: |
+          python lead_expander.py
+
+      - name: Yeni lead verilerini GitHub'a kaydet
+        run: |
+          git config user.name "Velrix Lead Bot"
+          git config user.email "bot@velrix-ai.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "chore: automated lead expansion update"
+          git push origin HEAD:main
+
+      - name: Telegram bildirimi gönder
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "${TELEGRAM_BOT_TOKEN}" ] && [ -n "${TELEGRAM_CHAT_ID}" ]; then
+            MESSAGE="Velrix Lead Expander tamamlandı ✅ | repo: ceosdal/velrix-hunter | zaman: $(date -u +'%Y-%m-%d %H:%M UTC')"
+            curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              -d chat_id="${TELEGRAM_CHAT_ID}" \
+              --data-urlencode text="${MESSAGE}" >/dev/null
+          else
+            echo "Telegram secrets tanimli degil, bildirim atlanıyor."
+          fi
