@@ -82,6 +82,7 @@ def _smtp_connection() -> smtplib.SMTP:
         ports.append(587)
     if 465 not in ports:
         ports.append(465)
+    attempts: list[str] = []
     last_exc = None
     for port in ports:
         try:
@@ -97,8 +98,12 @@ def _smtp_connection() -> smtplib.SMTP:
             return conn
         except (OSError, smtplib.SMTPException) as exc:
             last_exc = exc
+            msg = f"{port}:{exc.__class__.__name__}:{exc}"
+            attempts.append(msg)
             print(f'[autosend] SMTP failed on {SMTP_HOST}:{port} -> {exc.__class__.__name__}: {exc}')
-    raise last_exc if last_exc else smtplib.SMTPServerDisconnected('No SMTP port worked')
+    err = last_exc if last_exc else smtplib.SMTPServerDisconnected('No SMTP port worked')
+    setattr(err, "last_detail", " | ".join(attempts) if attempts else str(err))
+    raise err
 
 
 def _compose_subject(row: dict[str, str]) -> str:
@@ -262,7 +267,8 @@ def run_autosend() -> None:
                 if idx < len(to_send) - 1:
                     time.sleep(DELAY_SECONDS)
     except (OSError, smtplib.SMTPException) as exc:
-        note = f"smtp send skipped: {exc.__class__.__name__}: {exc} (host={SMTP_HOST} port={SMTP_PORT})"
+        err_detail = getattr(exc, "last_detail", None) or f"{exc.__class__.__name__}: {exc}"
+        note = f"smtp send skipped: {err_detail} (host={SMTP_HOST} port={SMTP_PORT})"
         print(f"[autosend] {note}")
         _safe_write_text(SENT_BRIEF, _brief([], skipped_local, note))
         return
