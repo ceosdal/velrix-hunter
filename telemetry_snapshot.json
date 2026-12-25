@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:01:19.702738+00:00",
+  "generated_at": "2026-12-25T21:15:47.908862+00:00",
   "lead_totals": {
     "total_rows": 29,
     "with_email": 16,
@@ -154,31 +154,31 @@
         "path": "leads_ready.csv",
         "exists": true,
         "row_count": 29,
-        "updated_at": "2026-12-25T21:01:13.875077+00:00"
+        "updated_at": "2026-12-25T21:15:44.649477+00:00"
       },
       "matches_ready": {
         "path": "matches_ready.csv",
         "exists": true,
         "row_count": 13,
-        "updated_at": "2026-12-25T21:01:13.876077+00:00"
+        "updated_at": "2026-12-25T21:15:44.649477+00:00"
       },
       "candidates_review": {
         "path": "candidates_review.csv",
         "exists": true,
         "row_count": 0,
-        "updated_at": "2026-12-25T21:01:13.873077+00:00"
+        "updated_at": "2026-12-25T21:15:44.647477+00:00"
       },
       "velrix_pipeline": {
         "path": "velrix_pipeline.csv",
         "exists": true,
         "row_count": 2,
-        "updated_at": "2026-12-25T21:01:13.890077+00:00"
+        "updated_at": "2026-12-25T21:15:44.656461+00:00"
       },
       "alerted_hot_leads": {
         "path": "alerted_hot_leads.json",
         "exists": true,
         "row_count": 0,
-        "updated_at": "2026-12-25T21:01:13.872457+00:00"
+        "updated_at": "2026-12-25T21:15:44.647380+00:00"
       }
     },
     "recent_evidence": [
