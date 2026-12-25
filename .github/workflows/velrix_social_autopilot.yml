@@ -10,11 +10,12 @@ permissions:
 
 concurrency:
   group: velrix-social-autopilot
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   run-social:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
