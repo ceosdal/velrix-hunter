@@ -1,6 +1,6 @@
 # Velrix Platform Self-Dev Brief
 
-Generated at: `2026-12-25T10:15:49.342533+00:00`
+Generated at: `2026-12-25T10:27:49.878401+00:00`
 Watchdog severity: **red**
 
 ## Current lead pool
@@ -8,8 +8,8 @@ Watchdog severity: **red**
 - suppliers: **0**
 
 ## Added growth seeds
-- buyer queries added: **10**
-- supplier queries added: **10**
+- buyer queries added: **0**
+- supplier queries added: **0**
 
 ## What the platform self-dev step does
 - reads platform health, lead counts, and current query coverage
