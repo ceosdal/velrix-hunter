@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T19:01:14.124154+00:00",
+  "generated_at": "2026-12-25T19:15:47.196944+00:00",
   "memory": {
-    "updated_at": "2026-12-25T19:01:12.577745+00:00",
+    "updated_at": "2026-12-25T19:15:46.008489+00:00",
     "product_name": "Velrix Hunter",
     "current_focus": {
       "dominant_signal": "UNKNOWN",
@@ -145,32 +145,32 @@
     ]
   },
   "telemetry": {
-    "generated_at": "2026-12-25T19:01:12.742682+00:00",
+    "generated_at": "2026-12-25T19:15:46.067740+00:00",
     "file_states": {
       "leads_ready": {
         "exists": true,
         "rows": 29,
-        "updated_at": "2026-12-25T19:01:07.025961+00:00"
+        "updated_at": "2026-12-25T19:15:42.638461+00:00"
       },
       "matches_ready": {
         "exists": true,
         "rows": 0,
-        "updated_at": "2026-12-25T19:01:07.026771+00:00"
+        "updated_at": "2026-12-25T19:15:42.638461+00:00"
       },
       "candidates_review": {
         "exists": true,
         "rows": 0,
-        "updated_at": "2026-12-25T19:01:07.024771+00:00"
+        "updated_at": "2026-12-25T19:15:42.637461+00:00"
       },
       "velrix_pipeline": {
         "exists": true,
         "rows": 2,
-        "updated_at": "2026-12-25T19:01:07.034456+00:00"
+        "updated_at": "2026-12-25T19:15:42.645805+00:00"
       },
       "alerted_hot_leads": {
         "exists": true,
         "rows": 0,
-        "updated_at": "2026-12-25T19:01:07.024345+00:00"
+        "updated_at": "2026-12-25T19:15:42.636981+00:00"
       }
     },
     "row_counts": {
@@ -308,7 +308,7 @@
     "latest_by_identity": [
       {
         "event_id": "lead_record:info@mynaric.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741423+00:00",
+        "timestamp": "2026-12-25T19:15:46.066825+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@mynaric.com",
@@ -324,7 +324,7 @@
       },
       {
         "event_id": "lead_record:info@lebus-germany.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741453+00:00",
+        "timestamp": "2026-12-25T19:15:46.066848+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@lebus-germany.com",
@@ -340,7 +340,7 @@
       },
       {
         "event_id": "lead_record:mtdcnc.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741465+00:00",
+        "timestamp": "2026-12-25T19:15:46.066857+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "mtdcnc.com",
@@ -356,7 +356,7 @@
       },
       {
         "event_id": "lead_record:hb3dp.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741474+00:00",
+        "timestamp": "2026-12-25T19:15:46.066864+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "hb3dp.com",
@@ -372,7 +372,7 @@
       },
       {
         "event_id": "lead_record:xflcnc.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741482+00:00",
+        "timestamp": "2026-12-25T19:15:46.066871+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "xflcnc.com",
@@ -388,7 +388,7 @@
       },
       {
         "event_id": "lead_record:prnewswire.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741491+00:00",
+        "timestamp": "2026-12-25T19:15:46.066877+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "prnewswire.com",
@@ -404,7 +404,7 @@
       },
       {
         "event_id": "lead_record:shivrekhaventures@gmail.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741502+00:00",
+        "timestamp": "2026-12-25T19:15:46.066884+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "shivrekhaventures@gmail.com",
@@ -420,7 +420,7 @@
       },
       {
         "event_id": "lead_record:info@icdrachten.nl:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741510+00:00",
+        "timestamp": "2026-12-25T19:15:46.066890+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@icdrachten.nl",
@@ -436,7 +436,7 @@
       },
       {
         "event_id": "lead_record:bing.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741518+00:00",
+        "timestamp": "2026-12-25T19:15:46.066898+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "bing.com",
@@ -452,7 +452,7 @@
       },
       {
         "event_id": "lead_record:pcblib.org:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741526+00:00",
+        "timestamp": "2026-12-25T19:15:46.066904+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "pcblib.org",
@@ -468,7 +468,7 @@
       },
       {
         "event_id": "lead_record:sales@wellpcb.net:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741533+00:00",
+        "timestamp": "2026-12-25T19:15:46.066910+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "sales@wellpcb.net",
@@ -484,7 +484,7 @@
       },
       {
         "event_id": "lead_record:pcbdirectory.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741541+00:00",
+        "timestamp": "2026-12-25T19:15:46.066916+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "pcbdirectory.com",
@@ -500,7 +500,7 @@
       },
       {
         "event_id": "lead_record:info@cwmengineering.co.uk:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741549+00:00",
+        "timestamp": "2026-12-25T19:15:46.066923+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@cwmengineering.co.uk",
@@ -516,7 +516,7 @@
       },
       {
         "event_id": "lead_record:peter@claro.co.uk:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741557+00:00",
+        "timestamp": "2026-12-25T19:15:46.066929+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "peter@claro.co.uk",
@@ -532,7 +532,7 @@
       },
       {
         "event_id": "lead_record:info@industrialconnected.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741565+00:00",
+        "timestamp": "2026-12-25T19:15:46.066935+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@industrialconnected.com",
@@ -548,7 +548,7 @@
       },
       {
         "event_id": "lead_record:derod.co.uk:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741573+00:00",
+        "timestamp": "2026-12-25T19:15:46.066941+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "derod.co.uk",
@@ -564,7 +564,7 @@
       },
       {
         "event_id": "lead_record:academicjobs.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741581+00:00",
+        "timestamp": "2026-12-25T19:15:46.066947+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "academicjobs.com",
@@ -580,7 +580,7 @@
       },
       {
         "event_id": "lead_record:spe.co.uk:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741591+00:00",
+        "timestamp": "2026-12-25T19:15:46.066953+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "spe.co.uk",
@@ -596,7 +596,7 @@
       },
       {
         "event_id": "lead_record:info@hestrateknik.se:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741599+00:00",
+        "timestamp": "2026-12-25T19:15:46.066959+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@hestrateknik.se",
@@ -612,7 +612,7 @@
       },
       {
         "event_id": "lead_record:info@amawood.se:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741607+00:00",
+        "timestamp": "2026-12-25T19:15:46.066967+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@amawood.se",
@@ -628,7 +628,7 @@
       },
       {
         "event_id": "lead_record:info@cncmanufacturing.se:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741617+00:00",
+        "timestamp": "2026-12-25T19:15:46.066974+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@cncmanufacturing.se",
@@ -644,7 +644,7 @@
       },
       {
         "event_id": "lead_record:information@fredriksons.se:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741625+00:00",
+        "timestamp": "2026-12-25T19:15:46.066980+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "information@fredriksons.se",
@@ -660,7 +660,7 @@
       },
       {
         "event_id": "lead_record:info@auto-tehnika.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741635+00:00",
+        "timestamp": "2026-12-25T19:15:46.066988+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "info@auto-tehnika.com",
@@ -676,7 +676,7 @@
       },
       {
         "event_id": "lead_record:leo.pan@sinbo-machining.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741643+00:00",
+        "timestamp": "2026-12-25T19:15:46.066994+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "leo.pan@sinbo-machining.com",
@@ -692,7 +692,7 @@
       },
       {
         "event_id": "lead_record:cnc-machine.fr:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741653+00:00",
+        "timestamp": "2026-12-25T19:15:46.067002+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "cnc-machine.fr",
@@ -708,7 +708,7 @@
       },
       {
         "event_id": "lead_record:contact@quoprod.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741661+00:00",
+        "timestamp": "2026-12-25T19:15:46.067008+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "contact@quoprod.com",
@@ -724,7 +724,7 @@
       },
       {
         "event_id": "lead_record:admin@precisionindparts.com:READY_TO_SEND:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741669+00:00",
+        "timestamp": "2026-12-25T19:15:46.067015+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "admin@precisionindparts.com",
@@ -740,7 +740,7 @@
       },
       {
         "event_id": "lead_record:press.siemens.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741676+00:00",
+        "timestamp": "2026-12-25T19:15:46.067021+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "press.siemens.com",
@@ -756,7 +756,7 @@
       },
       {
         "event_id": "lead_record:gf.com:NEEDS_MANUAL_LOOKUP:UNKNOWN",
-        "timestamp": "2026-12-25T19:01:12.741684+00:00",
+        "timestamp": "2026-12-25T19:15:46.067027+00:00",
         "event_type": "lead_record",
         "source_file": "leads_ready.csv",
         "entity_id": "gf.com",
@@ -772,7 +772,7 @@
       },
       {
         "event_id": "pipeline_record:procurement@example-bavaria.de:READY_TO_SEND:JOB POSTING",
-        "timestamp": "2026-12-25T19:01:12.741741+00:00",
+        "timestamp": "2026-12-25T19:15:46.067072+00:00",
         "event_type": "pipeline_record",
         "source_file": "velrix_pipeline.csv",
         "entity_id": "procurement@example-bavaria.de",
@@ -788,7 +788,7 @@
       },
       {
         "event_id": "pipeline_record:sourcing@example-nordic.nl:READY_TO_SEND:EXPANSION",
-        "timestamp": "2026-12-25T19:01:12.741784+00:00",
+        "timestamp": "2026-12-25T19:15:46.067110+00:00",
         "event_type": "pipeline_record",
         "source_file": "velrix_pipeline.csv",
         "entity_id": "sourcing@example-nordic.nl",
@@ -804,7 +804,7 @@
       },
       {
         "event_id": "evidence_snapshot:velrix_evidence_20261224_1819:evidence:snapshot",
-        "timestamp": "2026-12-25T19:01:12.742081+00:00",
+        "timestamp": "2026-12-25T19:15:46.067319+00:00",
         "event_type": "evidence_snapshot",
         "source_file": "evidence_exports/velrix_evidence_20261224_1819.json",
         "entity_id": "velrix_evidence_20261224_1819",
@@ -828,7 +828,7 @@
       },
       {
         "event_id": "evidence_snapshot:velrix_evidence_20261224_1754:evidence:snapshot",
-        "timestamp": "2026-12-25T19:01:12.742118+00:00",
+        "timestamp": "2026-12-25T19:15:46.067342+00:00",
         "event_type": "evidence_snapshot",
         "source_file": "evidence_exports/velrix_evidence_20261224_1754.json",
         "entity_id": "velrix_evidence_20261224_1754",
@@ -847,7 +847,7 @@
       },
       {
         "event_id": "evidence_snapshot:velrix_evidence_20261223_2217:evidence:snapshot",
-        "timestamp": "2026-12-25T19:01:12.742148+00:00",
+        "timestamp": "2026-12-25T19:15:46.067367+00:00",
         "event_type": "evidence_snapshot",
         "source_file": "evidence_exports/velrix_evidence_20261223_2217.json",
         "entity_id": "velrix_evidence_20261223_2217",
@@ -873,7 +873,7 @@
       },
       {
         "event_id": "evidence_snapshot:velrix_evidence_20261223_2216:evidence:snapshot",
-        "timestamp": "2026-12-25T19:01:12.742174+00:00",
+        "timestamp": "2026-12-25T19:15:46.067385+00:00",
         "event_type": "evidence_snapshot",
         "source_file": "evidence_exports/velrix_evidence_20261223_2216.json",
         "entity_id": "velrix_evidence_20261223_2216",
@@ -899,7 +899,7 @@
       },
       {
         "event_id": "evidence_snapshot:velrix_evidence_20261223_2214:evidence:snapshot",
-        "timestamp": "2026-12-25T19:01:12.742198+00:00",
+        "timestamp": "2026-12-25T19:15:46.067401+00:00",
         "event_type": "evidence_snapshot",
         "source_file": "evidence_exports/velrix_evidence_20261223_2214.json",
         "entity_id": "velrix_evidence_20261223_2214",
@@ -925,7 +925,7 @@
       },
       {
         "event_id": "outbox_email:27_Precisionindparts_admin_precisionindparts.com:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742489+00:00",
+        "timestamp": "2026-12-25T19:15:46.067599+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/27_Precisionindparts_admin_precisionindparts.com.eml",
         "entity_id": "27_Precisionindparts_admin_precisionindparts.com",
@@ -939,7 +939,7 @@
       },
       {
         "event_id": "outbox_email:26_Quoprod_contact_quoprod.com:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742499+00:00",
+        "timestamp": "2026-12-25T19:15:46.067606+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/26_Quoprod_contact_quoprod.com.eml",
         "entity_id": "26_Quoprod_contact_quoprod.com",
@@ -953,7 +953,7 @@
       },
       {
         "event_id": "outbox_email:23_Auto-tehnika_info_auto-tehnika.com:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742505+00:00",
+        "timestamp": "2026-12-25T19:15:46.067610+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/23_Auto-tehnika_info_auto-tehnika.com.eml",
         "entity_id": "23_Auto-tehnika_info_auto-tehnika.com",
@@ -967,7 +967,7 @@
       },
       {
         "event_id": "outbox_email:22_Fredriksons_information_fredriksons.se:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742510+00:00",
+        "timestamp": "2026-12-25T19:15:46.067615+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/22_Fredriksons_information_fredriksons.se.eml",
         "entity_id": "22_Fredriksons_information_fredriksons.se",
@@ -981,7 +981,7 @@
       },
       {
         "event_id": "outbox_email:21_Cncmanufacturing_info_cncmanufacturing.se:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742515+00:00",
+        "timestamp": "2026-12-25T19:15:46.067619+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/21_Cncmanufacturing_info_cncmanufacturing.se.eml",
         "entity_id": "21_Cncmanufacturing_info_cncmanufacturing.se",
@@ -995,7 +995,7 @@
       },
       {
         "event_id": "outbox_email:19_Hestrateknik_info_hestrateknik.se:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742522+00:00",
+        "timestamp": "2026-12-25T19:15:46.067623+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/19_Hestrateknik_info_hestrateknik.se.eml",
         "entity_id": "19_Hestrateknik_info_hestrateknik.se",
@@ -1009,7 +1009,7 @@
       },
       {
         "event_id": "outbox_email:15_Industrialconnected_info_industrialconnected.com:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742527+00:00",
+        "timestamp": "2026-12-25T19:15:46.067627+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/15_Industrialconnected_info_industrialconnected.com.eml",
         "entity_id": "15_Industrialconnected_info_industrialconnected.com",
@@ -1023,7 +1023,7 @@
       },
       {
         "event_id": "outbox_email:14_Claro_peter_claro.co.uk:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742532+00:00",
+        "timestamp": "2026-12-25T19:15:46.067631+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/14_Claro_peter_claro.co.uk.eml",
         "entity_id": "14_Claro_peter_claro.co.uk",
@@ -1037,7 +1037,7 @@
       },
       {
         "event_id": "outbox_email:13_Cwmengineering_info_cwmengineering.co.uk:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742539+00:00",
+        "timestamp": "2026-12-25T19:15:46.067637+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/13_Cwmengineering_info_cwmengineering.co.uk.eml",
         "entity_id": "13_Cwmengineering_info_cwmengineering.co.uk",
@@ -1051,7 +1051,7 @@
       },
       {
         "event_id": "outbox_email:08_Icdrachten_info_icdrachten.nl:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742543+00:00",
+        "timestamp": "2026-12-25T19:15:46.067641+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/08_Icdrachten_info_icdrachten.nl.eml",
         "entity_id": "08_Icdrachten_info_icdrachten.nl",
@@ -1065,7 +1065,7 @@
       },
       {
         "event_id": "outbox_email:02_Lebus-germany_info_lebus-germany.com:queued:draft",
-        "timestamp": "2026-12-25T19:01:12.742561+00:00",
+        "timestamp": "2026-12-25T19:15:46.067646+00:00",
         "event_type": "outbox_email",
         "source_file": "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml",
         "entity_id": "02_Lebus-germany_info_lebus-germany.com",
@@ -1112,7 +1112,7 @@
     "outbox_eml/02_Lebus-germany_info_lebus-germany.com.eml": 1
   },
   "attribution": {
-    "generated_at": "2026-12-25T19:01:12.949306+00:00",
+    "generated_at": "2026-12-25T19:15:46.100875+00:00",
     "funnel": {
       "lead_rows": 29,
       "matches_rows": 0,
@@ -1401,7 +1401,7 @@
     ]
   },
   "learnings": {
-    "generated_at": "2026-12-25T19:01:12.949280+00:00",
+    "generated_at": "2026-12-25T19:15:46.100851+00:00",
     "funnel": {
       "lead_rows": 29,
       "matches_rows": 0,
@@ -1634,7 +1634,7 @@
     }
   },
   "revenue_momentum": {
-    "generated_at": "2026-12-25T19:01:12.949300+00:00",
+    "generated_at": "2026-12-25T19:15:46.100870+00:00",
     "weighted_health_score": 0,
     "signal_leadership": [
       {
@@ -1849,7 +1849,7 @@
     }
   ],
   "health": {
-    "generated_at": "2026-12-25T19:01:14.063712+00:00",
+    "generated_at": "2026-12-25T19:15:47.132189+00:00",
     "severity": "green",
     "counts": {
       "action_queue": 0,
