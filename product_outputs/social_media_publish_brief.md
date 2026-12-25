@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-25T05:45:15.478254+00:00`
+Generated at: `2026-12-25T15:33:39.445998+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,24 +8,28 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 19382492989339a7 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI chatbots can give safe medical advice — until they get pushback - STAT
+- 60fab937193d70e7 | webhook_primary | skipped | Kurucu / build in public | AI chatbots can give safe medical advice — until they get pushback - STAT
 
 Türkiye’de en büyü
-- 68e33353cdf6f048 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
+- 1d442c3fb1a73af3 | webhook_primary | skipped | Kurucu / build in public | AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR
 
-Neden bazı fa
-- b39e7c514c8a1765 | webhook_primary | skipped | Alıcı–üretici eşleştirme | The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
+Doğru alıcıyı
+- 617cbbb3cc94e086 | webhook_primary | skipped | Kurucu / build in public | Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseSco
+- 8a17a0c78eebcbf8 | webhook_primary | skipped | Kurucu / build in public | İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız 
+- 35ab588d916796e3 | webhook_primary | skipped | Kurucu / build in public | Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e
 
-Bugünün tek so
-- a907b45286a5ba60 | webhook_primary | skipped | Alıcı–üretici eşleştirme | 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - AB
-- 54b70d2fc0906f85 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Yapay zeka hastalar ısrar edince hayati tıbbi tavsiyelerden vazgeçiyor - TRT Haber
+Doğru eşleşme bul
+- da10d6032310daca | webhook_primary | skipped | Kurucu / build in public | Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters
 
-Bir fabri
-- d511178da6bf848b | webhook_primary | skipped | Alıcı–üretici eşleştirme | Tarihi arşivlere yapay zeka ablukası: İngiltere’de müze ve kütüphane siteleri çöküyor - TRT H
-- 8373d92b12368026 | webhook_primary | skipped | Alıcı–üretici eşleştirme | OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
+Bu 5 hata ROI’yi 
+- 38ee0e262bccd667 | webhook_primary | skipped | Kurucu / build in public | AI Santa chatbots becoming a holiday trend - NBC News
 
-3 
-- c5ceea13308f9b51 | webhook_primary | skipped | Alıcı–üretici eşleştirme | ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guar
+Bugün hangi kayıp görünmez?
+
+Velrix AI
+- d7bf525586561ff7 | webhook_primary | skipped | Kurucu / build in public | İran'dan yapay zeka altyapısına saldırı tehdidi - Hürriyet
+
+Bir problem tekrar ediyorsa, çoğu
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
