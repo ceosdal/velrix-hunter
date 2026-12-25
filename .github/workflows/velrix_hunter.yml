@@ -49,6 +49,8 @@ jobs:
 
       - name: Otonom motoru calistir
         env:
+          VELRIX_ORCHESTRATOR_MODE: scheduled
+          VELRIX_STEP_TIMEOUT_SECONDS: '300'
           VELRIX_SMTP_HOST: ${{ secrets.SMTP_HOST }}
           VELRIX_SMTP_PORT: ${{ secrets.SMTP_PORT }}
           VELRIX_SMTP_USER: ${{ secrets.EMAIL_USER }}
