@@ -10,10 +10,10 @@ MATCHES_FILE = "matches_ready.csv"
 SUPPRESSION_FILE = "suppression_list.txt"
 
 # Güvenlik Kilitleri
-DRY_RUN = False          # Gerçek gönderim için False yap
-MIN_SCORE = 60          # Sadece 60+ puanlı eşleşmelere gönder
-MAX_PER_RUN = 2         # İlk pilot için 1
-DELAY_SECONDS = 8       # Mailler arası bekleme
+DRY_RUN = False  # Gerçek gönderim için False yap
+MIN_SCORE = 60  # Sadece 60+ puanlı eşleşmelere gönder
+MAX_PER_RUN = 2  # İlk pilot için 1
+DELAY_SECONDS = 8  # Mailler arası bekleme
 
 SMTP_HOST = os.environ.get("VELRIX_SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.environ.get("VELRIX_SMTP_PORT", "587"))
@@ -93,23 +93,31 @@ def run_sender():
         return
 
     sent_count = 0
-    with connect_smtp() as smtp:
-        for idx, r in enumerate(to_send):
-            msg = EmailMessage()
-            msg["From"] = f"İlkay Yıldız | Velrix AI <{SMTP_USER}>"
-            msg["To"] = r["buyer_email"]
-            msg["Reply-To"] = REPLY_TO
-            msg["Subject"] = r["email_subject"]
-            msg.set_content(r["email_body"])
+    try:
+        with connect_smtp() as smtp:
+            for idx, r in enumerate(to_send):
+                recipient = (r.get("buyer_email") or "").strip()
+                if not recipient:
+                    continue
 
-            smtp.send_message(msg)
-            r["send_status"] = "SENT"
-            r["sent_at"] = datetime.now().strftime("%Y-%m-%d %H:%M")
-            sent_count += 1
-            print(f"[SENT] {r['buyer_email']} ({r['buyer_company']}) - Skor: {r['match_score']}")
+                msg = EmailMessage()
+                msg["From"] = f"İlkay Yıldız | Velrix AI <{SMTP_USER}>"
+                msg["To"] = recipient
+                msg["Reply-To"] = REPLY_TO
+                msg["Subject"] = r["email_subject"]
+                msg.set_content(r["email_body"])
 
-            if idx < len(to_send) - 1:
-                time.sleep(DELAY_SECONDS)
+                smtp.send_message(msg)
+                r["send_status"] = "SENT"
+                r["sent_at"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+                sent_count += 1
+                print(f"[SENT] {recipient} ({r['buyer_company']}) - Skor: {r['match_score']}")
+
+                if idx < len(to_send) - 1:
+                    time.sleep(DELAY_SECONDS)
+    except (OSError, smtplib.SMTPException) as exc:
+        print(f"[HATA] SMTP gönderim yapılamadı: {exc}")
+        return
 
     with open(MATCHES_FILE, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -121,5 +129,3 @@ def run_sender():
 
 if __name__ == "__main__":
     run_sender()
-
-
