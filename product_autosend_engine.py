@@ -212,6 +212,76 @@ def _brief(rows: list[dict[str, str]], skipped_local: int, note: str = "") -> st
     return "\n".join(lines) + "\n"
 
 
+
+def _send_via_https_api(recipient: str, subject: str, body: str) -> tuple[bool, str]:
+    import json
+    import urllib.request
+    import urllib.error
+
+    resend_key = os.environ.get("RESEND_API_KEY", "").strip()
+    brevo_key = os.environ.get("BREVO_API_KEY", "").strip()
+    from_addr = os.environ.get("VELRIX_FROM_EMAIL", "").strip() or REPLY_TO or SMTP_USER
+
+    if resend_key:
+        payload = {
+            "from": f"Velrix AI <{from_addr}>",
+            "to": [recipient],
+            "reply_to": REPLY_TO or from_addr,
+            "subject": subject,
+            "text": body,
+        }
+        req = urllib.request.Request(
+            "https://api.resend.com/emails",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Authorization": f"Bearer {resend_key}",
+                "Content-Type": "application/json",
+                "User-Agent": "Velrix-Hunter/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                if 200 <= resp.status < 300:
+                    return True, "resend"
+                return False, f"resend_http_{resp.status}"
+        except urllib.error.HTTPError as exc:
+            return False, f"resend_http_{exc.code}"
+        except Exception as exc:
+            return False, f"resend_err:{exc.__class__.__name__}"
+
+    if brevo_key:
+        payload = {
+            "sender": {"name": "Velrix AI", "email": from_addr},
+            "to": [{"email": recipient}],
+            "replyTo": {"email": REPLY_TO or from_addr},
+            "subject": subject,
+            "textContent": body,
+        }
+        req = urllib.request.Request(
+            "https://api.brevo.com/v3/smtp/email",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "api-key": brevo_key,
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+                "User-Agent": "Velrix-Hunter/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                if 200 <= resp.status < 300:
+                    return True, "brevo"
+                return False, f"brevo_http_{resp.status}"
+        except urllib.error.HTTPError as exc:
+            return False, f"brevo_http_{exc.code}"
+        except Exception as exc:
+            return False, f"brevo_err:{exc.__class__.__name__}"
+
+    return False, "no_api_key"
+
+
 def run_autosend() -> None:
     if not ENABLE:
         print("[autosend] disabled by env flag.")
@@ -243,35 +313,61 @@ def run_autosend() -> None:
         _safe_write_text(SENT_BRIEF, _brief(to_send, skipped_local, "dry run"))
         return
 
-    try:
-        with _smtp_connection() as smtp:
-            for idx, row in enumerate(to_send):
-                recipient = _clean(row.get("email", ""))
-                if not recipient:
-                    continue
-
-                msg = EmailMessage()
-                msg["From"] = f"Velrix AI <{SMTP_USER}>"
-                msg["To"] = recipient
-                msg["Reply-To"] = REPLY_TO
-                msg["Subject"] = _compose_subject(row)
-                msg.set_content(_compose_body(row))
-
-                smtp.send_message(msg)
+    has_https_api = bool(os.environ.get("RESEND_API_KEY", "").strip() or os.environ.get("BREVO_API_KEY", "").strip())
+    if has_https_api:
+        api_errors: list[str] = []
+        for idx, row in enumerate(to_send):
+            recipient = _clean(row.get("email", ""))
+            if not recipient:
+                continue
+            subj = _compose_subject(row)
+            body = _compose_body(row)
+            ok, via = _send_via_https_api(recipient, subj, body)
+            if ok:
                 row["send_status"] = "SENT"
                 row["sent_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
-                row["send_result"] = "SENT"
+                row["send_result"] = f"SENT:{via}"
                 sent_rows.append(row)
-                print(f"[SENT] {recipient} | {row.get('company', '')} | {row.get('action_type', '')}")
-
+                print(f"[SENT:{via}] {recipient} | {row.get('company', '')} | {row.get('action_type', '')}")
                 if idx < len(to_send) - 1:
                     time.sleep(DELAY_SECONDS)
-    except (OSError, smtplib.SMTPException) as exc:
-        err_detail = getattr(exc, "last_detail", None) or f"{exc.__class__.__name__}: {exc}"
-        note = f"smtp send skipped: {err_detail} (host={SMTP_HOST} port={SMTP_PORT})"
-        print(f"[autosend] {note}")
-        _safe_write_text(SENT_BRIEF, _brief([], skipped_local, note))
-        return
+            else:
+                api_errors.append(f"{recipient}:{via}")
+                print(f"[autosend] HTTPS API failed for {recipient} -> {via}")
+        if not sent_rows and api_errors:
+            note = f"https send skipped: {' | '.join(api_errors[:5])}"
+            _safe_write_text(SENT_BRIEF, _brief([], skipped_local, note))
+            return
+    else:
+        try:
+            with _smtp_connection() as smtp:
+                for idx, row in enumerate(to_send):
+                    recipient = _clean(row.get("email", ""))
+                    if not recipient:
+                        continue
+
+                    msg = EmailMessage()
+                    msg["From"] = f"Velrix AI <{SMTP_USER}>"
+                    msg["To"] = recipient
+                    msg["Reply-To"] = REPLY_TO
+                    msg["Subject"] = _compose_subject(row)
+                    msg.set_content(_compose_body(row))
+
+                    smtp.send_message(msg)
+                    row["send_status"] = "SENT"
+                    row["sent_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+                    row["send_result"] = "SENT"
+                    sent_rows.append(row)
+                    print(f"[SENT] {recipient} | {row.get('company', '')} | {row.get('action_type', '')}")
+
+                    if idx < len(to_send) - 1:
+                        time.sleep(DELAY_SECONDS)
+        except (OSError, smtplib.SMTPException) as exc:
+            err_detail = getattr(exc, "last_detail", None) or f"{exc.__class__.__name__}: {exc}"
+            note = f"smtp send skipped: {err_detail} (host={SMTP_HOST} port={SMTP_PORT})"
+            print(f"[autosend] {note}")
+            _safe_write_text(SENT_BRIEF, _brief([], skipped_local, note))
+            return
 
     sent_keys = {(r.get("action_id", ""), _clean(r.get("email", "")).lower()) for r in sent_rows}
     for row in rows:

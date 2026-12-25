@@ -52,6 +52,9 @@ jobs:
           VELRIX_SMTP_USER: ${{ secrets.EMAIL_USER }}
           VELRIX_SMTP_PASS: ${{ secrets.EMAIL_PASS }}
           VELRIX_REPLY_TO: ${{ secrets.EMAIL_USER }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          VELRIX_FROM_EMAIL: ${{ secrets.VELRIX_FROM_EMAIL }}
           VELRIX_IMAP_HOST: ${{ secrets.IMAP_HOST }}
           VELRIX_IMAP_PORT: ${{ secrets.IMAP_PORT }}
           VELRIX_IMAP_USER: ${{ secrets.IMAP_USER }}
