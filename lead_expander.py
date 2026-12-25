@@ -31,21 +31,18 @@ USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/122.0.0.0 Safari/537.36"
 )
-TIMEOUT = int(os.environ.get("VELRIX_LEAD_TIMEOUT", "18"))
-MAX_RESULTS_PER_QUERY = int(os.environ.get("VELRIX_LEAD_RESULTS_PER_QUERY", "8"))
-MIN_TARGET_ROWS = int(os.environ.get("VELRIX_LEAD_MIN_ROWS", "50"))
-MAX_TARGET_ROWS = int(os.environ.get("VELRIX_LEAD_MAX_ROWS", "120"))
-SLEEP_SECONDS = float(os.environ.get("VELRIX_LEAD_SLEEP_SECONDS", "0.8"))
+TIMEOUT = int(os.environ.get("VELRIX_LEAD_TIMEOUT", "12"))
+MAX_RESULTS_PER_QUERY = int(os.environ.get("VELRIX_LEAD_RESULTS_PER_QUERY", "5"))
+MIN_TARGET_ROWS = int(os.environ.get("VELRIX_LEAD_MIN_ROWS", "20"))
+MAX_TARGET_ROWS = int(os.environ.get("VELRIX_LEAD_MAX_ROWS", "40"))
+SLEEP_SECONDS = float(os.environ.get("VELRIX_LEAD_SLEEP_SECONDS", "0.15"))
+TIME_BUDGET_SECONDS = int(os.environ.get("VELRIX_LEAD_BUDGET_SECONDS", "900"))
 
 DEFAULT_BUYER_QUERIES = [
     "industrial buyer procurement contact Europe",
     "manufacturing company purchasing manager contact",
     "factory sourcing manager rfq contact",
     "automotive procurement contact Europe",
-    "electronics manufacturer procurement contact",
-    "medical device manufacturer sourcing contact",
-    "food processing plant procurement contact",
-    "packaging company supplier request contact",
 ]
 
 DEFAULT_SUPPLIER_QUERIES = [
@@ -53,29 +50,10 @@ DEFAULT_SUPPLIER_QUERIES = [
     "Turkish exporter manufacturer contact",
     "CNC machining manufacturer Turkey contact",
     "sheet metal manufacturer Turkey contact",
-    "industrial supplier Turkey contact",
-    "automotive parts manufacturer Turkey contact",
-    "electronics contract manufacturer Turkey contact",
-    "packaging manufacturer Turkey contact",
 ]
 
-BUYER_BOOSTERS = [
-    "RFQ",
-    "procurement",
-    "purchasing",
-    "supplier request",
-    "factory",
-    "plant",
-]
-
-SUPPLIER_BOOSTERS = [
-    "manufacturer",
-    "exporter",
-    "factory",
-    "supplier",
-    "production",
-    "OEM",
-]
+BUYER_BOOSTERS = ["RFQ", "procurement", "purchasing"]
+SUPPLIER_BOOSTERS = ["manufacturer", "exporter", "factory"]
 
 COUNTRY_HINTS = {
     "turkey": "Turkey",
@@ -98,7 +76,6 @@ COUNTRY_HINTS = {
     "united kingdom": "United Kingdom",
     "usa": "United States",
     "united states": "United States",
-    "usa/": "United States",
     "portugal": "Portugal",
 }
 
@@ -113,7 +90,6 @@ CATEGORY_HINTS = {
     "food": "Food processing",
     "textile": "Textile",
     "plastics": "Plastics",
-    "injection": "Injection molding",
     "machining": "Machining",
     "manufacturer": "Manufacturing",
     "factory": "Factory",
@@ -123,7 +99,6 @@ CATEGORY_HINTS = {
 
 CONTACT_HINTS = ("contact", "about", "iletisim", "iletişim", "reach", "impressum", "company", "kurumsal")
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-PHONE_RE = re.compile(r"(?:\+?\d[\d\s().-]{7,}\d)")
 
 
 @dataclass
@@ -153,28 +128,15 @@ def _clean(value: Any) -> str:
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
-def _safe_read_text(path: Path) -> str:
-    if not path.exists():
-        return ""
-    try:
-        return path.read_text(encoding="utf-8")
-    except Exception:
-        try:
-            return path.read_text(encoding="utf-8-sig")
-        except Exception:
-            return ""
-
-
 def _safe_read_json(path: Path, default: Any) -> Any:
     if not path.exists():
         return default
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
+    for enc in ("utf-8", "utf-8-sig"):
         try:
-            return json.loads(path.read_text(encoding="utf-8-sig"))
+            return json.loads(path.read_text(encoding=enc))
         except Exception:
-            return default
+            continue
+    return default
 
 
 def _safe_write_json(path: Path, payload: Any) -> None:
@@ -235,13 +197,8 @@ def _load_query_config() -> dict[str, Any]:
     rules = payload.get("rules") if isinstance(payload.get("rules"), dict) else {}
     blacklist_hints = payload.get("blacklist_hints") if isinstance(payload.get("blacklist_hints"), list) else []
 
-    buyers = [q for q in (_normalize_entry(item) for item in buyers_raw) if q]
-    suppliers = [q for q in (_normalize_entry(item) for item in suppliers_raw) if q]
-
-    if not buyers:
-        buyers = list(DEFAULT_BUYER_QUERIES)
-    if not suppliers:
-        suppliers = list(DEFAULT_SUPPLIER_QUERIES)
+    buyers = [q for q in (_normalize_entry(item) for item in buyers_raw) if q] or list(DEFAULT_BUYER_QUERIES)
+    suppliers = [q for q in (_normalize_entry(item) for item in suppliers_raw) if q] or list(DEFAULT_SUPPLIER_QUERIES)
 
     return {
         "buyers": buyers,
@@ -255,11 +212,7 @@ def _load_blacklist(extra_hints: list[str] | None = None) -> set[str]:
     hints: set[str] = set()
     if BLACKLIST_FILE.exists():
         try:
-            hints.update(
-                line.strip().lower()
-                for line in BLACKLIST_FILE.read_text(encoding="utf-8").splitlines()
-                if line.strip()
-            )
+            hints.update(line.strip().lower() for line in BLACKLIST_FILE.read_text(encoding="utf-8").splitlines() if line.strip())
         except Exception:
             pass
     for item in extra_hints or []:
@@ -278,8 +231,8 @@ def _expand_queries(base_queries: list[str], boosters: list[str]) -> list[str]:
         expanded.append(q)
         for booster in boosters:
             expanded.append(f"{q} {booster}")
-    seen: set[str] = set()
     out: list[str] = []
+    seen: set[str] = set()
     for q in expanded:
         key = q.lower().strip()
         if key in seen:
@@ -376,10 +329,7 @@ def _guess_country(text: str, query: str) -> str:
 
 
 def _guess_city(text: str) -> str:
-    city_hints = [
-        "istanbul", "ankara", "bursa", "izmir", "kocaeli", "konya", "samsun",
-        "adana", "gaziantep", "madrid", "berlin", "paris", "milan", "warsaw",
-    ]
+    city_hints = ["istanbul", "ankara", "bursa", "izmir", "kocaeli", "konya", "samsun", "adana", "gaziantep", "madrid", "berlin", "paris", "milan", "warsaw"]
     blob = text.lower()
     for city in city_hints:
         if city in blob:
@@ -396,8 +346,7 @@ def _guess_category(text: str, query: str) -> str:
 
 
 def _extract_emails(text: str) -> list[str]:
-    emails = {m.group(0).lower() for m in EMAIL_RE.finditer(text or "")}
-    return sorted(emails)
+    return sorted({m.group(0).lower() for m in EMAIL_RE.finditer(text or "")})
 
 
 def _extract_contact_links(base_url: str, html: str) -> list[str]:
@@ -422,7 +371,7 @@ def _extract_contact_links(base_url: str, html: str) -> list[str]:
             continue
         seen.add(link)
         deduped.append(link)
-    return deduped[:3]
+    return deduped[:2]
 
 
 def _score(confidence_seed: int, has_email: bool, has_contact_page: bool, has_country: bool, has_city: bool) -> int:
@@ -438,23 +387,36 @@ def _score(confidence_seed: int, has_email: bool, has_contact_page: bool, has_co
     return min(score, 100)
 
 
-def _build_rows(lead_type: str, queries: list[str], blacklist: set[str], per_query_limit: int) -> list[LeadRecord]:
+def _build_rows(
+    lead_type: str,
+    queries: list[str],
+    blacklist: set[str],
+    per_query_limit: int,
+    target_rows: int,
+    deadline: float,
+) -> list[LeadRecord]:
     session = _http()
     discovered: list[LeadRecord] = []
     seen_domains: set[str] = set()
 
     for query in queries:
+        if time.monotonic() >= deadline:
+            break
+        if len(discovered) >= target_rows:
+            break
+
         results = _search_duckduckgo(session, query, limit=per_query_limit)
         if not results:
-            time.sleep(random.uniform(0.2, 0.6))
+            time.sleep(SLEEP_SECONDS)
             continue
 
         for result in results:
+            if time.monotonic() >= deadline or len(discovered) >= target_rows:
+                break
+
             url = result.get("url", "")
             domain = _site_domain(url)
-            if not domain or _domain_matches_blacklist(domain, blacklist):
-                continue
-            if domain in seen_domains:
+            if not domain or _domain_matches_blacklist(domain, blacklist) or domain in seen_domains:
                 continue
 
             homepage_html, homepage_url = _fetch_html(session, url)
@@ -470,6 +432,8 @@ def _build_rows(lead_type: str, queries: list[str], blacklist: set[str], per_que
 
             if not emails and contact_links:
                 for contact_url in contact_links:
+                    if time.monotonic() >= deadline:
+                        break
                     contact_html, _ = _fetch_html(session, contact_url)
                     if contact_html:
                         emails.extend(_extract_emails(contact_html))
@@ -481,19 +445,16 @@ def _build_rows(lead_type: str, queries: list[str], blacklist: set[str], per_que
             city = _guess_city(text)
             category = _guess_category(text + " " + result.get("snippet", ""), query)
             notes = result.get("snippet", "") or "public web discovery"
-            confidence_seed = 40
+            confidence_seed = 36
             if "manufacturer" in query.lower() or "supplier" in query.lower():
                 confidence_seed += 8
             if "buyer" in query.lower() or "procurement" in query.lower() or "rfq" in query.lower():
                 confidence_seed += 8
             if title:
-                confidence_seed += 5
+                confidence_seed += 4
             if result.get("snippet"):
                 confidence_seed += 4
 
-            has_contact_page = bool(contact_links)
-            has_country = bool(country)
-            has_city = bool(city)
             discovered.append(
                 LeadRecord(
                     company=company,
@@ -506,34 +467,40 @@ def _build_rows(lead_type: str, queries: list[str], blacklist: set[str], per_que
                     lead_type=lead_type,
                     source_query=query,
                     source_url=result.get("url", ""),
-                    confidence=_score(confidence_seed, bool(emails), has_contact_page, has_country, has_city),
+                    confidence=_score(confidence_seed, bool(emails), bool(contact_links), bool(country), bool(city)),
                     notes=notes[:240],
                 )
             )
             seen_domains.add(domain)
-            if len(discovered) >= MAX_TARGET_ROWS:
-                break
-
-        if len(discovered) >= MAX_TARGET_ROWS:
-            break
-        time.sleep(SLEEP_SECONDS)
+            time.sleep(SLEEP_SECONDS)
 
     discovered.sort(key=lambda row: row.confidence, reverse=True)
     return discovered
 
 
-def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str, blacklist: set[str], per_query_limit: int, target_rows: int) -> list[LeadRecord]:
-    if len(rows) >= target_rows:
+def _ensure_minimum(
+    rows: list[LeadRecord],
+    fallback_query: str,
+    lead_type: str,
+    blacklist: set[str],
+    per_query_limit: int,
+    target_rows: int,
+    deadline: float,
+) -> list[LeadRecord]:
+    if len(rows) >= target_rows or time.monotonic() >= deadline:
         return rows
+
     session = _http()
     extra_queries = [
         f"{fallback_query} manufacturer contact",
         f"{fallback_query} supplier contact",
-        f"{fallback_query} procurement contact",
-        f"{fallback_query} export contact",
     ]
     for query in extra_queries:
+        if time.monotonic() >= deadline or len(rows) >= target_rows:
+            break
         for result in _search_duckduckgo(session, query, limit=per_query_limit):
+            if time.monotonic() >= deadline or len(rows) >= target_rows:
+                break
             url = result.get("url", "")
             domain = _site_domain(url)
             if not domain or _domain_matches_blacklist(domain, blacklist) or any(r.website and _site_domain(r.website) == domain for r in rows):
@@ -561,12 +528,10 @@ def _ensure_minimum(rows: list[LeadRecord], fallback_query: str, lead_type: str,
                     lead_type=lead_type,
                     source_query=query,
                     source_url=result.get("url", ""),
-                    confidence=_score(45, bool(emails), bool(contact_links), bool(country), bool(city)),
+                    confidence=_score(44, bool(emails), bool(contact_links), bool(country), bool(city)),
                     notes=(result.get("snippet", "") or "public web discovery")[:240],
                 )
             )
-            if len(rows) >= target_rows:
-                return rows
             time.sleep(SLEEP_SECONDS)
     rows.sort(key=lambda row: row.confidence, reverse=True)
     return rows
@@ -578,11 +543,11 @@ def _to_rows(records: list[LeadRecord]) -> list[dict[str, Any]]:
     return rows[:MAX_TARGET_ROWS]
 
 
-def _render_report(buyers: list[dict[str, Any]], suppliers: list[dict[str, Any]]) -> str:
+def _render_report(buyers: list[dict[str, Any]], suppliers: list[dict[str, Any]], generated_at: str) -> str:
     lines = [
         "# Lead Expander Report",
         "",
-        f"Generated at: `{_now_iso()}`",
+        f"Generated at: `{generated_at}`",
         "",
         f"Buyers found: **{len(buyers)}**",
         f"Suppliers found: **{len(suppliers)}**",
@@ -603,43 +568,49 @@ def _render_report(buyers: list[dict[str, Any]], suppliers: list[dict[str, Any]]
 
 
 def main() -> None:
+    start = time.monotonic()
+    deadline = start + max(300, TIME_BUDGET_SECONDS)
+
     config = _load_query_config()
     blacklist = _load_blacklist(config.get("blacklist_hints", []))
     rules = config.get("rules", {}) if isinstance(config.get("rules"), dict) else {}
 
-    target_buyers = max(MIN_TARGET_ROWS, int(rules.get("min_buyers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS))
-    target_suppliers = max(MIN_TARGET_ROWS, int(rules.get("min_suppliers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS))
-    per_query_limit = min(MAX_RESULTS_PER_QUERY, int(rules.get("max_results_per_query", MAX_RESULTS_PER_QUERY) or MAX_RESULTS_PER_QUERY))
+    target_buyers = min(MAX_TARGET_ROWS, max(MIN_TARGET_ROWS, int(rules.get("min_buyers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS)))
+    target_suppliers = min(MAX_TARGET_ROWS, max(MIN_TARGET_ROWS, int(rules.get("min_suppliers", MIN_TARGET_ROWS) or MIN_TARGET_ROWS)))
+    per_query_limit = min(MAX_RESULTS_PER_QUERY, max(2, int(rules.get("max_results_per_query", MAX_RESULTS_PER_QUERY) or MAX_RESULTS_PER_QUERY)))
 
     buyer_queries = _expand_queries(config["buyers"], BUYER_BOOSTERS)
     supplier_queries = _expand_queries(config["suppliers"], SUPPLIER_BOOSTERS)
 
-    buyers = _build_rows("buyer", buyer_queries, blacklist, per_query_limit)
-    suppliers = _build_rows("supplier", supplier_queries, blacklist, per_query_limit)
+    buyers = _build_rows("buyer", buyer_queries, blacklist, per_query_limit, target_buyers, deadline)
+    suppliers = _build_rows("supplier", supplier_queries, blacklist, per_query_limit, target_suppliers, deadline)
 
-    if len(buyers) < target_buyers:
-        buyers = _ensure_minimum(buyers, "industrial buyer procurement", "buyer", blacklist, per_query_limit, target_buyers)
-    if len(suppliers) < target_suppliers:
-        suppliers = _ensure_minimum(suppliers, "industrial manufacturer Turkey", "supplier", blacklist, per_query_limit, target_suppliers)
+    if len(buyers) < target_buyers and time.monotonic() < deadline:
+        buyers = _ensure_minimum(buyers, "industrial buyer procurement", "buyer", blacklist, per_query_limit, target_buyers, deadline)
+    if len(suppliers) < target_suppliers and time.monotonic() < deadline:
+        suppliers = _ensure_minimum(suppliers, "industrial manufacturer Turkey", "supplier", blacklist, per_query_limit, target_suppliers, deadline)
 
     buyer_rows = _to_rows(buyers)
     supplier_rows = _to_rows(suppliers)
+    generated_at = _now_iso()
 
     _safe_write_csv(BUYERS_CSV, buyer_rows)
     _safe_write_csv(SUPPLIERS_CSV, supplier_rows)
     _safe_write_json(
         POOL_JSON,
         {
-            "generated_at": _now_iso(),
+            "generated_at": generated_at,
             "buyers_count": len(buyer_rows),
             "suppliers_count": len(supplier_rows),
             "buyers": buyer_rows,
             "suppliers": supplier_rows,
+            "budget_seconds": TIME_BUDGET_SECONDS,
+            "elapsed_seconds": round(time.monotonic() - start, 2),
         },
     )
-    _safe_write_md(REPORT_MD, _render_report(buyer_rows, supplier_rows))
+    _safe_write_md(REPORT_MD, _render_report(buyer_rows, supplier_rows, generated_at))
 
-    print(f"[lead-expander] buyers={len(buyer_rows)} suppliers={len(supplier_rows)}")
+    print(f"[lead-expander] buyers={len(buyer_rows)} suppliers={len(supplier_rows)} elapsed={round(time.monotonic() - start, 2)}s")
     print(f"[lead-expander] wrote: {BUYERS_CSV}, {SUPPLIERS_CSV}, {POOL_JSON}, {REPORT_MD}")
 
 
