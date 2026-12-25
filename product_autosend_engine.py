@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import csv
 import os
@@ -249,7 +249,7 @@ def run_autosend() -> None:
                 if idx < len(to_send) - 1:
                     time.sleep(DELAY_SECONDS)
     except (OSError, smtplib.SMTPException) as exc:
-        note = f"smtp send skipped: {exc.__class__.__name__}"
+        note = f"smtp send skipped: {exc.__class__.__name__}: {exc} (host={SMTP_HOST} port={SMTP_PORT})"
         print(f"[autosend] {note}")
         _safe_write_text(SENT_BRIEF, _brief([], skipped_local, note))
         return
@@ -274,3 +274,4 @@ def run_autosend() -> None:
 
 if __name__ == "__main__":
     run_autosend()
+
