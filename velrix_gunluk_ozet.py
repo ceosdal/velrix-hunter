@@ -18,6 +18,12 @@ SEEN_PATH = OUT / "velrix_gunluk_seen.json"
 
 MAX_DAILY = 15
 
+BAD_DOMAINS = (
+    "bing.com", "google.com", "prnewswire.com", "go4worldbusiness.com",
+    "pcbdirectory.com", "mtdcnc.com", "wikipedia.org", "youtube.com",
+    "linkedin.com", "facebook.com", "instagram.com", "x.com", "twitter.com",
+)
+
 
 def load_csv(path: Path) -> list[dict]:
     if not path.exists():
@@ -70,7 +76,7 @@ def main() -> None:
         email = pick(row, ("email", "contact_email", "mail"), "")
         site = pick(row, ("website", "url", "domain", "site"), "")
         country = pick(row, ("country", "location", "region"), "Global")
-        if not (company or email or site):
+        blob_dom = f"{company} {email} {site}".lower()`n        if any(b in blob_dom for b in BAD_DOMAINS):`n            continue`n        if not (company or email or site):
             continue
         lid = make_id(company, email, site)
         fresh_leads.append({
@@ -132,3 +138,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

@@ -1,4 +1,4 @@
-name: Velrix Hunter Autopilot
+﻿name: Velrix Hunter Autopilot
 
 on:
   schedule:
@@ -58,6 +58,7 @@ jobs:
           VELRIX_IMAP_PASS: ${{ secrets.IMAP_PASS }}
         run: |
           python orchestrator.py
+          python velrix_gunluk_ozet.py
 
       - name: Yeni hafiza, sinyaller ve raporlari GitHub'a kaydet
         run: |
