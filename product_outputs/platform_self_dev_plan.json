@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T05:45:48.155176+00:00",
+  "generated_at": "2026-12-26T06:01:18.481066+00:00",
   "watchdog_severity": "red",
   "counts_before": {
     "buyers_count": 0,
-    "suppliers_count": 12
+    "suppliers_count": 0
   },
   "query_counts_before": {
     "buyers": 20,
