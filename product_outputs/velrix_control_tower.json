@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T06:31:02.627327+00:00",
+  "generated_at": "2026-12-26T06:45:50.051331+00:00",
   "retry_rows": [],
   "dead_rows": [],
   "stale_rows": [],
   "health": {
-    "generated_at": "2026-12-26T06:31:02.627067+00:00",
+    "generated_at": "2026-12-26T06:45:50.050692+00:00",
     "severity": "green",
     "counts": {
       "action_queue": 65,
