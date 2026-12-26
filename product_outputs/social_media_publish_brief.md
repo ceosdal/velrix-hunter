@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-26T19:58:50.011300+00:00`
+Generated at: `2026-12-26T23:33:25.324493+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,28 +8,26 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 8494f8bd22dcfce6 | webhook_primary | skipped | Üretim operasyonları | A Sonnet for Another Machine - OpenAI
+- fd60ef9f9a57ed86 | webhook_primary | skipped | Alıcı–üretici eşleştirme | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times
 
-Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+Tür
+- 3bedf8a7d1486fc2 | webhook_primary | skipped | Alıcı–üretici eşleştirme | North Korean crypto hacks are reportedly powered by AI and social engineering - TechCrunch
 
-Velr
-- aec70c7ebbfb4242 | webhook_primary | skipped | Üretim operasyonları | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times
+N
+- ea77555ba757ad6e | webhook_primary | skipped | Alıcı–üretici eşleştirme | ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News
 
-Neden b
-- e2ac9e2b93488a9c | webhook_primary | skipped | Üretim operasyonları | AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science
-- c5ed8951de3f0767 | webhook_primary | skipped | Üretim operasyonları | ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News
+B
+- 526d76fbc4de7529 | webhook_primary | skipped | Alıcı–üretici eşleştirme | McKinsey Cracks Down on AI Use by Its Consultants - Futurism
 
-Bir p
-- c7c3c5c27c6c2de3 | webhook_primary | skipped | Üretim operasyonları | Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: "Neuralese" - CNN Türk
+Üretimde görünmeyen kayıp, kârl
+- 7ee79b52bc224e3a | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI may have solved one of math’s greatest mysteries, but no human understands the proof - Sci
+- 0b9cafa1a8b2e715 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: "Neuralese" - CNN Türk
 
-Aynı 
-- 5e6b3a4afa51095c | webhook_primary | skipped | Üretim operasyonları | A Small Sporting Goods Company Embraces An AI-First Culture - Forbes
+D
+- 5c96b371af42c13c | webhook_primary | skipped | Alıcı–üretici eşleştirme | Don’t suppress the Jevons paradox. In the AI era, own it instead - SiliconANGLE
 
-Bu 5 hata ROI’yi sessizce b
-- 4fe5415ff38a826f | webhook_primary | skipped | Üretim operasyonları | Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksij
-- ba6b23ea339c301b | webhook_primary | skipped | Üretim operasyonları | Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim
-
-İ
+3 slaytta pr
+- fc28b24b122c78c7 | webhook_primary | skipped | Alıcı–üretici eşleştirme | WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Ana
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
