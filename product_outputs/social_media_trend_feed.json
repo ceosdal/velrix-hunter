@@ -1,39 +1,66 @@
 {
-  "generated_at": "2026-12-25T21:11:15.062250+00:00",
+  "generated_at": "2026-12-26T05:11:04.245903+00:00",
   "trends": [
     {
       "source": "google_news_ai",
       "title": "A Sonnet for Another Machine - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5\" target=\"_blank\">A Sonnet for Another Machine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
-      "published": "Thu, 24 Dec 2026 02:03:54 GMT",
+      "published": "Wed, 23 Dec 2026 16:17:42 GMT",
       "score": 40,
       "region": "global"
     },
     {
+      "source": "google_news_tr",
+      "title": "Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor - Investing.com Türkiye",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZGUjJRd2NjLW9VLXpRdndMNHhpV1Y4YTV5RUpfeEpuUWVXZHdCUlo4VVBvTHYtb19NRU1vVC00anBrVlhhak9HV3M2VzBrRmpKMFN5SUgwRmVHaFRZR0JTYWNDMU9IUnYwOUVLUnVwM1RMRnpDb2todVBzVWl6ZElpUGFzajBMdjFjdUN6VFIwdE5Tc0ptX3dmTWRRbU0yU1FtSXc1VjcxdXNQUDh3dExGWGw3bW1WLVQxRg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZGUjJRd2NjLW9VLXpRdndMNHhpV1Y4YTV5RUpfeEpuUWVXZHdCUlo4VVBvTHYtb19NRU1vVC00anBrVlhhak9HV3M2VzBrRmpKMFN5SUgwRmVHaFRZR0JTYWNDMU9IUnYwOUVLUnVwM1RMRnpDb2todVBzVWl6ZElpUGFzajBMdjFjdUN6VFIwdE5Tc0ptX3dmTWRRbU0yU1FtSXc1VjcxdXNQUDh3dExGWGw3bW1WLVQxRg?oc=5\" target=\"_blank\">Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com Türkiye</font>",
+      "published": "Sat, 26 Dec 2026 04:15:29 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Yapay Zeka İle Yeni Medeniyet - Bodrum Gündem",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rd3VlbnRweDgwT0N2cWE5eWt4b1FEX0lPelhkeG4tSjJOWThFS0tSWTc0bC1FYXVzOHI0cFZaaW9LUGZtUktMbjRYNU9hYmhWMEZWX2Vvd3g2R0U0djFRb2pzaDVvTURLbjRlZF9na0ZuNWh5RXphWkt3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5rd3VlbnRweDgwT0N2cWE5eWt4b1FEX0lPelhkeG4tSjJOWThFS0tSWTc0bC1FYXVzOHI0cFZaaW9LUGZtUktMbjRYNU9hYmhWMEZWX2Vvd3g2R0U0djFRb2pzaDVvTURLbjRlZF9na0ZuNWh5RXphWkt3?oc=5\" target=\"_blank\">Yapay Zeka İle Yeni Medeniyet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bodrum Gündem</font>",
+      "published": "Sat, 26 Dec 2026 04:09:01 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
       "source": "google_news_ai",
-      "title": "AI Santa chatbots becoming a holiday trend - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajVHNGJiQjB5X1ZGNWNNOWlmRWxWei1nRV9JU2Y3eW1RRHA1UllmS3BRbDUxNzdKUTh5OEZQcXBqNk1YbkN5Q0J6dF9pX2FLTzc0cmJ5RmZLY18tcjBqTENKeHFtQUYyOW95cFJwcEVDZERHdEZCYmZNWUlHVlFPZm95ekNZQkdzQUd4d2ZTTmRGN3dnZkJn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPajVHNGJiQjB5X1ZGNWNNOWlmRWxWei1nRV9JU2Y3eW1RRHA1UllmS3BRbDUxNzdKUTh5OEZQcXBqNk1YbkN5Q0J6dF9pX2FLTzc0cmJ5RmZLY18tcjBqTENKeHFtQUYyOW95cFJwcEVDZERHdEZCYmZNWUlHVlFPZm95ekNZQkdzQUd4d2ZTTmRGN3dnZkJn?oc=5\" target=\"_blank\">AI Santa chatbots becoming a holiday trend</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
-      "published": "Fri, 25 Dec 2026 19:15:56 GMT",
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5\" target=\"_blank\">North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "published": "Sat, 26 Dec 2026 04:01:09 GMT",
       "score": 40,
       "region": "global"
     },
     {
-      "source": "google_news_ai",
-      "title": "As contractors embrace AI to write proposals, agencies turn to live presentations - Federal News Network",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXZka2s2bnNsMkNuWlBTV2t2SDlkeWZHTmZIMzNLN3pONnVjX2ctOG9HcjFYNnlIWUpxZG1nUC1EQnQydUpQU1ZOMmJNVV9yczJxOEIxZVhUMjVCZklMRk5IUlotd3VISDliV1Q2Sk1UaXlyazVhOVJuUEk0N051YUItRFJtSi1RbGxjQVVkYkFiVUpRd1hWVTlyajIwMkVZbjFFODlaTUtWaFBqLUhncklLbV9UeXJYU1RGdzFyWG9uR1JDME5lb2pKck8?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXZka2s2bnNsMkNuWlBTV2t2SDlkeWZHTmZIMzNLN3pONnVjX2ctOG9HcjFYNnlIWUpxZG1nUC1EQnQydUpQU1ZOMmJNVV9yczJxOEIxZVhUMjVCZklMRk5IUlotd3VISDliV1Q2Sk1UaXlyazVhOVJuUEk0N051YUItRFJtSi1RbGxjQVVkYkFiVUpRd1hWVTlyajIwMkVZbjFFODlaTUtWaFBqLUhncklLbV9UeXJYU1RGdzFyWG9uR1JDME5lb2pKck8?oc=5\" target=\"_blank\">As contractors embrace AI to write proposals, agencies turn to live presentations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Federal News Network</font>",
-      "published": "Fri, 25 Dec 2026 18:52:28 GMT",
+      "source": "google_news_tr",
+      "title": "Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu - Radyo D",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanFLemN4dzl1NWQ3MUdxTFBWTlN2a2hQRlJpMU52eUxaNXF2LVZKTkNDVmtSaVBhbHpaclFCek1YbDBRbExpaFdDSHBiejZ4UW5CQ1F3YkZTM3dMTXVSWm43b2RJRmpkbUJtcmVFY3FsdFhjaFhQclZzWTgxMzZfNy01MjhBUkJRWF90ZkptMnBtT0tpNGRabFZvX2Jkc0hEV2RNb2d3VGFQbnRFSGk2TlE2RW9vLWNWemc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOanFLemN4dzl1NWQ3MUdxTFBWTlN2a2hQRlJpMU52eUxaNXF2LVZKTkNDVmtSaVBhbHpaclFCek1YbDBRbExpaFdDSHBiejZ4UW5CQ1F3YkZTM3dMTXVSWm43b2RJRmpkbUJtcmVFY3FsdFhjaFhQclZzWTgxMzZfNy01MjhBUkJRWF90ZkptMnBtT0tpNGRabFZvX2Jkc0hEV2RNb2d3VGFQbnRFSGk2TlE2RW9vLWNWemc?oc=5\" target=\"_blank\">Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radyo D</font>",
+      "published": "Sat, 26 Dec 2026 04:00:57 GMT",
       "score": 40,
-      "region": "global"
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Yapay zeka düğünü - Yeni Asır",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11R2haMkdHU21JNEdNSncxbk44SHJEaW5SdXhEclNBNWdkaW1wNUxsd1VKc1NaMnhhUFM3cEotajNWbUlpbzh6UE9YMG9mZmcxMk1OM0tNbUdDbFU5RENCdmY3T1NNZnJDa1BhRVZRdVVDM0Fv?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE11R2haMkdHU21JNEdNSncxbk44SHJEaW5SdXhEclNBNWdkaW1wNUxsd1VKc1NaMnhhUFM3cEotajNWbUlpbzh6UE9YMG9mZmcxMk1OM0tNbUdDbFU5RENCdmY3T1NNZnJDa1BhRVZRdVVDM0Fv?oc=5\" target=\"_blank\">Yapay zeka düğünü</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Asır</font>",
+      "published": "Sat, 26 Dec 2026 03:50:22 GMT",
+      "score": 40,
+      "region": "TR"
     },
     {
       "source": "google_news_ai",
-      "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5\" target=\"_blank\">Gen Z’s love affair with AI is hitting a wall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
-      "published": "Fri, 25 Dec 2026 16:43:00 GMT",
+      "title": "‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily - NBC Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaXNfYVphZzJxWmJkaHA2NVBja2ZRbmlFMWw4VzVDZ2JRN0RhanpTQ1lSVHVGY3hQR3hNRUhuVDFmMnB2NE0tQknSAacBQVVfeXFMUDdPenhQWVZoQmxaczF5RGRma204aS0yZHR0aHk5QlFqZ1RIcmFsckhCMS1UcktzeEVRdEFHNlRtRC1vS1dQQkt2UERUZ3c4YXRldHdPMFVoX0tGQy04aXNmdDZ4NGJoUmVXNzg0RDI5YjVPQ3lXaDhDbkdhNHpqWlZMU2FFRkdaZzF0dEJoYzg1UFN5a3pqMVp0c1FQdHIzRERkLTA4bjA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaXNfYVphZzJxWmJkaHA2NVBja2ZRbmlFMWw4VzVDZ2JRN0RhanpTQ1lSVHVGY3hQR3hNRUhuVDFmMnB2NE0tQknSAacBQVVfeXFMUDdPenhQWVZoQmxaczF5RGRma204aS0yZHR0aHk5QlFqZ1RIcmFsckhCMS1UcktzeEVRdEFHNlRtRC1vS1dQQkt2UERUZ3c4YXRldHdPMFVoX0tGQy04aXNmdDZ4NGJoUmVXNzg0RDI5YjVPQ3lXaDhDbkdhNHpqWlZMU2FFRkdaZzF0dEJoYzg1UFN5a3pqMVp0c1FQdHIzRERkLTA4bjA?oc=5\" target=\"_blank\">‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
+      "published": "Sat, 26 Dec 2026 02:43:26 GMT",
       "score": 40,
       "region": "global"
     },
@@ -42,7 +69,52 @@
       "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5\" target=\"_blank\">Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
-      "published": "Fri, 25 Dec 2026 16:42:00 GMT",
+      "published": "Sat, 26 Dec 2026 02:30:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "2026 was the year AI pace-quitting became a thing - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5\" target=\"_blank\">2026 was the year AI pace-quitting became a thing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+      "published": "Fri, 25 Dec 2026 23:25:29 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Faith leaders warn AI personhood would harm society - NPR",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5\" target=\"_blank\">Faith leaders warn AI personhood would harm society</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+      "published": "Fri, 25 Dec 2026 22:23:20 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5\" target=\"_blank\">Iran threatens US AI infrastructure if war resumes. What is at stake?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+      "published": "Fri, 25 Dec 2026 22:19:48 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5\" target=\"_blank\">Pope Leo issues Christmas 'wake-up' call over AI and global wars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "Fri, 25 Dec 2026 21:18:05 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5\" target=\"_blank\">OpenAI releases AI agent wedding photos and investigation findings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
+      "published": "Fri, 25 Dec 2026 16:59:18 GMT",
       "score": 40,
       "region": "global"
     },
@@ -57,15 +129,6 @@
     },
     {
       "source": "google_news_tr",
-      "title": "İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız - Rudaw",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQenppVmtkMjBQNWlpRlJlYk1kejUzb0s3RUJ6WE9BSmJMMmkwSFNRZURSOGMwMEN3UWxCbmM2UzM5S3ktR1pfTm5TeDJwanVZWnhaRUZOUTYzVDZoc1ItZF80WkhJU2pweENZNkJsaXpJVDlGNjZBbTdyV2FyajIzZ0R2c0tTMzRUWTk3Yk1DNmZxbkFjaFBoSHZLLXRvRkxILW9lTVdaTC02ZXUyMWd0WEl5dHU2MTlpbHlJbElHQjl2a1ItaV8zZ19sMnZRd0YtR2lMWXRTZTBYSjZqamJrbjNQQWt1akIxbVhSVUFiUmw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxQenppVmtkMjBQNWlpRlJlYk1kejUzb0s3RUJ6WE9BSmJMMmkwSFNRZURSOGMwMEN3UWxCbmM2UzM5S3ktR1pfTm5TeDJwanVZWnhaRUZOUTYzVDZoc1ItZF80WkhJU2pweENZNkJsaXpJVDlGNjZBbTdyV2FyajIzZ0R2c0tTMzRUWTk3Yk1DNmZxbkFjaFBoSHZLLXRvRkxILW9lTVdaTC02ZXUyMWd0WEl5dHU2MTlpbHlJbElHQjl2a1ItaV8zZ19sMnZRd0YtR2lMWXRTZTBYSjZqamJrbjNQQWt1akIxbVhSVUFiUmw?oc=5\" target=\"_blank\">İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rudaw</font>",
-      "published": "Fri, 25 Dec 2026 15:30:26 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
       "title": "Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkh2Vi1pR3pMZ2FhVGNhcDRXWmY2YVJEUkxHQk1ZWnZHVWx1YlVIOE5KUEdYMXNCT2RvZGw1R29pMl9DOHVGTkxqNFB5amlqdWlLSmNDUG5Kd0pIZ2hoa1p4ak5MT2tWLTEwLVNEZGItcEVDa2M2a1Y5b3NUY2tucVA0b2hFeGVRelpGSkVvTkFtMkpJUnZBYkdUNXJIa2VkeHNfbHp6TQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkh2Vi1pR3pMZ2FhVGNhcDRXWmY2YVJEUkxHQk1ZWnZHVWx1YlVIOE5KUEdYMXNCT2RvZGw1R29pMl9DOHVGTkxqNFB5amlqdWlLSmNDUG5Kd0pIZ2hoa1p4ak5MT2tWLTEwLVNEZGItcEVDa2M2a1Y5b3NUY2tucVA0b2hFeGVRelpGSkVvTkFtMkpJUnZBYkdUNXJIa2VkeHNfbHp6TQ?oc=5\" target=\"_blank\">Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC-e</font>",
@@ -74,29 +137,11 @@
       "region": "TR"
     },
     {
-      "source": "google_news_ai",
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5\" target=\"_blank\">Pope Leo issues Christmas 'wake-up' call over AI and global wars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "Fri, 25 Dec 2026 14:13:51 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
       "source": "google_news_tr",
-      "title": "İran bu kez yapay zeka tesislerini hedef gösterdi - Dünya Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnFyMVBiWjlaVFAxeXkxdEZKaktlcHQ1LVgwaG5SMU1XRE1iNUp1TGxoaW5HcU5jRjdYZzMyVW9ZZVZmZXcwQmZ1MWdmazhQTVM0b1ROYnY0LVJkc195Vjk4V19xcWQ2OEtMMUJvclhSYlUxNlBLQWRKTVFDZlpiM1NXQ3FkYjFfcEF4ZHpuWjhjSzNwSEFtbA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnFyMVBiWjlaVFAxeXkxdEZKaktlcHQ1LVgwaG5SMU1XRE1iNUp1TGxoaW5HcU5jRjdYZzMyVW9ZZVZmZXcwQmZ1MWdmazhQTVM0b1ROYnY0LVJkc195Vjk4V19xcWQ2OEtMMUJvclhSYlUxNlBLQWRKTVFDZlpiM1NXQ3FkYjFfcEF4ZHpuWjhjSzNwSEFtbA?oc=5\" target=\"_blank\">İran bu kez yapay zeka tesislerini hedef gösterdi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dünya Gazetesi</font>",
-      "published": "Fri, 25 Dec 2026 13:47:00 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "İran'dan ABD'ye \"yapay zeka\" tehdidi - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORUtVTzJxRXd0SlRvSG82YWEyWnRGSFFCaXhDX3dZUHVfTjAycEt6TEZKZlk5MDh6a0k5XzZ5RmgtRGtZdmJHdmtydnNrekY1NEd6QnVwaHhzNXBwUXY0TkhzSDduV29nWThyT05sSGplRmFRSVhQRGVLWGQ5RlRiMnYxVWVURUtB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxORUtVTzJxRXd0SlRvSG82YWEyWnRGSFFCaXhDX3dZUHVfTjAycEt6TEZKZlk5MDh6a0k5XzZ5RmgtRGtZdmJHdmtydnNrekY1NEd6QnVwaHhzNXBwUXY0TkhzSDduV29nWThyT05sSGplRmFRSVhQRGVLWGQ5RlRiMnYxVWVURUtB?oc=5\" target=\"_blank\">İran'dan ABD'ye \"yapay zeka\" tehdidi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT Haber</font>",
-      "published": "Fri, 25 Dec 2026 13:29:00 GMT",
+      "title": "İran'dan ABD'ye yapay zeka veri merkezi tehdidi: Yeni saldırının bedeli ağır olur - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOXzBOMWdLczludUU0N3Z3eUNUQUJMUzZKQzZpZnFJVTFDNTlEcUl1ektHSnhQZTd0YTRNU3lYVXBicEM1R1JseXgyZ1pOVXl3MGdNUXM2Y25wZzZHZzBHa1Z3VkxwaTVld3YxVlhvZDVyV2VuU0FFcTNrdGFzNkh2eTdNRVN4ZWQwS3E0TnVxX1JHRzdLa2Z3V2JZZS1pbnE1LXhTVkZucUxoUlBqS3JPQmJBazc3amRHQ0Z0SmVySUpxZ1VpaTZFZEJDa0VmbUNiRUhfOS1GRDlXb3hsSmdzUXpCMFZpLUhXNVhJaGM2WDN3STA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOXzBOMWdLczludUU0N3Z3eUNUQUJMUzZKQzZpZnFJVTFDNTlEcUl1ektHSnhQZTd0YTRNU3lYVXBicEM1R1JseXgyZ1pOVXl3MGdNUXM2Y25wZzZHZzBHa1Z3VkxwaTVld3YxVlhvZDVyV2VuU0FFcTNrdGFzNkh2eTdNRVN4ZWQwS3E0TnVxX1JHRzdLa2Z3V2JZZS1pbnE1LXhTVkZucUxoUlBqS3JPQmJBazc3amRHQ0Z0SmVySUpxZ1VpaTZFZEJDa0VmbUNiRUhfOS1GRDlXb3hsSmdzUXpCMFZpLUhXNVhJaGM2WDN3STA?oc=5\" target=\"_blank\">İran'dan ABD'ye yapay zeka veri merkezi tehdidi: Yeni saldırının bedeli ağır olur</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
+      "published": "Fri, 25 Dec 2026 13:00:01 GMT",
       "score": 40,
       "region": "TR"
     },
@@ -108,15 +153,6 @@
       "published": "Fri, 25 Dec 2026 12:45:44 GMT",
       "score": 40,
       "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film - Futurism",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFZuRUFaVUFqcHlxOElOSkVxSzgxbDBQNXZKaE5IVkhqbFJfUDRtWUVpVjFScEZlNnE4aFU5cDF1TkZPc1JESF9LLVpuUElsNjVLM3I1RTBGTnRUejBqVWl6Mk84RUVpOGNPY0UwMDB3NmNqcFl5bTBtcTkwRmZwclhsYjctMGNf?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFZuRUFaVUFqcHlxOElOSkVxSzgxbDBQNXZKaE5IVkhqbFJfUDRtWUVpVjFScEZlNnE4aFU5cDF1TkZPc1JESF9LLVpuUElsNjVLM3I1RTBGTnRUejBqVWl6Mk84RUVpOGNPY0UwMDB3NmNqcFl5bTBtcTkwRmZwclhsYjctMGNf?oc=5\" target=\"_blank\">Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Futurism</font>",
-      "published": "Fri, 25 Dec 2026 12:01:00 GMT",
-      "score": 40,
-      "region": "global"
     },
     {
       "source": "google_news_ai",
@@ -165,15 +201,6 @@
     },
     {
       "source": "google_news_tr",
-      "title": "Elon Musk'tan çarpıcı yapay zeka tahmini: 2027'de insan zekasını aşacak - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONGQ1YkU0RE01cXoxemtKY21val9EbWdXVmt5bTBNQnhZcGJTdWRqXzM0UzJEOVRmUjVIbDNoR0tsTW4xb2hkTk9WTXZRVW1KVFY4dllfaTR0RkwzdWZLQWdBQ082MW80SnRMdFBSSTZ4Qkg2bWJPTUNyLWFFbWplQzNpOFBBbEg5NGQ0YnJqQV9ZVjZxMXFNT2FqOXdMcWFJRFNSSXRwalluQVVLTmJQeHVVSGd3aWRnMUh0S1ljR2Y1X1NLTFJtWmpGLU16VFNvVEk0Q3ZhdDctT2FEaEY5VmFMbEdPUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxONGQ1YkU0RE01cXoxemtKY21val9EbWdXVmt5bTBNQnhZcGJTdWRqXzM0UzJEOVRmUjVIbDNoR0tsTW4xb2hkTk9WTXZRVW1KVFY4dllfaTR0RkwzdWZLQWdBQ082MW80SnRMdFBSSTZ4Qkg2bWJPTUNyLWFFbWplQzNpOFBBbEg5NGQ0YnJqQV9ZVjZxMXFNT2FqOXdMcWFJRFNSSXRwalluQVVLTmJQeHVVSGd3aWRnMUh0S1ljR2Y1X1NLTFJtWmpGLU16VFNvVEk0Q3ZhdDctT2FEaEY5VmFMbEdPUQ?oc=5\" target=\"_blank\">Elon Musk'tan çarpıcı yapay zeka tahmini: 2027'de insan zekasını aşacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
-      "published": "Fri, 25 Dec 2026 08:22:48 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
       "title": "BİLGE'den yeni yapay zeka modelleri doğacak - TRT Haber",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTFLRkpkWlVsUkhnSGhYVG9SbFJjN21LRHhuS1pYaFZ4UU9UN3ItcWZFZ3pQb1IxQ0pxc3BVSGpzS1ZkUE45ekQzSE9tbGFJaEg0WmNDYVFTY0k1bktoSG1wMHhiZHlXUk9VRWlRQ3dnSFVHWG9xWnFHbEQ1QXYyd1g3d2E5RkZEcXdJOFdWZUNoTU5haW1fZTVISUVITk9ydl9J?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTFLRkpkWlVsUkhnSGhYVG9SbFJjN21LRHhuS1pYaFZ4UU9UN3ItcWZFZ3pQb1IxQ0pxc3BVSGpzS1ZkUE45ekQzSE9tbGFJaEg0WmNDYVFTY0k1bktoSG1wMHhiZHlXUk9VRWlRQ3dnSFVHWG9xWnFHbEQ1QXYyd1g3d2E5RkZEcXdJOFdWZUNoTU5haW1fZTVISUVITk9ydl9J?oc=5\" target=\"_blank\">BİLGE'den yeni yapay zeka modelleri doğacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT Haber</font>",
@@ -189,33 +216,6 @@
       "published": "Fri, 25 Dec 2026 07:08:28 GMT",
       "score": 40,
       "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Ard Grup’tan (ARDYZ) 779 milyon TL’lik yapay zeka sözleşmesi - Paratic Haber",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNngxazRqUTN6SkxoY0Q3ZU1MZ1h2N3MySFVSRWl2RzhjVXVsZ1dMSmNVdWV6ZWlCTDMwWGRQR3ZhMC1mcnpIMUJLb2syd1Z5VVpObzhDRjItaVJnUTgtM0dQYldiQWZpSmtxamxIWjFfd3NROUdJZWhlYTltYi04YllFYw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQNngxazRqUTN6SkxoY0Q3ZU1MZ1h2N3MySFVSRWl2RzhjVXVsZ1dMSmNVdWV6ZWlCTDMwWGRQR3ZhMC1mcnpIMUJLb2syd1Z5VVpObzhDRjItaVJnUTgtM0dQYldiQWZpSmtxamxIWjFfd3NROUdJZWhlYTltYi04YllFYw?oc=5\" target=\"_blank\">Ard Grup’tan (ARDYZ) 779 milyon TL’lik yapay zeka sözleşmesi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Paratic Haber</font>",
-      "published": "Fri, 25 Dec 2026 06:56:19 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5\" target=\"_blank\">OpenAI reveals details about ‘wedding’ organised by its AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
-      "published": "Fri, 25 Dec 2026 05:03:30 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "UpToDate Expert AI: Clinical AI for medical professionals - Wolters Kluwer",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Mb3RMb29SdXFiVXVDZFFqeVhpVkhzRHBIcEJhT1dhQnFiX0RtcHlMTnFBSVhTLWZYMTJ0TERHb2tJejJMNFIxOW5Sd1JDSlBtUHZJVnpyZC01NGNhYkFGUWxkbW1tMmZCeTlZVEdUTzBFYzRZQ3RWMWd3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1Mb3RMb29SdXFiVXVDZFFqeVhpVkhzRHBIcEJhT1dhQnFiX0RtcHlMTnFBSVhTLWZYMTJ0TERHb2tJejJMNFIxOW5Sd1JDSlBtUHZJVnpyZC01NGNhYkFGUWxkbW1tMmZCeTlZVEdUTzBFYzRZQ3RWMWd3?oc=5\" target=\"_blank\">UpToDate Expert AI: Clinical AI for medical professionals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wolters Kluwer</font>",
-      "published": "Fri, 25 Dec 2026 04:18:48 GMT",
-      "score": 40,
-      "region": "global"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-25T21:11:15.149596+00:00`
+Generated at: `2026-12-26T05:11:04.339588+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,32 +8,34 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 2d25ffadea72af2b | webhook_primary | skipped | Güven ve kanıt | A Sonnet for Another Machine - OpenAI
+- cda3b42ecba17ddf | webhook_primary | skipped | Trend reaksiyon | A Sonnet for Another Machine - OpenAI
 
-Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon y
+- 317abca00888d903 | webhook_primary | skipped | Trend reaksiyon | Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor - Investing.com Türkiye
 
 
-- 39879537a3596d7b | webhook_primary | skipped | Güven ve kanıt | AI Santa chatbots becoming a holiday trend - NBC News
+- f0e6302009e2c5be | webhook_primary | skipped | Trend reaksiyon | Yapay Zeka İle Yeni Medeniyet - Bodrum Gündem
 
-Bu 5 hata ROI’yi sessizce bitiriyor.
+Türkiye’de en büyük para kaybı bazen en basit şeydir.
 
-Velrix AI 
-- fd4ecc082479808e | webhook_primary | skipped | Güven ve kanıt | As contractors embrace AI to write proposals, agencies turn to live presentations - Federal News Networ
-- 1bb49b4955cc93c2 | webhook_primary | skipped | Güven ve kanıt | Gen Z’s love affair with AI is hitting a wall - The Hill
 
-Bir problem tekrar ediyorsa, çoğu zaman veri 
-- 396c3e097bf4e9eb | webhook_primary | skipped | Güven ve kanıt | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
+- 68b0eae9bf358914 | webhook_primary | skipped | Trend reaksiyon | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
 
-Aynı kay
-- 4dfc9d8487144928 | webhook_primary | skipped | Güven ve kanıt | Yapay zeka çağında üniversitelerin geleceği: 4 senaryo ortaya kondu - Euronews.com
+Bir problem tekrar ediy
+- 4c7f7c8b46cd5e3a | webhook_primary | skipped | Trend reaksiyon | Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu - Radyo D
 
-Neden bazı fabrikal
-- b634a02367f78aa6 | webhook_primary | skipped | Güven ve kanıt | İran Devrim Muhafızları'ndan ABD’ye tehdit: Bölgedeki yapay zeka merkezlerinizi hedef alırız - Rudaw
+Doğru eşleşme bu
+- 461b6b54ffe0a3bd | webhook_primary | skipped | Trend reaksiyon | Yapay zeka düğünü - Yeni Asır
 
-T
-- fce4377379ffa9db | webhook_primary | skipped | Güven ve kanıt | Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e
+Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
 
-Bir problem tekrar ediyorsa
+Velrix AI | T
+- 13b8b8f89207d496 | webhook_primary | skipped | Trend reaksiyon | ‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily - NBC Los Angeles
+
+Bugünü
+- 8a435ddbbae89dd9 | webhook_primary | skipped | Trend reaksiyon | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
+
+Bir pro
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
