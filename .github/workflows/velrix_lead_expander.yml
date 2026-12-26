@@ -55,7 +55,11 @@ jobs:
           git config user.name "Velrix Lead Bot"
           git config user.email "bot@velrix-ai.com"
           git add -A
-          git diff --staged --quiet || git commit -m "chore: automated lead expansion update"
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: automated lead expansion update"
           git push origin HEAD:main
 
       - name: Telegram bildirimi gönder
