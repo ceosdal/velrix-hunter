@@ -1,12 +1,138 @@
 {
-  "generated_at": "2026-12-26T05:11:04.245903+00:00",
+  "generated_at": "2026-12-26T14:46:22.470675+00:00",
   "trends": [
     {
+      "source": "google_news_tr",
+      "title": "Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak - Marketing Türkiye",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaDZveHQ1RWJsVFFTSFp6QzJUdl9FdHg0YW9oamNyeGY0bG41aWZOOUM0UWtRNVd3dG0xQjBqZ212M2k5NkQwM2dmLVp6NkNpdTJyc1RFVnR0Q19ldEpMaUhHTkE3a19JZWhDZHF6WE1QOGdEWVJiU3k1Qk1rd1BjeEVENjB5QzNzYzMzR0pacXhXNXJfcElDRWx0d1lXU3lRSkdDel9hS3JKQlU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaDZveHQ1RWJsVFFTSFp6QzJUdl9FdHg0YW9oamNyeGY0bG41aWZOOUM0UWtRNVd3dG0xQjBqZ212M2k5NkQwM2dmLVp6NkNpdTJyc1RFVnR0Q19ldEpMaUhHTkE3a19JZWhDZHF6WE1QOGdEWVJiU3k1Qk1rd1BjeEVENjB5QzNzYzMzR0pacXhXNXJfcElDRWx0d1lXU3lRSkdDel9hS3JKQlU?oc=5\" target=\"_blank\">Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marketing Türkiye</font>",
+      "published": "Sat, 26 Dec 2026 14:04:37 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzRySE4zY2pVNS0ycm5aMTRISWUtNDZqbmZYcE5wODZDbGUtR0Q0YUpKWVIwWFVHTjQ5OVUyODdGUmNPZ2djVGJPUU1TenhwY2pKSU1QTG5zNXRLNVk0cXlkZkFOaTV6NHd4S2FSN3huZGkzdktveEJSZW1KZkRFU0d1U19pVzB1dG5OeHpjeFdRMHotYzdibG1Ed1R1d0x1clpYUjRNRGNnOXRkS3JKZnpUVjYxM3ZMQ0t4ek1IVkdTNXFFUWl5WE11aU4wY2VF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzRySE4zY2pVNS0ycm5aMTRISWUtNDZqbmZYcE5wODZDbGUtR0Q0YUpKWVIwWFVHTjQ5OVUyODdGUmNPZ2djVGJPUU1TenhwY2pKSU1QTG5zNXRLNVk0cXlkZkFOaTV6NHd4S2FSN3huZGkzdktveEJSZW1KZkRFU0d1U19pVzB1dG5OeHpjeFdRMHotYzdibG1Ed1R1d0x1clpYUjRNRGNnOXRkS3JKZnpUVjYxM3ZMQ0t4ek1IVkdTNXFFUWl5WE11aU4wY2VF?oc=5\" target=\"_blank\">Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "published": "Sat, 26 Dec 2026 13:18:40 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor - TRT Haber",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHIya1c2VTMtLTdWQ3NKbFdJZUl5dXlsVzhzcDQxT1RyaDRoUk9odXNfcGh3U3dyNEJva29qV3NBWGx0WENGWWhaaXZEZHlRVEh2OUhZdlBNUWIzU3JVdTJJaEhYcWdsRXhielBIRHFYSjFaejJvNWpod196UlVzLVVMMngwU2t2Q3A4UE1JbWZ4SHoyNUVkOUxqaWJlbm1BbVNLSi1VWlJ0SWhfSzhhc1VlQjlOdGJLR3J5Mg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHIya1c2VTMtLTdWQ3NKbFdJZUl5dXlsVzhzcDQxT1RyaDRoUk9odXNfcGh3U3dyNEJva29qV3NBWGx0WENGWWhaaXZEZHlRVEh2OUhZdlBNUWIzU3JVdTJJaEhYcWdsRXhielBIRHFYSjFaejJvNWpod196UlVzLVVMMngwU2t2Q3A4UE1JbWZ4SHoyNUVkOUxqaWJlbm1BbVNLSi1VWlJ0SWhfSzhhc1VlQjlOdGJLR3J5Mg?oc=5\" target=\"_blank\">Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT Haber</font>",
+      "published": "Sat, 26 Dec 2026 12:41:00 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
       "source": "google_news_ai",
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5\" target=\"_blank\">A Sonnet for Another Machine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
-      "published": "Wed, 23 Dec 2026 16:17:42 GMT",
+      "title": "Your AI Agent Isn’t Working for You - The Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJZ0JRVlFGamU3X0hEV0c5b0VoZTJMRUxQeXlFTWlobkRvLWpEeTd6SXpya0RxVnY1ZnFDaA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJZ0JRVlFGamU3X0hEV0c5b0VoZTJMRUxQeXlFTWlobkRvLWpEeTd6SXpya0RxVnY1ZnFDaA?oc=5\" target=\"_blank\">Your AI Agent Isn’t Working for You</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Atlantic</font>",
+      "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "🔮 Why AI might reverse the science slowdown - Exponential View | Azeem Azhar",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ybnJFOUdMd1ZwTUhIVVdMQ0ZWVnotb2tYMWVneDJLZVFVZFRtMmk4ZGNMZXkxcV92QlNtTmhFN3VUQkpGSWItM0t6UHBhWklQbGdYTXRnOHVLYjlMYXRjUzRvSHYtVTNqalUyMjB3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5ybnJFOUdMd1ZwTUhIVVdMQ0ZWVnotb2tYMWVneDJLZVFVZFRtMmk4ZGNMZXkxcV92QlNtTmhFN3VUQkpGSWItM0t6UHBhWklQbGdYTXRnOHVLYjlMYXRjUzRvSHYtVTNqalUyMjB3?oc=5\" target=\"_blank\">🔮 Why AI might reverse the science slowdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exponential View | Azeem Azhar</font>",
+      "published": "Sat, 26 Dec 2026 11:43:44 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Workers don't want to be AI's fall guy - Axios",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5\" target=\"_blank\">Workers don't want to be AI's fall guy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+      "published": "Sat, 26 Dec 2026 11:30:05 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı - Uzmanpara",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzJ3TFdocllUd05vZUJQeVVxZnEzZEN1S2tSbG1XMUE1ZHJwWlZ6dmxqQXYwMUpBWXNuZlVXMG02dkZJZFFCQmxSUm94YldnQTFKVUVfaVEwN3d1ZmtDUGxjQktrbHNtT2YzT1V3V2MzOTdpc0Q1dkI0eG9RaDRrTzEwajBtNXdGTmo4dkZkSEtiYWxsVmFKZi0zQXMyczJxV1JLMFRnV09zLUpEczQ4VHBsR1M3NFY3NDRQaTdR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzJ3TFdocllUd05vZUJQeVVxZnEzZEN1S2tSbG1XMUE1ZHJwWlZ6dmxqQXYwMUpBWXNuZlVXMG02dkZJZFFCQmxSUm94YldnQTFKVUVfaVEwN3d1ZmtDUGxjQktrbHNtT2YzT1V3V2MzOTdpc0Q1dkI0eG9RaDRrTzEwajBtNXdGTmo4dkZkSEtiYWxsVmFKZi0zQXMyczJxV1JLMFRnV09zLUpEczQ4VHBsR1M3NFY3NDRQaTdR?oc=5\" target=\"_blank\">Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Uzmanpara</font>",
+      "published": "Sat, 26 Dec 2026 11:28:44 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMk9DeXBzNHN2QjdYbllJUUJYd0d6MFhVbkJpeFJKTFFhOWVKT255RExOc09lNDdSTzBJaXhyc0JpQmtFY0RiaktKSGxkWDM2RWN0TEs5Z3FDZjJFNl96T0RuZ19DSURPbWV6ZldjWUJ4VGhVb3VqQVVJenBUb2JuZXNudDZGUkt1UnJ2aGlfNWNVNWRpSXBlQ1VLZWFrTzF0RExyWi1aaFA1bzdFMEg4Y0p3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQMk9DeXBzNHN2QjdYbllJUUJYd0d6MFhVbkJpeFJKTFFhOWVKT255RExOc09lNDdSTzBJaXhyc0JpQmtFY0RiaktKSGxkWDM2RWN0TEs5Z3FDZjJFNl96T0RuZ19DSURPbWV6ZldjWUJ4VGhVb3VqQVVJenBUb2JuZXNudDZGUkt1UnJ2aGlfNWNVNWRpSXBlQ1VLZWFrTzF0RExyWi1aaFA1bzdFMEg4Y0p3?oc=5\" target=\"_blank\">She sold her likeness to an AI firm — then watched her bot go viral</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
+      "published": "Sat, 26 Dec 2026 11:01:13 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Yapay zekada ticari sır riski - Habertürk",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yeFBWMDlHQnBGQmxvaG00TDVkZGctOHlvMTlNUGJOZE5Nd011Rl9QUk9MdEFNSlNvcHoyNXVUR1B1UUdvWWc4YUdTWWdrTVpkLWUtU1JZeHphX0N1ZVBQR2piXzZEVDBXRGZDQzdrNzJlaWZDQUpmQ2otZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9yeFBWMDlHQnBGQmxvaG00TDVkZGctOHlvMTlNUGJOZE5Nd011Rl9QUk9MdEFNSlNvcHoyNXVUR1B1UUdvWWc4YUdTWWdrTVpkLWUtU1JZeHphX0N1ZVBQR2piXzZEVDBXRGZDQzdrNzJlaWZDQUpmQ2otZw?oc=5\" target=\"_blank\">Yapay zekada ticari sır riski</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Habertürk</font>",
+      "published": "Sat, 26 Dec 2026 10:52:21 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Citi: 2027 yapay zeka ajanlarının yılı olacak, internet yeniden şekillenecek - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjYyT2g0ZFd2eUhDYVdWdENjSGFlWkRsb1FiejhyVTh5TjNZNkpabWtEb0x1N0NvNnhRdmlZUWNUTGFkbFlxQmsxZWg3TFlkSUdYZ2RZSXl4b1NyQmpKQkFndEJKTDNGSW94QkpuNWZmLWw0bVZzQ2d2WUlhcmZwdVZSY0loRWkzVlVvNUdyOG5wc2pXRlY5UHJTdEdMNkduN2t0ZTVRZzM4alBwajZzRTRnbWxNRkw5SklJYjVfTXpFUGY3S2lWZG1vZEZQTmNTekw2N2ZKT2ljQzRRaUpsQVF6clNoRl80MEdn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbjYyT2g0ZFd2eUhDYVdWdENjSGFlWkRsb1FiejhyVTh5TjNZNkpabWtEb0x1N0NvNnhRdmlZUWNUTGFkbFlxQmsxZWg3TFlkSUdYZ2RZSXl4b1NyQmpKQkFndEJKTDNGSW94QkpuNWZmLWw0bVZzQ2d2WUlhcmZwdVZSY0loRWkzVlVvNUdyOG5wc2pXRlY5UHJTdEdMNkduN2t0ZTVRZzM4alBwajZzRTRnbWxNRkw5SklJYjVfTXpFUGY3S2lWZG1vZEZQTmNTekw2N2ZKT2ljQzRRaUpsQVF6clNoRl80MEdn?oc=5\" target=\"_blank\">Citi: 2027 yapay zeka ajanlarının yılı olacak, internet yeniden şekillenecek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
+      "published": "Sat, 26 Dec 2026 09:50:16 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Ozan Akbaba'dan 'yapay zeka' iddialarına yanıt - Hürriyet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkFhaV9kSDBDUF93R0NLNl9MWkR3YzN4SHlnSVcwWHQtMW8wSkNRQ2V2SUpjalJoWHMwWkxER1N0SUljeDhtRkZCZ2lTQ2NyN3l6V1d0VUQ5dFdhQUhDLVNJVnpJcmFGUW1xUFhXQ3NTYUdWdS1ZeE02WkZ4YmNQcjZYb2JqLWFDZVllM1ZtQ0gtN052ZTRSSEFjYldBRXUx?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkFhaV9kSDBDUF93R0NLNl9MWkR3YzN4SHlnSVcwWHQtMW8wSkNRQ2V2SUpjalJoWHMwWkxER1N0SUljeDhtRkZCZ2lTQ2NyN3l6V1d0VUQ5dFdhQUhDLVNJVnpJcmFGUW1xUFhXQ3NTYUdWdS1ZeE02WkZ4YmNQcjZYb2JqLWFDZVllM1ZtQ0gtN052ZTRSSEFjYldBRXUx?oc=5\" target=\"_blank\">Ozan Akbaba'dan 'yapay zeka' iddialarına yanıt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hürriyet</font>",
+      "published": "Sat, 26 Dec 2026 08:42:10 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Kral Charles'tan Noel mesajında yapay zeka uyarısı - Dünya Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0loR3VhLTh6bnRfQWVTRkJDbXVkOVRuQ2plRk5Qa0toM3dxQTY4THFnS2lpVDlJRWFTcXJJR2k4Y0lGWl90V3BwTzBYUEFRQXpwSkhXYnVoMGVaR1kxbTNOQ1RiaWhnMDZwd2ItZm9XV19EbnBTVnU5clhXSGw0aFdtWFAxLXFUUW9SQ0RlWGd1bUtranc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0loR3VhLTh6bnRfQWVTRkJDbXVkOVRuQ2plRk5Qa0toM3dxQTY4THFnS2lpVDlJRWFTcXJJR2k4Y0lGWl90V3BwTzBYUEFRQXpwSkhXYnVoMGVaR1kxbTNOQ1RiaWhnMDZwd2ItZm9XV19EbnBTVnU5clhXSGw0aFdtWFAxLXFUUW9SQ0RlWGd1bUtranc?oc=5\" target=\"_blank\">Kral Charles'tan Noel mesajında yapay zeka uyarısı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dünya Gazetesi</font>",
+      "published": "Sat, 26 Dec 2026 07:30:00 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Avrupa yapay zeka yarışını kaybetti: Kuantum ikinci şans olabilir mi? - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3J0X3h6clcwcDQ4b1Y1czJybWZYV2tpeGxYNjJQTlNyOVFHMUQzNTljNDBjSXlZalpYQ041eFJILU02SzBpNVlITy11SHcwcEd0V1JFYXp0NWUwTjJTdXJMNEF0YmluZjI4aXE2ZmVyV0ItWnJsMWpleW1XaWRMX3ZoSUs3MTBGVjhMdWFISFBqbHNzQTVEOWdPcDRvcTZCcmpBeWhn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3J0X3h6clcwcDQ4b1Y1czJybWZYV2tpeGxYNjJQTlNyOVFHMUQzNTljNDBjSXlZalpYQ041eFJILU02SzBpNVlITy11SHcwcEd0V1JFYXp0NWUwTjJTdXJMNEF0YmluZjI4aXE2ZmVyV0ItWnJsMWpleW1XaWRMX3ZoSUs3MTBGVjhMdWFISFBqbHNzQTVEOWdPcDRvcTZCcmpBeWhn?oc=5\" target=\"_blank\">Avrupa yapay zeka yarışını kaybetti: Kuantum ikinci şans olabilir mi?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+      "published": "Sat, 26 Dec 2026 06:45:21 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Çin'de yapay zeka ile ilgili dikkat çeken hazırlık - Bloomberght",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNzUyNFhObmtPVWxMWDR0ZXVtbUJpcmNzbXlmLXdXSHpjd2RWY3FVWW1YMVpGLXFHZ1lQQ1RZeF9MNnJaX2RMeVpQOWItNTlkUHh2Qy1weGJNMDg0ZFAtM1F2MC1Sc3JvVjFlcElqcjhDZWRvQ1h4ZUkwMi1nNlFRbDF5RmdqTHd4MDRmSk01MA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPNzUyNFhObmtPVWxMWDR0ZXVtbUJpcmNzbXlmLXdXSHpjd2RWY3FVWW1YMVpGLXFHZ1lQQ1RZeF9MNnJaX2RMeVpQOWItNTlkUHh2Qy1weGJNMDg0ZFAtM1F2MC1Sc3JvVjFlcElqcjhDZWRvQ1h4ZUkwMi1nNlFRbDF5RmdqTHd4MDRmSk01MA?oc=5\" target=\"_blank\">Çin'de yapay zeka ile ilgili dikkat çeken hazırlık</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberght</font>",
+      "published": "Sat, 26 Dec 2026 05:22:08 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5\" target=\"_blank\">South Korea says suspected AI hack exposes data of 860,000 travellers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "Sat, 26 Dec 2026 05:01:53 GMT",
       "score": 40,
       "region": "global"
     },
@@ -16,42 +142,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZGUjJRd2NjLW9VLXpRdndMNHhpV1Y4YTV5RUpfeEpuUWVXZHdCUlo4VVBvTHYtb19NRU1vVC00anBrVlhhak9HV3M2VzBrRmpKMFN5SUgwRmVHaFRZR0JTYWNDMU9IUnYwOUVLUnVwM1RMRnpDb2todVBzVWl6ZElpUGFzajBMdjFjdUN6VFIwdE5Tc0ptX3dmTWRRbU0yU1FtSXc1VjcxdXNQUDh3dExGWGw3bW1WLVQxRg?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTZGUjJRd2NjLW9VLXpRdndMNHhpV1Y4YTV5RUpfeEpuUWVXZHdCUlo4VVBvTHYtb19NRU1vVC00anBrVlhhak9HV3M2VzBrRmpKMFN5SUgwRmVHaFRZR0JTYWNDMU9IUnYwOUVLUnVwM1RMRnpDb2todVBzVWl6ZElpUGFzajBMdjFjdUN6VFIwdE5Tc0ptX3dmTWRRbU0yU1FtSXc1VjcxdXNQUDh3dExGWGw3bW1WLVQxRg?oc=5\" target=\"_blank\">Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com Türkiye</font>",
       "published": "Sat, 26 Dec 2026 04:15:29 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay Zeka İle Yeni Medeniyet - Bodrum Gündem",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rd3VlbnRweDgwT0N2cWE5eWt4b1FEX0lPelhkeG4tSjJOWThFS0tSWTc0bC1FYXVzOHI0cFZaaW9LUGZtUktMbjRYNU9hYmhWMEZWX2Vvd3g2R0U0djFRb2pzaDVvTURLbjRlZF9na0ZuNWh5RXphWkt3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5rd3VlbnRweDgwT0N2cWE5eWt4b1FEX0lPelhkeG4tSjJOWThFS0tSWTc0bC1FYXVzOHI0cFZaaW9LUGZtUktMbjRYNU9hYmhWMEZWX2Vvd3g2R0U0djFRb2pzaDVvTURLbjRlZF9na0ZuNWh5RXphWkt3?oc=5\" target=\"_blank\">Yapay Zeka İle Yeni Medeniyet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bodrum Gündem</font>",
-      "published": "Sat, 26 Dec 2026 04:09:01 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5\" target=\"_blank\">North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "published": "Sat, 26 Dec 2026 04:01:09 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu - Radyo D",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanFLemN4dzl1NWQ3MUdxTFBWTlN2a2hQRlJpMU52eUxaNXF2LVZKTkNDVmtSaVBhbHpaclFCek1YbDBRbExpaFdDSHBiejZ4UW5CQ1F3YkZTM3dMTXVSWm43b2RJRmpkbUJtcmVFY3FsdFhjaFhQclZzWTgxMzZfNy01MjhBUkJRWF90ZkptMnBtT0tpNGRabFZvX2Jkc0hEV2RNb2d3VGFQbnRFSGk2TlE2RW9vLWNWemc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOanFLemN4dzl1NWQ3MUdxTFBWTlN2a2hQRlJpMU52eUxaNXF2LVZKTkNDVmtSaVBhbHpaclFCek1YbDBRbExpaFdDSHBiejZ4UW5CQ1F3YkZTM3dMTXVSWm43b2RJRmpkbUJtcmVFY3FsdFhjaFhQclZzWTgxMzZfNy01MjhBUkJRWF90ZkptMnBtT0tpNGRabFZvX2Jkc0hEV2RNb2d3VGFQbnRFSGk2TlE2RW9vLWNWemc?oc=5\" target=\"_blank\">Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radyo D</font>",
-      "published": "Sat, 26 Dec 2026 04:00:57 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka düğünü - Yeni Asır",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11R2haMkdHU21JNEdNSncxbk44SHJEaW5SdXhEclNBNWdkaW1wNUxsd1VKc1NaMnhhUFM3cEotajNWbUlpbzh6UE9YMG9mZmcxMk1OM0tNbUdDbFU5RENCdmY3T1NNZnJDa1BhRVZRdVVDM0Fv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE11R2haMkdHU21JNEdNSncxbk44SHJEaW5SdXhEclNBNWdkaW1wNUxsd1VKc1NaMnhhUFM3cEotajNWbUlpbzh6UE9YMG9mZmcxMk1OM0tNbUdDbFU5RENCdmY3T1NNZnJDa1BhRVZRdVVDM0Fv?oc=5\" target=\"_blank\">Yapay zeka düğünü</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Asır</font>",
-      "published": "Sat, 26 Dec 2026 03:50:22 GMT",
       "score": 40,
       "region": "TR"
     },
@@ -70,6 +160,15 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5\" target=\"_blank\">Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
       "published": "Sat, 26 Dec 2026 02:30:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5\" target=\"_blank\">North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
       "score": 40,
       "region": "global"
     },
@@ -102,111 +201,12 @@
     },
     {
       "source": "google_news_ai",
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5\" target=\"_blank\">Pope Leo issues Christmas 'wake-up' call over AI and global wars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "Fri, 25 Dec 2026 21:18:05 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5\" target=\"_blank\">OpenAI releases AI agent wedding photos and investigation findings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-      "published": "Fri, 25 Dec 2026 16:59:18 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka çağında üniversitelerin geleceği: 4 senaryo ortaya kondu - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkRxNldwdTNuSFVraGQ0R1RzLTFoS21wcXFDNGRadHlnenB0ZlNJSHFZb25KbDN2d0p6c2FyQlZ0OHR3OV85TW12RURPNTBjTDQxLVRtdGtDaWw2YUpoU2k3Qm13Uy1FdFB3My0tMjNhR1k4aTg1NGVVWE0wLTBpYzVkajV1SkZsZWtTTkg2d0FVVmlTRGU0YUxNbHRWaEozOWln?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkRxNldwdTNuSFVraGQ0R1RzLTFoS21wcXFDNGRadHlnenB0ZlNJSHFZb25KbDN2d0p6c2FyQlZ0OHR3OV85TW12RURPNTBjTDQxLVRtdGtDaWw2YUpoU2k3Qm13Uy1FdFB3My0tMjNhR1k4aTg1NGVVWE0wLTBpYzVkajV1SkZsZWtTTkg2d0FVVmlTRGU0YUxNbHRWaEozOWln?oc=5\" target=\"_blank\">Yapay zeka çağında üniversitelerin geleceği: 4 senaryo ortaya kondu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
-      "published": "Fri, 25 Dec 2026 16:13:53 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık - CNBC-e",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkh2Vi1pR3pMZ2FhVGNhcDRXWmY2YVJEUkxHQk1ZWnZHVWx1YlVIOE5KUEdYMXNCT2RvZGw1R29pMl9DOHVGTkxqNFB5amlqdWlLSmNDUG5Kd0pIZ2hoa1p4ak5MT2tWLTEwLVNEZGItcEVDa2M2a1Y5b3NUY2tucVA0b2hFeGVRelpGSkVvTkFtMkpJUnZBYkdUNXJIa2VkeHNfbHp6TQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkh2Vi1pR3pMZ2FhVGNhcDRXWmY2YVJEUkxHQk1ZWnZHVWx1YlVIOE5KUEdYMXNCT2RvZGw1R29pMl9DOHVGTkxqNFB5amlqdWlLSmNDUG5Kd0pIZ2hoa1p4ak5MT2tWLTEwLVNEZGItcEVDa2M2a1Y5b3NUY2tucVA0b2hFeGVRelpGSkVvTkFtMkpJUnZBYkdUNXJIa2VkeHNfbHp6TQ?oc=5\" target=\"_blank\">Yapay zeka siber saldırıları hızlandırıyor: Yöntemler ise tanıdık</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC-e</font>",
-      "published": "Fri, 25 Dec 2026 14:33:35 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "İran'dan ABD'ye yapay zeka veri merkezi tehdidi: Yeni saldırının bedeli ağır olur - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOXzBOMWdLczludUU0N3Z3eUNUQUJMUzZKQzZpZnFJVTFDNTlEcUl1ektHSnhQZTd0YTRNU3lYVXBicEM1R1JseXgyZ1pOVXl3MGdNUXM2Y25wZzZHZzBHa1Z3VkxwaTVld3YxVlhvZDVyV2VuU0FFcTNrdGFzNkh2eTdNRVN4ZWQwS3E0TnVxX1JHRzdLa2Z3V2JZZS1pbnE1LXhTVkZucUxoUlBqS3JPQmJBazc3amRHQ0Z0SmVySUpxZ1VpaTZFZEJDa0VmbUNiRUhfOS1GRDlXb3hsSmdzUXpCMFZpLUhXNVhJaGM2WDN3STA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOXzBOMWdLczludUU0N3Z3eUNUQUJMUzZKQzZpZnFJVTFDNTlEcUl1ektHSnhQZTd0YTRNU3lYVXBicEM1R1JseXgyZ1pOVXl3MGdNUXM2Y25wZzZHZzBHa1Z3VkxwaTVld3YxVlhvZDVyV2VuU0FFcTNrdGFzNkh2eTdNRVN4ZWQwS3E0TnVxX1JHRzdLa2Z3V2JZZS1pbnE1LXhTVkZucUxoUlBqS3JPQmJBazc3amRHQ0Z0SmVySUpxZ1VpaTZFZEJDa0VmbUNiRUhfOS1GRDlXb3hsSmdzUXpCMFZpLUhXNVhJaGM2WDN3STA?oc=5\" target=\"_blank\">İran'dan ABD'ye yapay zeka veri merkezi tehdidi: Yeni saldırının bedeli ağır olur</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
-      "published": "Fri, 25 Dec 2026 13:00:01 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "İran'dan yapay zeka altyapısına saldırı tehdidi - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGFnWXRxMXJCWVNFLTNYSGlETnBOOU5wZ1IxdGYtMjNZdkZFSFYwZHFTclZYTmtDS1ZJMHAtSktfekZnTlk5SmljdFBfMUhaVlhnSVVzSG1jR1lPYi1DalRfOFd4X0tId1dxZjA5cFcyXy0xOEhONjJ2c0YwTmtUV1k3bFktdU91bHA2VjRhdjFCNVk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGFnWXRxMXJCWVNFLTNYSGlETnBOOU5wZ1IxdGYtMjNZdkZFSFYwZHFTclZYTmtDS1ZJMHAtSktfekZnTlk5SmljdFBfMUhaVlhnSVVzSG1jR1lPYi1DalRfOFd4X0tId1dxZjA5cFcyXy0xOEhONjJ2c0YwTmtUV1k3bFktdU91bHA2VjRhdjFCNVk?oc=5\" target=\"_blank\">İran'dan yapay zeka altyapısına saldırı tehdidi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hürriyet</font>",
-      "published": "Fri, 25 Dec 2026 12:45:44 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5\" target=\"_blank\">AI is accelerating cyberattacks. The playbook looks familiar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "published": "Fri, 25 Dec 2026 12:00:01 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - CNN",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5\" target=\"_blank\">Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
-      "published": "Fri, 25 Dec 2026 11:18:12 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkRvNm9JTmcxRmtMNFV1NlZDS0xjaDZXd1NIenppWklOSzkwcUFaUkJ6emZULTlzQWlSb1otemJIOGFnNTVOclpuRUtEOFAyTm9EUjBtYzlDSDRVY3F4S0M4cHE2MDZLUFdTWVA2c3NoRDJSTUV2TjJDTUN0eGFaV1pCTjJKVWhmSmw4MHpXTFp3SndCd29iNEdlTDVpQV9NOEtVS1pQUEEwbFRxTzNJVUUzclFQMU9IWndpWDJYQ0NnX1lpRi02NVZaR1BrNGNXOGh3Mk1VTFZObGZIYlZlMjZfaDZJMC1MTXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkRvNm9JTmcxRmtMNFV1NlZDS0xjaDZXd1NIenppWklOSzkwcUFaUkJ6emZULTlzQWlSb1otemJIOGFnNTVOclpuRUtEOFAyTm9EUjBtYzlDSDRVY3F4S0M4cHE2MDZLUFdTWVA2c3NoRDJSTUV2TjJDTUN0eGFaV1pCTjJKVWhmSmw4MHpXTFp3SndCd29iNEdlTDVpQV9NOEtVS1pQUEEwbFRxTzNJVUUzclFQMU9IWndpWDJYQ0NnX1lpRi02NVZaR1BrNGNXOGh3Mk1VTFZObGZIYlZlMjZfaDZJMC1MTXc?oc=5\" target=\"_blank\">Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "published": "Fri, 25 Dec 2026 10:43:52 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak - Webrazzi",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXBaZGR1UktJaU9XY0RBUFFpeE51cjBHZk16eEZ0SVpWT1V2aGxQWFVLWmJuM2pnTjdYdF94dHhqTHVWc1Fsb3hkb1ZvZnBVSy1OSFlsaEttbU1rTnFxNlpDSFdfdFA2eHAtVDZ1WGxpRzFSeC1BaWEtYjZ5bUU4VUdQR29PbE9fNkdzNUw1cTkyelRoYUFFZTd1bzZZRW9PZkJHT1RsNkxjS1lrZlVXenU0UUg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXBaZGR1UktJaU9XY0RBUFFpeE51cjBHZk16eEZ0SVpWT1V2aGxQWFVLWmJuM2pnTjdYdF94dHhqTHVWc1Fsb3hkb1ZvZnBVSy1OSFlsaEttbU1rTnFxNlpDSFdfdFA2eHAtVDZ1WGxpRzFSeC1BaWEtYjZ5bUU4VUdQR29PbE9fNkdzNUw1cTkyelRoYUFFZTd1bzZZRW9PZkJHT1RsNkxjS1lrZlVXenU0UUg?oc=5\" target=\"_blank\">Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webrazzi</font>",
-      "published": "Fri, 25 Dec 2026 10:02:26 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
       "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5\" target=\"_blank\">An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
       "published": "Fri, 25 Dec 2026 10:00:48 GMT",
       "score": 40,
       "region": "global"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "BİLGE'den yeni yapay zeka modelleri doğacak - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTFLRkpkWlVsUkhnSGhYVG9SbFJjN21LRHhuS1pYaFZ4UU9UN3ItcWZFZ3pQb1IxQ0pxc3BVSGpzS1ZkUE45ekQzSE9tbGFJaEg0WmNDYVFTY0k1bktoSG1wMHhiZHlXUk9VRWlRQ3dnSFVHWG9xWnFHbEQ1QXYyd1g3d2E5RkZEcXdJOFdWZUNoTU5haW1fZTVISUVITk9ydl9J?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTFLRkpkWlVsUkhnSGhYVG9SbFJjN21LRHhuS1pYaFZ4UU9UN3ItcWZFZ3pQb1IxQ0pxc3BVSGpzS1ZkUE45ekQzSE9tbGFJaEg0WmNDYVFTY0k1bktoSG1wMHhiZHlXUk9VRWlRQ3dnSFVHWG9xWnFHbEQ1QXYyd1g3d2E5RkZEcXdJOFdWZUNoTU5haW1fZTVISUVITk9ydl9J?oc=5\" target=\"_blank\">BİLGE'den yeni yapay zeka modelleri doğacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT Haber</font>",
-      "published": "Fri, 25 Dec 2026 08:18:00 GMT",
-      "score": 40,
-      "region": "TR"
     },
     {
       "source": "google_news_tr",

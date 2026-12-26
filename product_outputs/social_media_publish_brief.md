@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-26T05:11:04.339588+00:00`
+Generated at: `2026-12-26T14:46:22.542986+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,34 +8,30 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- cda3b42ecba17ddf | webhook_primary | skipped | Trend reaksiyon | A Sonnet for Another Machine - OpenAI
+- b6dcb55f8813e631 | webhook_primary | skipped | ROI ve kârlılık | Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak - Marketing Türkiye
 
-Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon y
-- 317abca00888d903 | webhook_primary | skipped | Trend reaksiyon | Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor - Investing.com Türkiye
+Türkiye’de en büyü
+- eebd85427d6701d8 | webhook_primary | skipped | ROI ve kârlılık | Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Anado
+- 7dca38c095416d9b | webhook_primary | skipped | ROI ve kârlılık | Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor - TRT Haber
 
+Bu sistem olmasa
+- ef89ea1ebd3258ed | webhook_primary | skipped | ROI ve kârlılık | Your AI Agent Isn’t Working for You - The Atlantic
 
-- f0e6302009e2c5be | webhook_primary | skipped | Trend reaksiyon | Yapay Zeka İle Yeni Medeniyet - Bodrum Gündem
+Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
+- c0fefefb5bf8bd22 | webhook_primary | skipped | ROI ve kârlılık | 🔮 Why AI might reverse the science slowdown - Exponential View | Azeem Azhar
 
-Türkiye’de en büyük para kaybı bazen en basit şeydir.
+Bu sistem olmasa her var
+- 5416168485942c11 | webhook_primary | skipped | ROI ve kârlılık | Workers don't want to be AI's fall guy - Axios
 
+Bu 5 hata ROI’yi sessizce bitiriyor.
 
-- 68b0eae9bf358914 | webhook_primary | skipped | Trend reaksiyon | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
+Velrix AI | ROI 
+- 2c2e84d9628141d8 | webhook_primary | skipped | ROI ve kârlılık | Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Uzmanpara
 
-Bir problem tekrar ediy
-- 4c7f7c8b46cd5e3a | webhook_primary | skipped | Trend reaksiyon | Rapçi Çakal’dan oyun hamlesi! 'Yapay zeka beni esir aldı!' diyerek duyurdu - Radyo D
+Bu sistem olmas
+- 460162e4c4ee8362 | webhook_primary | skipped | ROI ve kârlılık | She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post
 
-Doğru eşleşme bu
-- 461b6b54ffe0a3bd | webhook_primary | skipped | Trend reaksiyon | Yapay zeka düğünü - Yeni Asır
-
-Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
-
-Velrix AI | T
-- 13b8b8f89207d496 | webhook_primary | skipped | Trend reaksiyon | ‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily - NBC Los Angeles
-
-Bugünü
-- 8a435ddbbae89dd9 | webhook_primary | skipped | Trend reaksiyon | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
-
-Bir pro
+Üretimde gö
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
