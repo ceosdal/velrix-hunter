@@ -671,21 +671,117 @@
       "trend_title": "She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post",
       "trend_source": "google_news_ai",
       "created_at": "2026-12-26T14:46:22.469895+00:00"
+    },
+    {
+      "item_id": "8494f8bd22dcfce6",
+      "title": "Üretim operasyonları | A Sonnet for Another Machine - OpenAI",
+      "hook": "Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: A Sonnet for Another Machine - OpenAI\nKısa, net ve sahada uygulanabilir.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "short_video",
+      "trend_title": "A Sonnet for Another Machine - OpenAI",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-26T19:58:49.911290+00:00"
+    },
+    {
+      "item_id": "aec70c7ebbfb4242",
+      "title": "Üretim operasyonları | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+      "hook": "Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times\nKaydır, problem → çözüm → aksiyon akışını gör.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "carousel",
+      "trend_title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-26T19:58:49.911308+00:00"
+    },
+    {
+      "item_id": "e2ac9e2b93488a9c",
+      "title": "Üretim operasyonları | AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
+      "hook": "Bugün hangi kayıp görünmez?",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily\nBugünün 3 slaytlık hızlı notu.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "story",
+      "trend_title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-26T19:58:49.911312+00:00"
+    },
+    {
+      "item_id": "c5ed8951de3f0767",
+      "title": "Üretim operasyonları | ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News",
+      "hook": "Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News\n\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "post",
+      "trend_title": "ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-26T19:58:49.911315+00:00"
+    },
+    {
+      "item_id": "c7c3c5c27c6c2de3",
+      "title": "Üretim operasyonları | Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: \"Neuralese\" - CNN Türk",
+      "hook": "Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: \"Neuralese\" - CNN Türk\nKısa, net ve sahada uygulanabilir.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "short_video",
+      "trend_title": "Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: \"Neuralese\" - CNN Türk",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-26T19:58:49.911318+00:00"
+    },
+    {
+      "item_id": "5e6b3a4afa51095c",
+      "title": "Üretim operasyonları | A Small Sporting Goods Company Embraces An AI-First Culture - Forbes",
+      "hook": "Bu 5 hata ROI’yi sessizce bitiriyor.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: A Small Sporting Goods Company Embraces An AI-First Culture - Forbes\nKaydır, problem → çözüm → aksiyon akışını gör.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "carousel",
+      "trend_title": "A Small Sporting Goods Company Embraces An AI-First Culture - Forbes",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-26T19:58:49.911321+00:00"
+    },
+    {
+      "item_id": "4fe5415ff38a826f",
+      "title": "Üretim operasyonları | Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksijen",
+      "hook": "Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksijen\nKısa, net ve sahada uygulanabilir.\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "short_video",
+      "trend_title": "Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksijen",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-26T19:58:49.911323+00:00"
+    },
+    {
+      "item_id": "ba6b23ea339c301b",
+      "title": "Üretim operasyonları | Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim",
+      "hook": "İyi otomasyon hız, kalite ve güveni aynı anda artırır.",
+      "caption": "Velrix AI | Üretim operasyonları\nTrend: Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim\n\nBir sonraki vardiyada kaybı görünür yap.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "manufacturing_ops",
+      "pillar_label": "Üretim operasyonları",
+      "format_kind": "post",
+      "trend_title": "Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-26T19:58:49.911326+00:00"
     }
   ],
   "format_counts": {
-    "short_video": 19,
-    "carousel": 14,
-    "story": 9,
-    "post": 14
+    "short_video": 22,
+    "carousel": 16,
+    "story": 10,
+    "post": 16
   },
   "pillar_counts": {
     "roi_story": 13,
     "trend_reaction": 11,
-    "manufacturing_ops": 8,
+    "manufacturing_ops": 16,
     "buyer_supplier": 8,
     "founder_build": 8,
     "trust_proof": 8
   },
-  "last_run_at": "2026-12-26T14:46:22.469910+00:00"
+  "last_run_at": "2026-12-26T19:58:49.911345+00:00"
 }

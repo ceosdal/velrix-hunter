@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-26T14:46:22.542986+00:00`
+Generated at: `2026-12-26T19:58:50.011300+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,30 +8,28 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- b6dcb55f8813e631 | webhook_primary | skipped | ROI ve kârlılık | Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak - Marketing Türkiye
+- 8494f8bd22dcfce6 | webhook_primary | skipped | Üretim operasyonları | A Sonnet for Another Machine - OpenAI
 
-Türkiye’de en büyü
-- eebd85427d6701d8 | webhook_primary | skipped | ROI ve kârlılık | Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Anado
-- 7dca38c095416d9b | webhook_primary | skipped | ROI ve kârlılık | Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor - TRT Haber
+Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
 
-Bu sistem olmasa
-- ef89ea1ebd3258ed | webhook_primary | skipped | ROI ve kârlılık | Your AI Agent Isn’t Working for You - The Atlantic
+Velr
+- aec70c7ebbfb4242 | webhook_primary | skipped | Üretim operasyonları | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times
 
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
-- c0fefefb5bf8bd22 | webhook_primary | skipped | ROI ve kârlılık | 🔮 Why AI might reverse the science slowdown - Exponential View | Azeem Azhar
+Neden b
+- e2ac9e2b93488a9c | webhook_primary | skipped | Üretim operasyonları | AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science
+- c5ed8951de3f0767 | webhook_primary | skipped | Üretim operasyonları | ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News
 
-Bu sistem olmasa her var
-- 5416168485942c11 | webhook_primary | skipped | ROI ve kârlılık | Workers don't want to be AI's fall guy - Axios
+Bir p
+- c7c3c5c27c6c2de3 | webhook_primary | skipped | Üretim operasyonları | Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: "Neuralese" - CNN Türk
 
-Bu 5 hata ROI’yi sessizce bitiriyor.
+Aynı 
+- 5e6b3a4afa51095c | webhook_primary | skipped | Üretim operasyonları | A Small Sporting Goods Company Embraces An AI-First Culture - Forbes
 
-Velrix AI | ROI 
-- 2c2e84d9628141d8 | webhook_primary | skipped | ROI ve kârlılık | Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Uzmanpara
+Bu 5 hata ROI’yi sessizce b
+- 4fe5415ff38a826f | webhook_primary | skipped | Üretim operasyonları | Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksij
+- ba6b23ea339c301b | webhook_primary | skipped | Üretim operasyonları | Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim
 
-Bu sistem olmas
-- 460162e4c4ee8362 | webhook_primary | skipped | ROI ve kârlılık | She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post
-
-Üretimde gö
+İ
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.

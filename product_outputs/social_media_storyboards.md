@@ -1,93 +1,92 @@
 # Social Storyboards
 
-## ROI ve kârlılık | Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak - Marketing Türkiye
+## Üretim operasyonları | A Sonnet for Another Machine - OpenAI
 - format: short_video
-- trend: Yapay Zeka Ajanları 2027'de Hem Hedef Hem Saldırı Aracı Olacak - Marketing Türkiye
-- cue: minimal tech beat
+- trend: A Sonnet for Another Machine - OpenAI
+- cue: tight lofi
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Anadolu Ajansı
+## Üretim operasyonları | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times
 - format: carousel
-- trend: Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Anadolu Ajansı
+- trend: An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times
 - cue: not applicable
 
 - 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor - TRT Haber
-- format: short_video
-- trend: Çin’de yapay zeka hamlesi sosyal bilimler ve sanat bölümlerini kapatıyor - TRT Haber
-- cue: tight lofi
+## Üretim operasyonları | AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily
+- format: story
+- trend: AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily
+- cue: soft background music
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Your AI Agent Isn’t Working for You - The Atlantic
+## Üretim operasyonları | ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News
 - format: post
-- trend: Your AI Agent Isn’t Working for You - The Atlantic
+- trend: ONS President Names AI the Defining 2026 Shift for Oncology Nurses - Oncology Nursing News
 - cue: not applicable
 
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
+Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | 🔮 Why AI might reverse the science slowdown - Exponential View | Azeem Azhar
+## Üretim operasyonları | Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: "Neuralese" - CNN Türk
 - format: short_video
-- trend: 🔮 Why AI might reverse the science slowdown - Exponential View | Azeem Azhar
-- cue: tight lofi
+- trend: Yapay zeka öncüsü Geoffrey Hinton'dan kritik uyarı! Tehlikenin adı: "Neuralese" - CNN Türk
+- cue: industrial ambient
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Workers don't want to be AI's fall guy - Axios
+## Üretim operasyonları | A Small Sporting Goods Company Embraces An AI-First Culture - Forbes
 - format: carousel
-- trend: Workers don't want to be AI's fall guy - Axios
+- trend: A Small Sporting Goods Company Embraces An AI-First Culture - Forbes
 - cue: not applicable
 
 - 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Uzmanpara
+## Üretim operasyonları | Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksijen
 - format: short_video
-- trend: Bakan Kacır, vefat yıl dönümünde Cahit Arf'ı "yapay zeka" vurgusuyla andı - Uzmanpara
-- cue: industrial ambient
+- trend: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı - Gazete Oksijen
+- cue: clean corporate pulse
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post
+## Üretim operasyonları | Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim
 - format: post
-- trend: She sold her likeness to an AI firm — then watched her bot go viral - The Washington Post
+- trend: Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme - Ekonomim
 - cue: not applicable
 
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
