@@ -1,91 +1,92 @@
 # Social Storyboards
 
-## Kurucu / build in public | AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - Harvard Medical School
+## Güven ve kanıt | Galaxy Securities'ten Çin ve Hong Kong borsaları için yapay zeka ve temettü hisseleri vurgusu - Foreks.com
 - format: short_video
-- trend: AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance - Harvard Medical School
-- cue: industrial ambient
-
-- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: ürünü sıfırdan kurmak
-- 3) Why it matters: 3 haftada önceliklendirme
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Kuruluş hikâyesini sahaya bağla.
-
-## Kurucu / build in public | Çin’de yapay zeka destekli siber saldırılar ödeme hesaplarını vurdu - Investing.com Türkiye
-- format: carousel
-- trend: Çin’de yapay zeka destekli siber saldırılar ödeme hesaplarını vurdu - Investing.com Türkiye
-- cue: not applicable
-
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: ürünü sıfırdan kurmak
-- 3. Neden tekrar eder: 3 haftada önceliklendirme
-- 4. Ne yapıyoruz: neden bu niş seçildi
-- 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Kuruluş hikâyesini sahaya bağla.
-
-## Kurucu / build in public | UH Mānoa leads $4.7 million project to develop AI tools for emergency management - Maui Now
-- format: story
-- trend: UH Mānoa leads $4.7 million project to develop AI tools for emergency management - Maui Now
-- cue: soft background music
-
-- Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: ürünü sıfırdan kurmak
-- Frame 3: neden bu niş seçildi
-- Frame 4: Kuruluş hikâyesini sahaya bağla.
-
-## Kurucu / build in public | » ‘Yapay zeka işi gücü bırakıp şiir yazdı, kendi, kendine düğün yaptı’ haberleri palavra çıktı - 10Haber.net
-- format: post
-- trend: » ‘Yapay zeka işi gücü bırakıp şiir yazdı, kendi, kendine düğün yaptı’ haberleri palavra çıktı - 10Haber.net
-- cue: not applicable
-
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
-
-Ürünü sıfırdan kurmak bugün neden önemli?
-Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
-
-Kuruluş hikâyesini sahaya bağla.
-
-## Kurucu / build in public | Yapay zeka her şeyi bilir: Peki ya ofisin yazılı olmayan kurallarını? - gdh dijital
-- format: short_video
-- trend: Yapay zeka her şeyi bilir: Peki ya ofisin yazılı olmayan kurallarını? - gdh dijital
+- trend: Galaxy Securities'ten Çin ve Hong Kong borsaları için yapay zeka ve temettü hisseleri vurgusu - Foreks.com
 - cue: clean corporate pulse
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: ürünü sıfırdan kurmak
-- 3) Why it matters: 3 haftada önceliklendirme
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: kanıta dayalı mesaj
+- 3) Why it matters: spam değil, değer
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+- 5) CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | Google's AI-powered traffic light project aims to save drivers time and gas - ABC7 Los Angeles
+## Güven ve kanıt | AI is done waiting for your prompts, heralding a new era - Axios
 - format: carousel
-- trend: Google's AI-powered traffic light project aims to save drivers time and gas - ABC7 Los Angeles
+- trend: AI is done waiting for your prompts, heralding a new era - Axios
+- cue: not applicable
+
+- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
+- 2. Problem: kanıta dayalı mesaj
+- 3. Neden tekrar eder: spam değil, değer
+- 4. Ne yapıyoruz: profesyonel ve net iletişim
+- 5. Sonuç: ölçülebilir kazanım
+- 6. CTA: Önce güven, sonra teklif.
+
+## Güven ve kanıt | Meriç’te İş Dünyasına Yapay Zeka Desteği - Edirne TV
+- format: short_video
+- trend: Meriç’te İş Dünyasına Yapay Zeka Desteği - Edirne TV
+- cue: minimal tech beat
+
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: kanıta dayalı mesaj
+- 3) Why it matters: spam değil, değer
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Önce güven, sonra teklif.
+
+## Güven ve kanıt | Yapay zeka satın alma piyasasını büyüttü: Teknolojide 1,44 trilyon dolarlık rekor - İstanbul Ticaret Gazetesi
+- format: post
+- trend: Yapay zeka satın alma piyasasını büyüttü: Teknolojide 1,44 trilyon dolarlık rekor - İstanbul Ticaret Gazetesi
+- cue: not applicable
+
+Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
+
+Kanıta dayalı mesaj bugün neden önemli?
+Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
+
+Önce güven, sonra teklif.
+
+## Güven ve kanıt | YILIN KELİMELERİ: SLOPAGANDA (YAPAY ZEKA ÜRETİMİ ÇÖP PROPAGANDA) VE HUMAN (İNSAN) - Sanatatak
+- format: short_video
+- trend: YILIN KELİMELERİ: SLOPAGANDA (YAPAY ZEKA ÜRETİMİ ÇÖP PROPAGANDA) VE HUMAN (İNSAN) - Sanatatak
+- cue: minimal tech beat
+
+- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+- 2) Problem: kanıta dayalı mesaj
+- 3) Why it matters: spam değil, değer
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Önce güven, sonra teklif.
+
+## Güven ve kanıt | Veri merkezlerinden talan merkezlerine: Yapay zeka doğayı tüketiyor - Yeni Yaşam Gazetesi
+- format: carousel
+- trend: Veri merkezlerinden talan merkezlerine: Yapay zeka doğayı tüketiyor - Yeni Yaşam Gazetesi
 - cue: not applicable
 
 - 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: ürünü sıfırdan kurmak
-- 3. Neden tekrar eder: 3 haftada önceliklendirme
-- 4. Ne yapıyoruz: neden bu niş seçildi
+- 2. Problem: kanıta dayalı mesaj
+- 3. Neden tekrar eder: spam değil, değer
+- 4. Ne yapıyoruz: profesyonel ve net iletişim
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Kuruluş hikâyesini sahaya bağla.
+- 6. CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | Op-ed: I hate Trump’s AI slop, but I can’t stop looking at it - The Huntington News
+## Güven ve kanıt | AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune
 - format: story
-- trend: Op-ed: I hate Trump’s AI slop, but I can’t stop looking at it - The Huntington News
+- trend: AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune
 - cue: soft background music
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: ürünü sıfırdan kurmak
-- Frame 3: neden bu niş seçildi
-- Frame 4: Kuruluş hikâyesini sahaya bağla.
+- Frame 1: 3 slaytta problem–çözüm:
+- Frame 2: kanıta dayalı mesaj
+- Frame 3: profesyonel ve net iletişim
+- Frame 4: Önce güven, sonra teklif.
 
-## Kurucu / build in public | North Korean crypto hacks are reportedly powered by AI and social engineering - TechCrunch
+## Güven ve kanıt | Humans may soon be able to talk to wild animals, with help from AI. But should we? - NBC News
 - format: post
-- trend: North Korean crypto hacks are reportedly powered by AI and social engineering - TechCrunch
+- trend: Humans may soon be able to talk to wild animals, with help from AI. But should we? - NBC News
 - cue: not applicable
 
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Ürünü sıfırdan kurmak bugün neden önemli?
-Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
+Kanıta dayalı mesaj bugün neden önemli?
+Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
 
-Kuruluş hikâyesini sahaya bağla.
+Önce güven, sonra teklif.
