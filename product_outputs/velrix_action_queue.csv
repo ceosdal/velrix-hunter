@@ -2,286 +2,286 @@ action_id,action_type,priority_score,company,email,country,subject,body_hint,due
 ACT-0002,followup,94.4,Cwm Engineering,info@cwmengineering.co.uk,UK,Nazik takip | Cwm Engineering,"Cwm Engineering için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
 ACT-0007,followup,94.4,Hestra Teknik,info@hestrateknik.se,Sweden,Nazik takip | Hestra Teknik,"Hestra Teknik için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.hestrateknik.se/en/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.hestrateknik.se/en/,velrix-autopilot
 ACT-0012,followup,94.4,Fredriksons,information@fredriksons.se,Sweden,Nazik takip | Fredriksons,"Fredriksons için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
 ACT-0001,crm_task,94.4,Cwm Engineering,info@cwmengineering.co.uk,UK,CRM kaydı aç | Cwm Engineering,"Cwm Engineering için CRM kaydı aç.
 İletişim: info@cwmengineering.co.uk
 Ülke: UK
 Skor: 92.0
 Neden: Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
 ACT-0006,crm_task,94.4,Hestra Teknik,info@hestrateknik.se,Sweden,CRM kaydı aç | Hestra Teknik,"Hestra Teknik için CRM kaydı aç.
 İletişim: info@hestrateknik.se
 Ülke: Sweden
 Skor: 92.0
 Neden: Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.hestrateknik.se/en/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.hestrateknik.se/en/,velrix-autopilot
 ACT-0011,crm_task,94.4,Fredriksons,information@fredriksons.se,Sweden,CRM kaydı aç | Fredriksons,"Fredriksons için CRM kaydı aç.
 İletişim: information@fredriksons.se
 Ülke: Sweden
 Skor: 92.0
 Neden: Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
 ACT-0017,followup,81.8,Claro Precision,peter@claro.co.uk,UK,Nazik takip | Claro Precision,"Claro Precision için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
 ACT-0022,followup,81.8,Industrialconnected,info@industrialconnected.com,UK,Nazik takip | Industrialconnected,"Industrialconnected için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
 ACT-0027,followup,81.8,Lm Ab,info@amawood.se,Sweden,Nazik takip | Lm Ab,"Lm Ab için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.lm-ab.se/en/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.lm-ab.se/en/,velrix-autopilot
 ACT-0032,followup,81.8,Cncmanufacturing,info@cncmanufacturing.se,Sweden,Nazik takip | Cncmanufacturing,"Cncmanufacturing için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://cncmanufacturing.se/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://cncmanufacturing.se/,velrix-autopilot
 ACT-0016,crm_task,81.8,Claro Precision,peter@claro.co.uk,UK,CRM kaydı aç | Claro Precision,"Claro Precision için CRM kaydı aç.
 İletişim: peter@claro.co.uk
 Ülke: UK
 Skor: 74.0
 Neden: Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
 ACT-0021,crm_task,81.8,Industrialconnected,info@industrialconnected.com,UK,CRM kaydı aç | Industrialconnected,"Industrialconnected için CRM kaydı aç.
 İletişim: info@industrialconnected.com
 Ülke: UK
 Skor: 74.0
 Neden: Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
 ACT-0026,crm_task,81.8,Lm Ab,info@amawood.se,Sweden,CRM kaydı aç | Lm Ab,"Lm Ab için CRM kaydı aç.
 İletişim: info@amawood.se
 Ülke: Sweden
 Skor: 74.0
 Neden: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.lm-ab.se/en/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.lm-ab.se/en/,velrix-autopilot
 ACT-0031,crm_task,81.8,Cncmanufacturing,info@cncmanufacturing.se,Sweden,CRM kaydı aç | Cncmanufacturing,"Cncmanufacturing için CRM kaydı aç.
 İletişim: info@cncmanufacturing.se
 Ülke: Sweden
 Skor: 74.0
 Neden: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://cncmanufacturing.se/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://cncmanufacturing.se/,velrix-autopilot
 ACT-0003,proposal,77.9,Cwm Engineering,info@cwmengineering.co.uk,UK,Teklif / pilot paketi | Cwm Engineering,"Cwm Engineering için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
 ACT-0008,proposal,77.9,Hestra Teknik,info@hestrateknik.se,Sweden,Teklif / pilot paketi | Hestra Teknik,"Hestra Teknik için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.hestrateknik.se/en/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.hestrateknik.se/en/,velrix-autopilot
 ACT-0013,proposal,77.9,Fredriksons,information@fredriksons.se,Sweden,Teklif / pilot paketi | Fredriksons,"Fredriksons için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
 ACT-0004,meeting,70.4,Cwm Engineering,info@cwmengineering.co.uk,UK,Kısa görüşme notu | Cwm Engineering,"Cwm Engineering için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc, engineering, machining, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
 ACT-0009,meeting,70.4,Hestra Teknik,info@hestrateknik.se,Sweden,Kısa görüşme notu | Hestra Teknik,"Hestra Teknik için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.hestrateknik.se/en/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc, machining, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.hestrateknik.se/en/,velrix-autopilot
 ACT-0014,meeting,70.4,Fredriksons,information@fredriksons.se,Sweden,Kısa görüşme notu | Fredriksons,"Fredriksons için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc, machining, milling | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
 ACT-0037,followup,69.2,Lebus Germany,info@lebus-germany.com,Europe,Nazik takip | Lebus Germany,"Lebus Germany için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
 ACT-0042,followup,69.2,Auto Tehnika,info@auto-tehnika.com,France,Nazik takip | Auto Tehnika,"Auto Tehnika için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
 ACT-0047,followup,69.2,Precisionindparts,admin@precisionindparts.com,France,Nazik takip | Precisionindparts,"Precisionindparts için 3 günlük takip hazırla.
 Önceki temasın nedeni: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
 ACT-0036,crm_task,69.2,Lebus Germany,info@lebus-germany.com,Europe,CRM kaydı aç | Lebus Germany,"Lebus Germany için CRM kaydı aç.
 İletişim: info@lebus-germany.com
 Ülke: Europe
 Skor: 56.0
 Neden: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
 ACT-0041,crm_task,69.2,Auto Tehnika,info@auto-tehnika.com,France,CRM kaydı aç | Auto Tehnika,"Auto Tehnika için CRM kaydı aç.
 İletişim: info@auto-tehnika.com
 Ülke: France
 Skor: 56.0
 Neden: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
 ACT-0046,crm_task,69.2,Precisionindparts,admin@precisionindparts.com,France,CRM kaydı aç | Precisionindparts,"Precisionindparts için CRM kaydı aç.
 İletişim: admin@precisionindparts.com
 Ülke: France
 Skor: 56.0
 Neden: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
 ACT-0005,payment_reminder,66.8,Cwm Engineering,info@cwmengineering.co.uk,UK,Ödeme / fatura hazırlığı | Cwm Engineering,"Cwm Engineering için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.cwmengineering.co.uk/,velrix-autopilot
 ACT-0010,payment_reminder,66.8,Hestra Teknik,info@hestrateknik.se,Sweden,Ödeme / fatura hazırlığı | Hestra Teknik,"Hestra Teknik için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.hestrateknik.se/en/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.hestrateknik.se/en/,velrix-autopilot
 ACT-0015,payment_reminder,66.8,Fredriksons,information@fredriksons.se,Sweden,Ödeme / fatura hazırlığı | Fredriksons,"Fredriksons için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.fredriksons.se/en/contract-manufacturing/cnc-machining,velrix-autopilot
 ACT-0018,proposal,65.3,Claro Precision,peter@claro.co.uk,UK,Teklif / pilot paketi | Claro Precision,"Claro Precision için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
 ACT-0023,proposal,65.3,Industrialconnected,info@industrialconnected.com,UK,Teklif / pilot paketi | Industrialconnected,"Industrialconnected için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
 ACT-0028,proposal,65.3,Lm Ab,info@amawood.se,Sweden,Teklif / pilot paketi | Lm Ab,"Lm Ab için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.lm-ab.se/en/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.lm-ab.se/en/,velrix-autopilot
 ACT-0033,proposal,65.3,Cncmanufacturing,info@cncmanufacturing.se,Sweden,Teklif / pilot paketi | Cncmanufacturing,"Cncmanufacturing için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://cncmanufacturing.se/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://cncmanufacturing.se/,velrix-autopilot
 ACT-0052,followup,65.0,Mynaric,info@mynaric.com,Germany,Nazik takip | Mynaric,"Mynaric için 3 günlük takip hazırla.
 Önceki temasın nedeni: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
 ACT-0057,followup,65.0,Icdrachten,info@icdrachten.nl,Netherlands,Nazik takip | Icdrachten,"Icdrachten için 3 günlük takip hazırla.
 Önceki temasın nedeni: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
 ACT-0062,followup,65.0,Quoprod,contact@quoprod.com,France,Nazik takip | Quoprod,"Quoprod için 3 günlük takip hazırla.
 Önceki temasın nedeni: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
 Ton: kısa, güven veren, baskısız.
-Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:31,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
+Amaç: yanıt almak veya doğru karar vericiye ulaşmak.",2026-12-30 06:46,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
 ACT-0051,crm_task,65.0,Mynaric,info@mynaric.com,Germany,CRM kaydı aç | Mynaric,"Mynaric için CRM kaydı aç.
 İletişim: info@mynaric.com
 Ülke: Germany
 Skor: 50.0
 Neden: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
 ACT-0056,crm_task,65.0,Icdrachten,info@icdrachten.nl,Netherlands,CRM kaydı aç | Icdrachten,"Icdrachten için CRM kaydı aç.
 İletişim: info@icdrachten.nl
 Ülke: Netherlands
 Skor: 50.0
 Neden: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
 ACT-0061,crm_task,65.0,Quoprod,contact@quoprod.com,France,CRM kaydı aç | Quoprod,"Quoprod için CRM kaydı aç.
 İletişim: contact@quoprod.com
 Ülke: France
 Skor: 50.0
 Neden: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:31,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
+İşlem: kişiselleştirilmiş ilk temas gönderildiğinde notları buraya bağla.",2026-12-27 06:46,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
 ACT-0019,meeting,57.8,Claro Precision,peter@claro.co.uk,UK,Kısa görüşme notu | Claro Precision,"Claro Precision için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: machining, subcontract | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
 ACT-0024,meeting,57.8,Industrialconnected,info@industrialconnected.com,UK,Kısa görüşme notu | Industrialconnected,"Industrialconnected için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
+Neden şimdi: Teknik eşleşme: engineering, precision | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
 ACT-0029,meeting,57.8,Lm Ab,info@amawood.se,Sweden,Kısa görüşme notu | Lm Ab,"Lm Ab için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.lm-ab.se/en/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.lm-ab.se/en/,velrix-autopilot
 ACT-0034,meeting,57.8,Cncmanufacturing,info@cncmanufacturing.se,Sweden,Kısa görüşme notu | Cncmanufacturing,"Cncmanufacturing için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://cncmanufacturing.se/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc, manufacturing | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://cncmanufacturing.se/,velrix-autopilot
 ACT-0020,payment_reminder,54.2,Claro Precision,peter@claro.co.uk,UK,Ödeme / fatura hazırlığı | Claro Precision,"Claro Precision için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://claro.co.uk/quality-assured/,velrix-autopilot
 ACT-0025,payment_reminder,54.2,Industrialconnected,info@industrialconnected.com,UK,Ödeme / fatura hazırlığı | Industrialconnected,"Industrialconnected için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://industrialconnected.com/guides/precision-engineering-suppliers-uk,velrix-autopilot
 ACT-0030,payment_reminder,54.2,Lm Ab,info@amawood.se,Sweden,Ödeme / fatura hazırlığı | Lm Ab,"Lm Ab için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.lm-ab.se/en/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.lm-ab.se/en/,velrix-autopilot
 ACT-0035,payment_reminder,54.2,Cncmanufacturing,info@cncmanufacturing.se,Sweden,Ödeme / fatura hazırlığı | Cncmanufacturing,"Cncmanufacturing için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://cncmanufacturing.se/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://cncmanufacturing.se/,velrix-autopilot
 ACT-0038,proposal,52.7,Lebus Germany,info@lebus-germany.com,Europe,Teklif / pilot paketi | Lebus Germany,"Lebus Germany için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
 ACT-0043,proposal,52.7,Auto Tehnika,info@auto-tehnika.com,France,Teklif / pilot paketi | Auto Tehnika,"Auto Tehnika için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
 ACT-0048,proposal,52.7,Precisionindparts,admin@precisionindparts.com,France,Teklif / pilot paketi | Precisionindparts,"Precisionindparts için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
 ACT-0053,proposal,48.5,Mynaric,info@mynaric.com,Germany,Teklif / pilot paketi | Mynaric,"Mynaric için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
 ACT-0058,proposal,48.5,Icdrachten,info@icdrachten.nl,Netherlands,Teklif / pilot paketi | Icdrachten,"Icdrachten için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
 ACT-0063,proposal,48.5,Quoprod,contact@quoprod.com,France,Teklif / pilot paketi | Quoprod,"Quoprod için 1 sayfalık teklif / pilot paketi hazırla.
 Bölümler: problem, çözüm, beklenen fayda, pilot kapsamı, next step.
 Kanıt: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün)
-Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:31,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
+Amaç: hızlı karar ve kısa pilot başlangıcı.",2026-12-29 06:46,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
 ACT-0039,meeting,45.2,Lebus Germany,info@lebus-germany.com,Europe,Kısa görüşme notu | Lebus Germany,"Lebus Germany için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
 ACT-0044,meeting,45.2,Auto Tehnika,info@auto-tehnika.com,France,Kısa görüşme notu | Auto Tehnika,"Auto Tehnika için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
 ACT-0049,meeting,45.2,Precisionindparts,admin@precisionindparts.com,France,Kısa görüşme notu | Precisionindparts,"Precisionindparts için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
+Neden şimdi: Teknik eşleşme: cnc | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
 ACT-0040,payment_reminder,41.6,Lebus Germany,info@lebus-germany.com,Europe,Ödeme / fatura hazırlığı | Lebus Germany,"Lebus Germany için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://lebus-germany.com/en/welding-turning-milling/,velrix-autopilot
 ACT-0045,payment_reminder,41.6,Auto Tehnika,info@auto-tehnika.com,France,Ödeme / fatura hazırlığı | Auto Tehnika,"Auto Tehnika için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://auto-tehnika.com/Usinage-CNC-France.html,velrix-autopilot
 ACT-0050,payment_reminder,41.6,Precisionindparts,admin@precisionindparts.com,France,Ödeme / fatura hazırlığı | Precisionindparts,"Precisionindparts için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.precisionindparts.com/en/geo/france,velrix-autopilot
 ACT-0054,meeting,41.0,Mynaric,info@mynaric.com,Germany,Kısa görüşme notu | Mynaric,"Mynaric için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
+Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
 ACT-0059,meeting,41.0,Icdrachten,info@icdrachten.nl,Netherlands,Kısa görüşme notu | Icdrachten,"Icdrachten için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
+Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
 ACT-0064,meeting,41.0,Quoprod,contact@quoprod.com,France,Kısa görüşme notu | Quoprod,"Quoprod için görüşme dosyası hazırla.
 Agenda: 1) sorun 2) veri ihtiyacı 3) pilot 4) karar 5) sonraki adım.
 Konuşma notu: güven veren, net, kısa.
-Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:31,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
+Neden şimdi: Genel sanayi uyumu | ISO 9001 onaylı | Kurumsal mail doğrulanmış | Hızlı teslim (14 gün).",2026-12-28 06:46,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
 ACT-0055,payment_reminder,37.4,Mynaric,info@mynaric.com,Germany,Ödeme / fatura hazırlığı | Mynaric,"Mynaric için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://mynaric.jobs.personio.de/job/2769733?language=en,velrix-autopilot
 ACT-0060,payment_reminder,37.4,Icdrachten,info@icdrachten.nl,Netherlands,Ödeme / fatura hazırlığı | Icdrachten,"Icdrachten için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.icdrachten.nl/en/jobs/procurement-manager/,velrix-autopilot
 ACT-0065,payment_reminder,37.4,Quoprod,contact@quoprod.com,France,Ödeme / fatura hazırlığı | Quoprod,"Quoprod için ödeme / fatura hatırlatma paketi hazırla.
 Bu paket, anlaşma sonrası ödeme akışını kolaylaştırmak için kullanılacak.
 Ton: resmi, nazik, net.
-Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:31,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
+Not: ödeme tarihleri ve fatura referansları manuel doğrulanmalı.",2027-01-26 06:46,READY,https://www.quoprod.com/articles/le-guide-des-certifications-iso-pour-la-sous-traitance-de-pieces-mecaniques,velrix-autopilot
