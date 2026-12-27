@@ -1,32 +1,113 @@
 {
-  "generated_at": "2026-12-27T15:11:46.764718+00:00",
+  "generated_at": "2026-12-27T20:28:21.111257+00:00",
   "trends": [
     {
+      "source": "google_news_ai",
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5\" target=\"_blank\">North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "published": "Sun, 27 Dec 2026 20:01:25 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
       "source": "google_news_tr",
-      "title": "Galaxy Securities'ten Çin ve Hong Kong borsaları için yapay zeka ve temettü hisseleri vurgusu - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQ2hfX0JCUW9IbllvT213aGhuVDdsREY2NWRvb2RiVHRoVnlFTFJuNlhWN1M1Zk43QnQ1Q0lCaXBEQkZpX1k2ME9JTjhpdlZvOEE4TXRRQ0hHVTloVmpfVlVwZFBXVWc2NmFBZXVSSkJSSHJuUk5MNjZUdmM1dkttWHpBQUJWMnV1cVVRZ1lBQTRmUUVpS0ZOVmI2X1JBaGFmb29LRjduWmVxbVNCQlRvYW54a3pkcERia20yM0Q2ZVF5Rnd6WHlpaTlSVlg4QlJDRXNPX3FMQlRhYzFFMGREbjl4dmlnZXExNW84NnVyUWhhRjA2emhJbmFaUWc0d2p6bGJPZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxOQ2hfX0JCUW9IbllvT213aGhuVDdsREY2NWRvb2RiVHRoVnlFTFJuNlhWN1M1Zk43QnQ1Q0lCaXBEQkZpX1k2ME9JTjhpdlZvOEE4TXRRQ0hHVTloVmpfVlVwZFBXVWc2NmFBZXVSSkJSSHJuUk5MNjZUdmM1dkttWHpBQUJWMnV1cVVRZ1lBQTRmUUVpS0ZOVmI2X1JBaGFmb29LRjduWmVxbVNCQlRvYW54a3pkcERia20yM0Q2ZVF5Rnd6WHlpaTlSVlg4QlJDRXNPX3FMQlRhYzFFMGREbjl4dmlnZXExNW84NnVyUWhhRjA2emhJbmFaUWc0d2p6bGJPZw?oc=5\" target=\"_blank\">Galaxy Securities'ten Çin ve Hong Kong borsaları için yapay zeka ve temettü hisseleri vurgusu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
-      "published": "Sun, 27 Dec 2026 14:26:58 GMT",
+      "title": "Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS2F1bGdnR2ZUN2RHbWI0bTU2Y2Ffd1hpd016QWt4V1NpaEV4d3EwQjBiaU85bGFQelRMcnRuYUp1UndWMng0eW9PMl9VR19TcGxrOWlVaUlMNEVFWDFYQ2w2Q2FnUlFtNGVoM0Jzb0FFaHVSZkVUeFAwVko1VGtZUEpib2ZIazRpX0tkWDdzblhVT3BoMFFwdS1CZ1ZtNkU1cTVYOElBU3RBQ0hyRTJ2NXNoVFJMM2xNaS1WbEt5a1QyT2V6UmVONGF0emFYWUdqTzN1c3liSEtpc1g3RUpEN2Vid2pVdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS2F1bGdnR2ZUN2RHbWI0bTU2Y2Ffd1hpd016QWt4V1NpaEV4d3EwQjBiaU85bGFQelRMcnRuYUp1UndWMng0eW9PMl9VR19TcGxrOWlVaUlMNEVFWDFYQ2w2Q2FnUlFtNGVoM0Jzb0FFaHVSZkVUeFAwVko1VGtZUEpib2ZIazRpX0tkWDdzblhVT3BoMFFwdS1CZ1ZtNkU1cTVYOElBU3RBQ0hyRTJ2NXNoVFJMM2xNaS1WbEt5a1QyT2V6UmVONGF0emFYWUdqTzN1c3liSEtpc1g3RUpEN2Vid2pVdw?oc=5\" target=\"_blank\">Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "published": "Sun, 27 Dec 2026 19:41:15 GMT",
       "score": 40,
       "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Looking Back: Why workers in India are training their AI robot replacements - NPR",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXE4TXJvdmhlWWtzOHlZUEVXSTZwUHJid2NXX0dGLWJqSklwaTIwdHkwSmlNSnctakdlVmJ5SFA5Q1d6ZE54cEhjVUFhdVc5ejlnVndPX0dwX1JUdDdzQ2lNdHVycmdpd0FEbUozdEFvTW00RV90UC1WUEgwalo5NHREQ2JJdVZGSHg3Wjc4M0xzRy1tNEhIaW5PQnZjdFNMdFV4R2VLb3ZsT0RXdnNDaUFZekEzT2lLRC04?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXE4TXJvdmhlWWtzOHlZUEVXSTZwUHJid2NXX0dGLWJqSklwaTIwdHkwSmlNSnctakdlVmJ5SFA5Q1d6ZE54cEhjVUFhdVc5ejlnVndPX0dwX1JUdDdzQ2lNdHVycmdpd0FEbUozdEFvTW00RV90UC1WUEgwalo5NHREQ2JJdVZGSHg3Wjc4M0xzRy1tNEhIaW5PQnZjdFNMdFV4R2VLb3ZsT0RXdnNDaUFZekEzT2lLRC04?oc=5\" target=\"_blank\">Looking Back: Why workers in India are training their AI robot replacements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+      "published": "Sun, 27 Dec 2026 18:51:28 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXVHZFkwNVVDeWxoTTBlaXdLR3hHTTByN3NjSWZDYlVuaWVsZUVGcXZXR3U5NlVKSk04OEhDbU52SEVVaXRWYkl5QnExZVdpT1lnUy02NUQ0cS03cFlKOUxNcXNuZ25XUEFwQWFTZlZtM09GeEk0RXBDV0x1T0dZeDl2M3BLTS1sem9iNG1vOXlvNkNQWEUzQg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXVHZFkwNVVDeWxoTTBlaXdLR3hHTTByN3NjSWZDYlVuaWVsZUVGcXZXR3U5NlVKSk04OEhDbU52SEVVaXRWYkl5QnExZVdpT1lnUy02NUQ0cS03cFlKOUxNcXNuZ25XUEFwQWFTZlZtM09GeEk0RXBDV0x1T0dZeDl2M3BLTS1sem9iNG1vOXlvNkNQWEUzQg?oc=5\" target=\"_blank\">What AI Can Now Do in Law: The Example of Case Summaries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reason Magazine</font>",
+      "published": "Sun, 27 Dec 2026 18:51:26 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ITmpUaThtZlZPSE0zOER1aS01bTZaYWdrVWE3X2ZlNGtjX1R2TFRQN1FDTjdCREtOX1VtSnZPY084bTJZdFUwYTI1RkVOQVk4ZWdN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ITmpUaThtZlZPSE0zOER1aS01bTZaYWdrVWE3X2ZlNGtjX1R2TFRQN1FDTjdCREtOX1VtSnZPY084bTJZdFUwYTI1RkVOQVk4ZWdN?oc=5\" target=\"_blank\">Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">سانا</font>",
+      "published": "Sun, 27 Dec 2026 18:43:38 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Can America beat China in open AI models? - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX0xHaUJTSGdFaGZTWFIzNEVUcThDN3lCeV82X3MwTExWM1ZCbGJRc0Rpd1NqMS1LOFFZRUktMFlwZ3E5U2J4TGJ4RFRNZktGMF9tb3ZWWlF3VlNKQnU2eV9PY3RDMmhBck1fZE5GR2pjXzF5aw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX0xHaUJTSGdFaGZTWFIzNEVUcThDN3lCeV82X3MwTExWM1ZCbGJRc0Rpd1NqMS1LOFFZRUktMFlwZ3E5U2J4TGJ4RFRNZktGMF9tb3ZWWlF3VlNKQnU2eV9PY3RDMmhBck1fZE5GR2pjXzF5aw?oc=5\" target=\"_blank\">Can America beat China in open AI models?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economist</font>",
+      "published": "Sun, 27 Dec 2026 17:29:32 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHZfZFpLOVVyNXlCY3dlYnJSM3dYQy00UVV6cTdtUFRndUxvTnRGUGkzY3ZtZWNySEV0QlR6WTFGN3lWMVJkUGJSNFdqYUlIeHQ3NlNVOWRWVkd2RDJJU1VMSkNzTVVoTHAxTkh2MUZxeXZXY3UyOXNjeTFSd2JYVF92a1VXV1lNVHBYdVVRU1g4RHY3Mi1GdnNLZG9FN1ZOY2xCaFF5cTJ1WktDcWpKbFgyOGdrcUVPMmNsTHlldTNOcFdfQTFieWkwTHBDRWp5WkF2akpQUi0wM2U1VkV6cENlZTlVUmxsZnpWdQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHZfZFpLOVVyNXlCY3dlYnJSM3dYQy00UVV6cTdtUFRndUxvTnRGUGkzY3ZtZWNySEV0QlR6WTFGN3lWMVJkUGJSNFdqYUlIeHQ3NlNVOWRWVkd2RDJJU1VMSkNzTVVoTHAxTkh2MUZxeXZXY3UyOXNjeTFSd2JYVF92a1VXV1lNVHBYdVVRU1g4RHY3Mi1GdnNLZG9FN1ZOY2xCaFF5cTJ1WktDcWpKbFgyOGdrcUVPMmNsTHlldTNOcFdfQTFieWkwTHBDRWp5WkF2akpQUi0wM2U1VkV6cENlZTlVUmxsZnpWdQ?oc=5\" target=\"_blank\">SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foreks.com</font>",
+      "published": "Sun, 27 Dec 2026 17:13:12 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkJ3M0JsZmtDV0VZLXVXV2NNU2pyc1Iwd3RGZFU4ZXpmdS1DOThGbHVNRjdLVnRvZ2lfLXRxZkR2TlVrZEc2bXNYSVNLdk93TkNUa01qaG9wU1pCaDd1TlJmZXhPcnpKbU1nUWdLSVVLYUY0Q0NHNEhjWW43bV9zR2t6Mmw3VGcwN05MMnpvS2tSQVRNSl8zTDVjSUFOYmxGemhab19hNmgwYk8wTWlr?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkJ3M0JsZmtDV0VZLXVXV2NNU2pyc1Iwd3RGZFU4ZXpmdS1DOThGbHVNRjdLVnRvZ2lfLXRxZkR2TlVrZEc2bXNYSVNLdk93TkNUa01qaG9wU1pCaDd1TlJmZXhPcnpKbU1nUWdLSVVLYUY0Q0NHNEhjWW43bV9zR2t6Mmw3VGcwN05MMnpvS2tSQVRNSl8zTDVjSUFOYmxGemhab19hNmgwYk8wTWlr?oc=5\" target=\"_blank\">Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC-e</font>",
+      "published": "Sun, 27 Dec 2026 16:49:00 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Claim: AI May Peak In The Next Three Years - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTVfaE5Ickt1aXB4bWlhMW43M2ZyeEVoN0lWRnRicVhNYS1SRkt2REN0eHE4SmVjeXBwV01pX3JXWEhtTTZhYzVacC1ReUY2dkVqQUtxbHgxNmNvU3c1R1FqcElxRXpUWlpwS1R0U1I2YWZ2eS04WjR3LUNROE16QkVMU0RpMmJQOGxlcC1VX1lVYS1HWjdTeWN2b0s?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTVfaE5Ickt1aXB4bWlhMW43M2ZyeEVoN0lWRnRicVhNYS1SRkt2REN0eHE4SmVjeXBwV01pX3JXWEhtTTZhYzVacC1ReUY2dkVqQUtxbHgxNmNvU3c1R1FqcElxRXpUWlpwS1R0U1I2YWZ2eS04WjR3LUNROE16QkVMU0RpMmJQOGxlcC1VX1lVYS1HWjdTeWN2b0s?oc=5\" target=\"_blank\">Claim: AI May Peak In The Next Three Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+      "published": "Sun, 27 Dec 2026 16:27:08 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’ - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5\" target=\"_blank\">‘Godfather of AI’ warns AI has little incentive to ‘keep us around’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+      "published": "Sun, 27 Dec 2026 16:24:00 GMT",
+      "score": 40,
+      "region": "global"
     },
     {
       "source": "google_news_ai",
       "title": "AI is done waiting for your prompts, heralding a new era - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5\" target=\"_blank\">AI is done waiting for your prompts, heralding a new era</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
-      "published": "Sun, 27 Dec 2026 13:55:38 GMT",
+      "published": "Sun, 27 Dec 2026 14:12:21 GMT",
       "score": 40,
       "region": "global"
     },
     {
-      "source": "google_news_tr",
-      "title": "Meriç’te İş Dünyasına Yapay Zeka Desteği - Edirne TV",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBSExJMDRNeGxja1gzQnB3R2xtWkVzNzFOTjBYeVZ2YU9uZ0NFa1YwQnFkcFNLQ3NkSWdMQlk2OGpMYUpETzl1NUl2c2daM0NTaGRsZnpwU2hFTlN0T2RoQm1ISmVzTGw4dEZUblpoLWhERFRJQ2pKQUJSelc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBBSExJMDRNeGxja1gzQnB3R2xtWkVzNzFOTjBYeVZ2YU9uZ0NFa1YwQnFkcFNLQ3NkSWdMQlk2OGpMYUpETzl1NUl2c2daM0NTaGRsZnpwU2hFTlN0T2RoQm1ISmVzTGw4dEZUblpoLWhERFRJQ2pKQUJSelc?oc=5\" target=\"_blank\">Meriç’te İş Dünyasına Yapay Zeka Desteği</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Edirne TV</font>",
-      "published": "Sun, 27 Dec 2026 13:36:33 GMT",
+      "source": "google_news_ai",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5\" target=\"_blank\">Can we just not? A manifesto on defeating the AI apocalypse with laziness</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "published": "Sun, 27 Dec 2026 14:02:00 GMT",
       "score": 40,
-      "region": "TR"
+      "region": "global"
     },
     {
       "source": "google_news_tr",
@@ -39,30 +120,12 @@
     },
     {
       "source": "google_news_tr",
-      "title": "YILIN KELİMELERİ: SLOPAGANDA (YAPAY ZEKA ÜRETİMİ ÇÖP PROPAGANDA) VE HUMAN (İNSAN) - Sanatatak",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW41SV9GSVRCLVNWTWowM0tvVmp2YXdnb0pwMzkyN0dtWXB6MnhndGt3RGlSdGVTUTY5RElHTW8xMW9lY1FKUzJONXZsY01jcVNXVXh3ampHWE5wMTMtVEJzbERTZ2JsX01OVGo1RER5Mm1aX2VaZ3NhdVF3NU40aVgwOGFKaFRqeVJCZFRpQUlFeEdqVjJsMDdrYkRQZTludDIxaFJhUV9GQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW41SV9GSVRCLVNWTWowM0tvVmp2YXdnb0pwMzkyN0dtWXB6MnhndGt3RGlSdGVTUTY5RElHTW8xMW9lY1FKUzJONXZsY01jcVNXVXh3ampHWE5wMTMtVEJzbERTZ2JsX01OVGo1RER5Mm1aX2VaZ3NhdVF3NU40aVgwOGFKaFRqeVJCZFRpQUlFeEdqVjJsMDdrYkRQZTludDIxaFJhUV9GQQ?oc=5\" target=\"_blank\">YILIN KELİMELERİ: SLOPAGANDA (YAPAY ZEKA ÜRETİMİ ÇÖP PROPAGANDA) VE HUMAN (İNSAN)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sanatatak</font>",
-      "published": "Sun, 27 Dec 2026 12:55:48 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
       "title": "Veri merkezlerinden talan merkezlerine: Yapay zeka doğayı tüketiyor - Yeni Yaşam Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMG5GeEJTS0RSTmlseVgzbVlVaXdjN2VUTXlCMXJUa2JpWHVidjl6UjQ2Ny1yMEpkbllnWHZuNFBrOFRET3owRTFiVjZhYzRYbDhRUm16OWFQdzcyTE5IS1pYc3ZaaXE5RG5KY1dVY0ZVX0RWYkZJQlZzcm1saTUwTWpqdTVJYXRyeUdYQjVFbU51eFJmYWt0endyUTZCUEVkUXl1Tmh0clo?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMG5GeEJTS0RSTmlseVgzbVlVaXdjN2VUTXlCMXJUa2JpWHVidjl6UjQ2Ny1yMEpkbllnWHZuNFBrOFRET3owRTFiVjZhYzRYbDhRUm16OWFQdzcyTE5IS1pYc3ZaaXE5RG5KY1dVY0ZVX0RWYkZJQlZzcm1saTUwTWpqdTVJYXRyeUdYQjVFbU51eFJmYWt0endyUTZCUEVkUXl1Tmh0clo?oc=5\" target=\"_blank\">Veri merkezlerinden talan merkezlerine: Yapay zeka doğayı tüketiyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Yaşam Gazetesi</font>",
       "published": "Sun, 27 Dec 2026 12:18:41 GMT",
       "score": 40,
       "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5\" target=\"_blank\">AI agents killed the software seat’s dominance. Now someone has to define “resolved”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
-      "published": "Sun, 27 Dec 2026 11:30:00 GMT",
-      "score": 40,
-      "region": "global"
     },
     {
       "source": "google_news_ai",
@@ -84,24 +147,6 @@
     },
     {
       "source": "google_news_ai",
-      "title": "The AI that uncovered more than 130,000 security flaws - Scientific American",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5\" target=\"_blank\">The AI that uncovered more than 130,000 security flaws</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scientific American</font>",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "Washington failed on AI safety all year. How Californians in Congress want to change that - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5\" target=\"_blank\">Washington failed on AI safety all year. How Californians in Congress want to change that</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
       "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5\" target=\"_blank\">‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
@@ -115,15 +160,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzItVm9fUmgxY1cyZkR0SzVEalhKbEJpTDAtbFAwMEs3YzgtVTNyd0VKN1YyYjl6ekEtWmFLdXFOX0JVendzQ1F0d2tnWG8wMVJfXzA0b3M2N3J4V1F5eU9tUjBJd2trQWZJb1hDWUVJdnpaMDhuZmJyZjRTS0dHeXdKVmxobkNGTXdrd0FmWDVULU80eGhmdUsxLWtxMTZkZ3dvTlY3NGtXUGMtSF9ENnNWTmtCQnBoOVFQcmxJUzc?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzItVm9fUmgxY1cyZkR0SzVEalhKbEJpTDAtbFAwMEs3YzgtVTNyd0VKN1YyYjl6ekEtWmFLdXFOX0JVendzQ1F0d2tnWG8wMVJfXzA0b3M2N3J4V1F5eU9tUjBJd2trQWZJb1hDWUVJdnpaMDhuZmJyZjRTS0dHeXdKVmxobkNGTXdrd0FmWDVULU80eGhmdUsxLWtxMTZkZ3dvTlY3NGtXUGMtSF9ENnNWTmtCQnBoOVFQcmxJUzc?oc=5\" target=\"_blank\">Küresel satın almalara yapay zeka damgası: İşlem hacmi 5,61 trilyon dolara ulaştı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dünya Gazetesi</font>",
       "published": "Sun, 27 Dec 2026 09:55:00 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Çin üniversitelerinde yapay zeka dönüşümü: 12 bin üniversite programı kapatıldı! En çok etkilenen sosyal bilimler oldu... - CNN Türk",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMnJ4Yjl5YmlZbHFEZUZaLWNxb25EVW9FNjJJYjZjSS14OWNMak5paXBHaHpST0VwN2hhVC1QQVpEQnVJempwSVg4ekt0SzhZRWZrbks1ZzZLVjZ5Wmt6WmRGOUp0emZaaGpmX3ljRDJlWEZPejRyWF9ETFZsV3hHMmhkNnR4V1BXRWJPSkpvRnRSOGM0UXQxczlBZFBfYmxvdHNORHBNb0hFU2xpYlVwdWo3a2g0RXVJLVpFUXFrQ0t4c1ZPZ2I0UGJmZG41dGlFdWoyU1BQZXJsOXV3OU5VdURTWEVxeW9FcHlIbg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMnJ4Yjl5YmlZbHFEZUZaLWNxb25EVW9FNjJJYjZjSS14OWNMak5paXBHaHpST0VwN2hhVC1QQVpEQnVJempwSVg4ekt0SzhZRWZrbks1ZzZLVjZ5Wmt6WmRGOUp0emZaaGpmX3ljRDJlWEZPejRyWF9ETFZsV3hHMmhkNnR4V1BXRWJPSkpvRnRSOGM0UXQxczlBZFBfYmxvdHNORHBNb0hFU2xpYlVwdWo3a2g0RXVJLVpFUXFrQ0t4c1ZPZ2I0UGJmZG41dGlFdWoyU1BQZXJsOXV3OU5VdURTWEVxeW9FcHlIbg?oc=5\" target=\"_blank\">Çin üniversitelerinde yapay zeka dönüşümü: 12 bin üniversite programı kapatıldı! En çok etkilenen sosyal bilimler oldu...</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN Türk</font>",
-      "published": "Sun, 27 Dec 2026 09:18:00 GMT",
       "score": 40,
       "region": "TR"
     },
@@ -155,15 +191,6 @@
       "region": "TR"
     },
     {
-      "source": "google_news_ai",
-      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5\" target=\"_blank\">North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "published": "Sun, 27 Dec 2026 07:01:04 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
       "source": "google_news_tr",
       "title": "Nvidia 2026'yı rekor gelir ve yeni yapay zeka platformuyla kapadı: Denetim baskısı artıyor - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRm1RYlBqUll1SnpPUkdkR3FpZGoxbnlyYXY3V1J1YkZWY2VsUEQ5Z3lRMkpqSkV6dm1lRU1DOVptcjdoQjBra1M5RDZTdEF5bTlpbWFUWW9QZHB0UFNXN1lyOXM3NHlhYVcxUW1LUXFVTDNtZkpmbXRyVHNPZzltVjFMbU1LNW9qVWxEZ0tDa0dPN1NQQktCRWJDenVMMVY5OWlBUGdwWXJvMF9ITU8zY0VvbFFjdWlLQUVyVG9jN1E?oc=5",
@@ -178,33 +205,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5\" target=\"_blank\">AI-powered hack hits over 50 Chinese payment firms, Caixin reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "published": "Sun, 27 Dec 2026 05:35:44 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5\" target=\"_blank\">AI may have solved one of math’s greatest mysteries, but no human understands the proof</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Science Daily</font>",
-      "published": "Sat, 26 Dec 2026 17:48:38 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5\" target=\"_blank\">An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "published": "Sat, 26 Dec 2026 15:30:00 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "Faith leaders warn AI personhood would harm society - NPR",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5\" target=\"_blank\">Faith leaders warn AI personhood would harm society</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
-      "published": "Fri, 25 Dec 2026 22:23:20 GMT",
       "score": 40,
       "region": "global"
     },

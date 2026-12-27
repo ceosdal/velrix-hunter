@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-27T15:11:46.859518+00:00`
+Generated at: `2026-12-27T20:28:21.222314+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,26 +8,30 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- d03322ba9764cb06 | webhook_primary | skipped | Güven ve kanıt | Galaxy Securities'ten Çin ve Hong Kong borsaları için yapay zeka ve temettü hisseleri vurgusu - Foreks.
-- a964949bd26ccf46 | webhook_primary | skipped | Güven ve kanıt | AI is done waiting for your prompts, heralding a new era - Axios
+- 7ac68c7b43b49b81 | webhook_primary | skipped | Trend reaksiyon | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
 
-Neden bazı fabrikalar aynı sorunu tek
-- fb4b70b51b20b575 | webhook_primary | skipped | Güven ve kanıt | Meriç’te İş Dünyasına Yapay Zeka Desteği - Edirne TV
+Aynı kayıp neden üç kez
+- 77e9d91ada12153b | webhook_primary | skipped | Trend reaksiyon | Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmi
+- 3077cc2ec06c0ac5 | webhook_primary | skipped | Trend reaksiyon | Looking Back: Why workers in India are training their AI robot replacements - NPR
 
-Türkiye’de en büyük para kaybı bazen en basit şey
-- d1c200038f30fe0f | webhook_primary | skipped | Güven ve kanıt | Yapay zeka satın alma piyasasını büyüttü: Teknolojide 1,44 trilyon dolarlık rekor - İstanbul Ticaret Ga
-- 782a31f75f4db002 | webhook_primary | skipped | Güven ve kanıt | YILIN KELİMELERİ: SLOPAGANDA (YAPAY ZEKA ÜRETİMİ ÇÖP PROPAGANDA) VE HUMAN (İNSAN) - Sanatatak
+3 slaytta problem–ç
+- 7a4472ad4637a06c | webhook_primary | skipped | Trend reaksiyon | What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine
 
-Bir fabr
-- 7e4d4e7aa0f830f0 | webhook_primary | skipped | Güven ve kanıt | Veri merkezlerinden talan merkezlerine: Yapay zeka doğayı tüketiyor - Yeni Yaşam Gazetesi
+Üretimde görünmeyen kayıp,
+- 2da41e417e5f9889 | webhook_primary | skipped | Trend reaksiyon | Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا
 
-Bu 5 hata RO
-- 9cabaedd62f54b95 | webhook_primary | skipped | Güven ve kanıt | AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune
+Türkiye’de en büyük para kaybı bazen en bas
+- e536e57a4e514a80 | webhook_primary | skipped | Trend reaksiyon | Can America beat China in open AI models? - The Economist
 
-3 slayt
-- cda75124d07a0697 | webhook_primary | skipped | Güven ve kanıt | Humans may soon be able to talk to wild animals, with help from AI. But should we? - NBC News
+Bu 5 hata ROI’yi sessizce bitiriyor.
 
-Üretimde
+Velri
+- 0d3f2b968f9d96c2 | webhook_primary | skipped | Trend reaksiyon | SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com
+
+Bir fabrika
+- d10067e8da569ba3 | webhook_primary | skipped | Trend reaksiyon | Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e
+
+Bir problem tekrar 
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
