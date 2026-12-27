@@ -1,6 +1,6 @@
 # Velrix Autosend Brief
 
-Generated at: `2026-12-27T15:31:01.612577+00:00`
+Generated at: `2026-12-27T15:45:47.425374+00:00`
 
 Sent: **0**
 Local-only skipped: **13**
