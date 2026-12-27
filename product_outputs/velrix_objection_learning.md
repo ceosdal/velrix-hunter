@@ -1,6 +1,6 @@
 # Velrix Objection Learning
 
-Generated at: `2026-12-27T04:15:54.698388+00:00`
+Generated at: `2026-12-27T04:31:18.593447+00:00`
 
 | Category | Hits | Recommended action |
 |---|---:|---|
