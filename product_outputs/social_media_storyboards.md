@@ -1,92 +1,92 @@
 # Social Storyboards
 
-## Trend reaksiyon | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
+## ROI ve kârlılık | More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE
 - format: short_video
-- trend: North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
-- cue: clean corporate pulse
+- trend: More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE
+- cue: industrial ambient
 
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3) Why it matters: zaman kaybını para kaybına çevirmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- 5) CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı
+## ROI ve kârlılık | Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi - Investing.com Türkiye
 - format: carousel
-- trend: Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı
+- trend: Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi - Investing.com Türkiye
 - cue: not applicable
 
-- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
-- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
+- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
+- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
+- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Trendi kopyalama, yorumla.
+- 6. CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Looking Back: Why workers in India are training their AI robot replacements - NPR
+## ROI ve kârlılık | Why I used AI in our holiday video for Yellow Scene - Yellow Scene Magazine
 - format: story
-- trend: Looking Back: Why workers in India are training their AI robot replacements - NPR
+- trend: Why I used AI in our holiday video for Yellow Scene - Yellow Scene Magazine
 - cue: soft background music
 
-- Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: globalde çalışan formu Türkiye’ye uyarlamak
-- Frame 3: viral formatı marka diline çevirmek
-- Frame 4: Trendi kopyalama, yorumla.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- Frame 3: verimlilik ile nakit etkisi
+- Frame 4: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine
+## ROI ve kârlılık | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
 - format: post
-- trend: What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine
+- trend: Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
 - cue: not applicable
 
 Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
-Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
+Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
 
-Trendi kopyalama, yorumla.
+Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا
+## ROI ve kârlılık | Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity' - Business Insider
 - format: short_video
-- trend: Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا
-- cue: industrial ambient
-
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
-
-## Trend reaksiyon | Can America beat China in open AI models? - The Economist
-- format: carousel
-- trend: Can America beat China in open AI models? - The Economist
-- cue: not applicable
-
-- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
-- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
-- 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Trendi kopyalama, yorumla.
-
-## Trend reaksiyon | SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com
-- format: short_video
-- trend: SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com
-- cue: industrial ambient
+- trend: Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity' - Business Insider
+- cue: minimal tech beat
 
 - 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3) Why it matters: zaman kaybını para kaybına çevirmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- 5) CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e
+## ROI ve kârlılık | Enstitü Sosyal'den çarpıcı rapor! Yapay zeka üniversiteleri kökten değiştiriyor: Diploma devri bitiyor mu? - A Haber
+- format: carousel
+- trend: Enstitü Sosyal'den çarpıcı rapor! Yapay zeka üniversiteleri kökten değiştiriyor: Diploma devri bitiyor mu? - A Haber
+- cue: not applicable
+
+- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
+- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
+- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 5. Sonuç: ölçülebilir kazanım
+- 6. CTA: Rakam konuşsun, varsayım değil.
+
+## ROI ve kârlılık | Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı - Anadolu Ajansı
+- format: short_video
+- trend: Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı - Anadolu Ajansı
+- cue: clean corporate pulse
+
+- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
+- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Rakam konuşsun, varsayım değil.
+
+## ROI ve kârlılık | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
 - format: post
-- trend: Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e
+- trend: North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
 - cue: not applicable
 
 Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
 
-Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
-Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
+Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
 
-Trendi kopyalama, yorumla.
+Rakam konuşsun, varsayım değil.
