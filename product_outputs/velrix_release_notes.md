@@ -1,6 +1,6 @@
 # Velrix Release Notes
 
-Generated at: `2026-12-28T02:15:49.959365+00:00`
+Generated at: `2026-12-28T02:31:21.612721+00:00`
 
 ## What changed
 - Product outputs are now generated directly from telemetry, research, and pilot signals.
