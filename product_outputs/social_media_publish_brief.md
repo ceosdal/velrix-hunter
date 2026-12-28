@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-28T05:28:10.390318+00:00`
+Generated at: `2026-12-28T18:45:34.687585+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,23 +8,26 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- d762f88a2501cdb2 | webhook_primary | skipped | ROI ve kârlılık | More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE
+- 32c1ffb9378e68ba | webhook_primary | skipped | Üretim operasyonları | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
 
-Bir fabrikanın e
-- 8489d136aebb6db2 | webhook_primary | skipped | ROI ve kârlılık | Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi - Investing.com Türk
-- ff50907ba5cccd77 | webhook_primary | skipped | ROI ve kârlılık | Why I used AI in our holiday video for Yellow Scene - Yellow Scene Magazine
+B
+- 50fcc787ad1ff7e2 | webhook_primary | skipped | Üretim operasyonları | AI and the Future of Research Communication - Communications of the ACM -
 
-Bugün hangi kayıp görünme
-- 71d19516c3ed3f36 | webhook_primary | skipped | ROI ve kârlılık | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+Bir operasyon platform
+- 671ac718d5033b38 | webhook_primary | skipped | Üretim operasyonları | We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
 
-Üretim
-- 37c8a7edbf2dd281 | webhook_primary | skipped | ROI ve kârlılık | Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity' - Business In
-- 87c1ce556b0cf7a4 | webhook_primary | skipped | ROI ve kârlılık | Enstitü Sosyal'den çarpıcı rapor! Yapay zeka üniversiteleri kökten değiştiriyor: Diploma devri bitiyor
-- fae90dbede3d3cc8 | webhook_primary | skipped | ROI ve kârlılık | Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı - Anadolu Ajansı
+Bugün hangi ka
+- cff44dcb3a4a49e8 | webhook_primary | skipped | Üretim operasyonları | Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
 
-- 1713081a4233fa5e | webhook_primary | skipped | ROI ve kârlılık | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
+Üretimde görün
+- f62a7f5ffad92962 | webhook_primary | skipped | Üretim operasyonları | Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews
+- 1a3443d6da37fa15 | webhook_primary | skipped | Üretim operasyonları | Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - W
+- 7b339602fbaf3c66 | webhook_primary | skipped | Üretim operasyonları | ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
 
-Bir problem tekrar ediy
+Doğru eşle
+- 0a5f0001ec5d67a7 | webhook_primary | skipped | Üretim operasyonları | Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
+
+Bir problem tekrar e
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.

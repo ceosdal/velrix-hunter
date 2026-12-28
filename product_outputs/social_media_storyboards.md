@@ -1,92 +1,92 @@
 # Social Storyboards
 
-## ROI ve kârlılık | More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE
+## Üretim operasyonları | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
 - format: short_video
-- trend: More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE
-- cue: industrial ambient
+- trend: Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+- cue: tight lofi
 
-- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi - Investing.com Türkiye
+## Üretim operasyonları | AI and the Future of Research Communication - Communications of the ACM -
 - format: carousel
-- trend: Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi - Investing.com Türkiye
+- trend: AI and the Future of Research Communication - Communications of the ACM -
 - cue: not applicable
 
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Why I used AI in our holiday video for Yellow Scene - Yellow Scene Magazine
+## Üretim operasyonları | We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
 - format: story
-- trend: Why I used AI in our holiday video for Yellow Scene - Yellow Scene Magazine
+- trend: We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
 - cue: soft background music
 
 - Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- Frame 3: verimlilik ile nakit etkisi
-- Frame 4: Rakam konuşsun, varsayım değil.
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+## Üretim operasyonları | Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
 - format: post
-- trend: Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+- trend: Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
 - cue: not applicable
 
 Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity' - Business Insider
+## Üretim operasyonları | Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com
 - format: short_video
-- trend: Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity' - Business Insider
-- cue: minimal tech beat
+- trend: Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com
+- cue: tight lofi
 
-- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Enstitü Sosyal'den çarpıcı rapor! Yapay zeka üniversiteleri kökten değiştiriyor: Diploma devri bitiyor mu? - A Haber
+## Üretim operasyonları | Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - Webrazzi
 - format: carousel
-- trend: Enstitü Sosyal'den çarpıcı rapor! Yapay zeka üniversiteleri kökten değiştiriyor: Diploma devri bitiyor mu? - A Haber
+- trend: Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - Webrazzi
 - cue: not applicable
 
-- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı - Anadolu Ajansı
+## Üretim operasyonları | ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
 - format: short_video
-- trend: Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı - Anadolu Ajansı
+- trend: ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
 - cue: clean corporate pulse
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
+## Üretim operasyonları | Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
 - format: post
-- trend: North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ
+- trend: Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
 - cue: not applicable
 
 Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
