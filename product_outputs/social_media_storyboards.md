@@ -1,92 +1,91 @@
 # Social Storyboards
 
-## Kurucu / build in public | Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
+## Güven ve kanıt | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
 - format: short_video
-- trend: Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
-- cue: tight lofi
+- trend: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
+- cue: industrial ambient
 
-- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
-- 2) Problem: ürünü sıfırdan kurmak
-- 3) Why it matters: 3 haftada önceliklendirme
+- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
+- 2) Problem: kanıta dayalı mesaj
+- 3) Why it matters: spam değil, değer
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+- 5) CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | What Michigan should learn from Utah’s AI prescription fight - Mackinac Center
+## Güven ve kanıt | Yapay zeka kalp krizini yıllar öncesinden tespit edebilecek - TRT Haber
 - format: carousel
-- trend: What Michigan should learn from Utah’s AI prescription fight - Mackinac Center
+- trend: Yapay zeka kalp krizini yıllar öncesinden tespit edebilecek - TRT Haber
 - cue: not applicable
 
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: ürünü sıfırdan kurmak
-- 3. Neden tekrar eder: 3 haftada önceliklendirme
-- 4. Ne yapıyoruz: neden bu niş seçildi
+- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
+- 2. Problem: kanıta dayalı mesaj
+- 3. Neden tekrar eder: spam değil, değer
+- 4. Ne yapıyoruz: profesyonel ve net iletişim
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Kuruluş hikâyesini sahaya bağla.
+- 6. CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | Get Ready for AI in Your Brain - WIRED
+## Güven ve kanıt | Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab
 - format: story
-- trend: Get Ready for AI in Your Brain - WIRED
+- trend: Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab
 - cue: soft background music
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: ürünü sıfırdan kurmak
-- Frame 3: neden bu niş seçildi
-- Frame 4: Kuruluş hikâyesini sahaya bağla.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: kanıta dayalı mesaj
+- Frame 3: profesyonel ve net iletişim
+- Frame 4: Önce güven, sonra teklif.
 
-## Kurucu / build in public | UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian
+## Güven ve kanıt | İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor - Bloomberght
 - format: post
-- trend: UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian
+- trend: İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor - Bloomberght
 - cue: not applicable
 
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Ürünü sıfırdan kurmak bugün neden önemli?
-Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
+Kanıta dayalı mesaj bugün neden önemli?
+Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
 
-Kuruluş hikâyesini sahaya bağla.
+Önce güven, sonra teklif.
 
-## Kurucu / build in public | As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
+## Güven ve kanıt | Microsoft AI'ın Üst Yöneticisi: Yapay zeka 2027 sonuna kadar herhangi bir insandan daha yetenekli olacak - TRT Haber
 - format: short_video
-- trend: As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
-- cue: tight lofi
+- trend: Microsoft AI'ın Üst Yöneticisi: Yapay zeka 2027 sonuna kadar herhangi bir insandan daha yetenekli olacak - TRT Haber
+- cue: industrial ambient
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: ürünü sıfırdan kurmak
-- 3) Why it matters: 3 haftada önceliklendirme
+- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
+- 2) Problem: kanıta dayalı mesaj
+- 3) Why it matters: spam değil, değer
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+- 5) CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | Yapay zeka bu yıl sınırları zorladı - Habertürk
+## Güven ve kanıt | Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti - NTV Haber
 - format: carousel
-- trend: Yapay zeka bu yıl sınırları zorladı - Habertürk
+- trend: Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti - NTV Haber
 - cue: not applicable
 
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: ürünü sıfırdan kurmak
-- 3. Neden tekrar eder: 3 haftada önceliklendirme
-- 4. Ne yapıyoruz: neden bu niş seçildi
+- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
+- 2. Problem: kanıta dayalı mesaj
+- 3. Neden tekrar eder: spam değil, değer
+- 4. Ne yapıyoruz: profesyonel ve net iletişim
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Kuruluş hikâyesini sahaya bağla.
+- 6. CTA: Önce güven, sonra teklif.
 
-## Kurucu / build in public | Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı - Webrazzi
-- format: short_video
-- trend: Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı - Webrazzi
-- cue: tight lofi
+## Güven ve kanıt | Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI - The Guardian
+- format: story
+- trend: Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI - The Guardian
+- cue: soft background music
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: ürünü sıfırdan kurmak
-- 3) Why it matters: 3 haftada önceliklendirme
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: kanıta dayalı mesaj
+- Frame 3: profesyonel ve net iletişim
+- Frame 4: Önce güven, sonra teklif.
 
-## Kurucu / build in public | The Misguided Government Rule Creating AI Blind Spots - WSJ
+## Güven ve kanıt | Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News
 - format: post
-- trend: The Misguided Government Rule Creating AI Blind Spots - WSJ
+- trend: Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News
 - cue: not applicable
 
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
 
-Ürünü sıfırdan kurmak bugün neden önemli?
-Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
+Kanıta dayalı mesaj bugün neden önemli?
+Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
 
-Kuruluş hikâyesini sahaya bağla.
+Önce güven, sonra teklif.
