@@ -1,22 +1,22 @@
 # Velrix Watchdog
 
-Generated at: `2026-12-29T16:42:03.833270+00:00`
+Generated at: `2026-12-29T22:27:21.390112+00:00`
 Severity: **red**
 
 ## Critical files
 | File | Status | Age (min) | Reason |
 |---|---|---:|---|
-| lead_expander.py | OK | 0.06 | fresh |
-| orchestrator.py | OK | 0.06 | fresh |
-| .github/workflows/velrix_hunter.yml | OK | 0.06 | fresh |
-| .github/workflows/velrix_watchdog.yml | OK | 0.06 | fresh |
-| buyers.csv | OK | 0.06 | fresh |
-| suppliers.csv | OK | 0.06 | fresh |
-| product_outputs/lead_pool.json | OK | 0.06 | fresh |
+| lead_expander.py | OK | 0.05 | fresh |
+| orchestrator.py | OK | 0.05 | fresh |
+| .github/workflows/velrix_hunter.yml | OK | 0.05 | fresh |
+| .github/workflows/velrix_watchdog.yml | OK | 0.05 | fresh |
+| buyers.csv | OK | 0.05 | fresh |
+| suppliers.csv | OK | 0.05 | fresh |
+| product_outputs/lead_pool.json | OK | 0.05 | fresh |
 | product_outputs/velrix_autosend_log.csv | MISSING |  | file missing |
 | product_outputs/velrix_reply_loop_updates.csv | MISSING |  | file missing |
-| product_outputs/velrix_control_tower.json | OK | 0.06 | fresh |
-| health_report.json | OK | 0.06 | fresh |
+| product_outputs/velrix_control_tower.json | OK | 0.05 | fresh |
+| health_report.json | OK | 0.05 | fresh |
 
 ## Summary
 - missing: 2
