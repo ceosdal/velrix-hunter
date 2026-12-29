@@ -1,6 +1,6 @@
 # Velrix Action Engine Brief
 
-Generated at: `2026-12-29T01:15:47.471884+00:00`
+Generated at: `2026-12-29T01:31:04.294656+00:00`
 
 Targets: **13**
 Actions: **65**
@@ -8,15 +8,15 @@ Actions: **65**
 ## Top priority actions
 | Company | Action | Priority | Due |
 |---|---|---:|---|
-| Cwm Engineering | followup | 94.4 | 2027-01-01 01:15 |
-| Hestra Teknik | followup | 94.4 | 2027-01-01 01:15 |
-| Fredriksons | followup | 94.4 | 2027-01-01 01:15 |
-| Cwm Engineering | crm_task | 94.4 | 2026-12-29 01:15 |
-| Hestra Teknik | crm_task | 94.4 | 2026-12-29 01:15 |
-| Fredriksons | crm_task | 94.4 | 2026-12-29 01:15 |
-| Claro Precision | followup | 81.8 | 2027-01-01 01:15 |
-| Industrialconnected | followup | 81.8 | 2027-01-01 01:15 |
-| Lm Ab | followup | 81.8 | 2027-01-01 01:15 |
-| Cncmanufacturing | followup | 81.8 | 2027-01-01 01:15 |
-| Claro Precision | crm_task | 81.8 | 2026-12-29 01:15 |
-| Industrialconnected | crm_task | 81.8 | 2026-12-29 01:15 |
+| Cwm Engineering | followup | 94.4 | 2027-01-01 01:31 |
+| Hestra Teknik | followup | 94.4 | 2027-01-01 01:31 |
+| Fredriksons | followup | 94.4 | 2027-01-01 01:31 |
+| Cwm Engineering | crm_task | 94.4 | 2026-12-29 01:31 |
+| Hestra Teknik | crm_task | 94.4 | 2026-12-29 01:31 |
+| Fredriksons | crm_task | 94.4 | 2026-12-29 01:31 |
+| Claro Precision | followup | 81.8 | 2027-01-01 01:31 |
+| Industrialconnected | followup | 81.8 | 2027-01-01 01:31 |
+| Lm Ab | followup | 81.8 | 2027-01-01 01:31 |
+| Cncmanufacturing | followup | 81.8 | 2027-01-01 01:31 |
+| Claro Precision | crm_task | 81.8 | 2026-12-29 01:31 |
+| Industrialconnected | crm_task | 81.8 | 2026-12-29 01:31 |
