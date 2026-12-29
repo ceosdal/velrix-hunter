@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-28T18:45:34.687585+00:00`
+Generated at: `2026-12-29T02:51:10.250230+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,26 +8,20 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 32c1ffb9378e68ba | webhook_primary | skipped | Üretim operasyonları | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+- 91db06093e96551d | webhook_primary | skipped | Alıcı–üretici eşleştirme | Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investin
+- fdf7222bb5ccfbdd | webhook_primary | skipped | Alıcı–üretici eşleştirme | Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entert
+- a3f069687ce330b7 | webhook_primary | skipped | Alıcı–üretici eşleştirme | İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
 
-B
-- 50fcc787ad1ff7e2 | webhook_primary | skipped | Üretim operasyonları | AI and the Future of Research Communication - Communications of the ACM -
+Aynı kayıp neden üç kez tek
+- fb5067b7d4eb8ae8 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
 
-Bir operasyon platform
-- 671ac718d5033b38 | webhook_primary | skipped | Üretim operasyonları | We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
+Üretimde gör
+- e17ddcebca2d34ea | webhook_primary | skipped | Alıcı–üretici eşleştirme | Agentic AI’s cybersecurity wake-up call for government - Federal News Network
 
-Bugün hangi ka
-- cff44dcb3a4a49e8 | webhook_primary | skipped | Üretim operasyonları | Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
-
-Üretimde görün
-- f62a7f5ffad92962 | webhook_primary | skipped | Üretim operasyonları | Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews
-- 1a3443d6da37fa15 | webhook_primary | skipped | Üretim operasyonları | Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - W
-- 7b339602fbaf3c66 | webhook_primary | skipped | Üretim operasyonları | ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
-
-Doğru eşle
-- 0a5f0001ec5d67a7 | webhook_primary | skipped | Üretim operasyonları | Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
-
-Bir problem tekrar e
+Türkiye’de en 
+- bac44c9b3e33a514 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regu
+- 03bc8efde41638ef | webhook_primary | skipped | Alıcı–üretici eşleştirme | Texas manufacturing activity accelerates despite weakening perceptions of general business ac
+- 7f7b6812054f7e94 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.

@@ -1,92 +1,92 @@
 # Social Storyboards
 
-## Üretim operasyonları | Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+## Alıcı–üretici eşleştirme | Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investing.com Türkiye
 - format: short_video
-- trend: Trump says he won’t sign AI chips export control bill but it will become law without him - PBS
+- trend: Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investing.com Türkiye
 - cue: tight lofi
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
+- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | AI and the Future of Research Communication - Communications of the ACM -
+## Alıcı–üretici eşleştirme | Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entertainment Weekly
 - format: carousel
-- trend: AI and the Future of Research Communication - Communications of the ACM -
+- trend: Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entertainment Weekly
 - cue: not applicable
 
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
-- format: story
-- trend: We Made Five Predictions About AI in 2026. Here's Our Report Card - Time Magazine
-- cue: soft background music
+## Alıcı–üretici eşleştirme | İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
+- format: short_video
+- trend: İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
+- cue: clean corporate pulse
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: duruşların maliyeti
-- Frame 3: vardiya devrinde bilgi kaybı
-- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
+- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
+## Alıcı–üretici eşleştirme | AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
 - format: post
-- trend: Çin’de yapay zeka hamlesi: Sosyal bilimler ve sanat bölümleri kapanıyor - Haber 7
+- trend: AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
 - cue: not applicable
 
 Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
 
-Bir sonraki vardiyada kaybı görünür yap.
+Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com
+## Alıcı–üretici eşleştirme | Agentic AI’s cybersecurity wake-up call for government - Federal News Network
 - format: short_video
-- trend: Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com
-- cue: tight lofi
+- trend: Agentic AI’s cybersecurity wake-up call for government - Federal News Network
+- cue: industrial ambient
 
-- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - Webrazzi
+## Alıcı–üretici eşleştirme | Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor
 - format: carousel
-- trend: Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor - Webrazzi
+- trend: Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor
 - cue: not applicable
 
 - 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
-- format: short_video
-- trend: ABD'nin yapay zeka altyapısı hızla büyüyor: 2028'e kadar beş katı aşacak - Foreks.com
-- cue: clean corporate pulse
+## Alıcı–üretici eşleştirme | Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas
+- format: story
+- trend: Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas
+- cue: soft background music
 
-- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- Frame 1: 3 slaytta problem–çözüm:
+- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
+- Frame 3: doğru firmaya doğru mail
+- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
+## Alıcı–üretici eşleştirme | Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar dolarlık giriş - Gazete Oksijen
 - format: post
-- trend: Çin'de yapay zeka için 81 maddelik yasa taslağı Meclis’e sunuldu - Ekonomim
+- trend: Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar dolarlık giriş - Gazete Oksijen
 - cue: not applicable
 
-Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
 
-Bir sonraki vardiyada kaybı görünür yap.
+Doğru eşiği bul, konuşmayı hızlandır.
