@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-29T02:51:10.250230+00:00`
+Generated at: `2026-12-29T12:08:17.853910+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,20 +8,34 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 91db06093e96551d | webhook_primary | skipped | Alıcı–üretici eşleştirme | Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investin
-- fdf7222bb5ccfbdd | webhook_primary | skipped | Alıcı–üretici eşleştirme | Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entert
-- a3f069687ce330b7 | webhook_primary | skipped | Alıcı–üretici eşleştirme | İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
+- 433aedd0ff0fd871 | webhook_primary | skipped | Kurucu / build in public | Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
 
-Aynı kayıp neden üç kez tek
-- fb5067b7d4eb8ae8 | webhook_primary | skipped | Alıcı–üretici eşleştirme | AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
+Bir fabrikanın en pah
+- c2f6fd7cababaaf3 | webhook_primary | skipped | Kurucu / build in public | What Michigan should learn from Utah’s AI prescription fight - Mackinac Center
 
-Üretimde gör
-- e17ddcebca2d34ea | webhook_primary | skipped | Alıcı–üretici eşleştirme | Agentic AI’s cybersecurity wake-up call for government - Federal News Network
+Doğru alıcıyı
+- 29902fce30252ae0 | webhook_primary | skipped | Kurucu / build in public | Get Ready for AI in Your Brain - WIRED
 
-Türkiye’de en 
-- bac44c9b3e33a514 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regu
-- 03bc8efde41638ef | webhook_primary | skipped | Alıcı–üretici eşleştirme | Texas manufacturing activity accelerates despite weakening perceptions of general business ac
-- 7f7b6812054f7e94 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar
+Bugün hangi kayıp görünmez?
+
+Velrix AI | Kurucu / bui
+- 42465856c3179734 | webhook_primary | skipped | Kurucu / build in public | UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian
+
+İyi otomas
+- d5a719a8e6d59b29 | webhook_primary | skipped | Kurucu / build in public | As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
+
+Tür
+- 70005b02b0aa8d1e | webhook_primary | skipped | Kurucu / build in public | Yapay zeka bu yıl sınırları zorladı - Habertürk
+
+Doğru alıcıyı bulmak neden bu kadar zor?
+
+Ve
+- d9c24d813f802627 | webhook_primary | skipped | Kurucu / build in public | Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı - Webrazzi
+
+Türkiye’d
+- e269e47c2f1be89a | webhook_primary | skipped | Kurucu / build in public | The Misguided Government Rule Creating AI Blind Spots - WSJ
+
+İyi otomasyon hız, kalite ve güv
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.

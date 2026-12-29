@@ -1,92 +1,92 @@
 # Social Storyboards
 
-## Alıcı–üretici eşleştirme | Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investing.com Türkiye
+## Kurucu / build in public | Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
 - format: short_video
-- trend: Küba saldırıları ve yapay zeka çip kısıtlamaları ABD borsalarını baskı altına aldı - Investing.com Türkiye
+- trend: Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
 - cue: tight lofi
 
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
-- 3) Why it matters: RFQ sinyalini kaçırmamak
+- 1) Hook: Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.
+- 2) Problem: ürünü sıfırdan kurmak
+- 3) Why it matters: 3 haftada önceliklendirme
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
+- 5) CTA: Kuruluş hikâyesini sahaya bağla.
 
-## Alıcı–üretici eşleştirme | Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entertainment Weekly
+## Kurucu / build in public | What Michigan should learn from Utah’s AI prescription fight - Mackinac Center
 - format: carousel
-- trend: Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism - Entertainment Weekly
+- trend: What Michigan should learn from Utah’s AI prescription fight - Mackinac Center
 - cue: not applicable
 
-- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
-- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
-- 4. Ne yapıyoruz: doğru firmaya doğru mail
+- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
+- 2. Problem: ürünü sıfırdan kurmak
+- 3. Neden tekrar eder: 3 haftada önceliklendirme
+- 4. Ne yapıyoruz: neden bu niş seçildi
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
+- 6. CTA: Kuruluş hikâyesini sahaya bağla.
 
-## Alıcı–üretici eşleştirme | İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
-- format: short_video
-- trend: İsrail ordusundan yapay zeka ve robotik hamlesi - Sözcü Gazetesi
-- cue: clean corporate pulse
-
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
-- 3) Why it matters: RFQ sinyalini kaçırmamak
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
-
-## Alıcı–üretici eşleştirme | AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
-- format: post
-- trend: AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch
-- cue: not applicable
-
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
-
-Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
-Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
-
-Doğru eşiği bul, konuşmayı hızlandır.
-
-## Alıcı–üretici eşleştirme | Agentic AI’s cybersecurity wake-up call for government - Federal News Network
-- format: short_video
-- trend: Agentic AI’s cybersecurity wake-up call for government - Federal News Network
-- cue: industrial ambient
-
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
-- 3) Why it matters: RFQ sinyalini kaçırmamak
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
-
-## Alıcı–üretici eşleştirme | Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor
-- format: carousel
-- trend: Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor
-- cue: not applicable
-
-- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
-- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
-- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
-- 4. Ne yapıyoruz: doğru firmaya doğru mail
-- 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
-
-## Alıcı–üretici eşleştirme | Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas
+## Kurucu / build in public | Get Ready for AI in Your Brain - WIRED
 - format: story
-- trend: Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas
+- trend: Get Ready for AI in Your Brain - WIRED
 - cue: soft background music
 
-- Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
-- Frame 3: doğru firmaya doğru mail
-- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: ürünü sıfırdan kurmak
+- Frame 3: neden bu niş seçildi
+- Frame 4: Kuruluş hikâyesini sahaya bağla.
 
-## Alıcı–üretici eşleştirme | Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar dolarlık giriş - Gazete Oksijen
+## Kurucu / build in public | UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian
 - format: post
-- trend: Yatırımcılar yapay zeka endişelerini geride bıraktı: Küresel hisse senedi fonlarına 54 milyar dolarlık giriş - Gazete Oksijen
+- trend: UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
-Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
+Ürünü sıfırdan kurmak bugün neden önemli?
+Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
 
-Doğru eşiği bul, konuşmayı hızlandır.
+Kuruluş hikâyesini sahaya bağla.
+
+## Kurucu / build in public | As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
+- format: short_video
+- trend: As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters
+- cue: tight lofi
+
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: ürünü sıfırdan kurmak
+- 3) Why it matters: 3 haftada önceliklendirme
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+
+## Kurucu / build in public | Yapay zeka bu yıl sınırları zorladı - Habertürk
+- format: carousel
+- trend: Yapay zeka bu yıl sınırları zorladı - Habertürk
+- cue: not applicable
+
+- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
+- 2. Problem: ürünü sıfırdan kurmak
+- 3. Neden tekrar eder: 3 haftada önceliklendirme
+- 4. Ne yapıyoruz: neden bu niş seçildi
+- 5. Sonuç: ölçülebilir kazanım
+- 6. CTA: Kuruluş hikâyesini sahaya bağla.
+
+## Kurucu / build in public | Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı - Webrazzi
+- format: short_video
+- trend: Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı - Webrazzi
+- cue: tight lofi
+
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: ürünü sıfırdan kurmak
+- 3) Why it matters: 3 haftada önceliklendirme
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Kuruluş hikâyesini sahaya bağla.
+
+## Kurucu / build in public | The Misguided Government Rule Creating AI Blind Spots - WSJ
+- format: post
+- trend: The Misguided Government Rule Creating AI Blind Spots - WSJ
+- cue: not applicable
+
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+
+Ürünü sıfırdan kurmak bugün neden önemli?
+Velrix AI burada neden bu niş seçildi yaklaşımını kullanıyor.
+
+Kuruluş hikâyesini sahaya bağla.
