@@ -1,91 +1,92 @@
 # Social Storyboards
 
-## Güven ve kanıt | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
+## Trend reaksiyon | Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs
 - format: short_video
-- trend: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
+- trend: Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs
+- cue: minimal tech beat
+
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - The Hollywood Reporter
+- format: carousel
+- trend: Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - The Hollywood Reporter
+- cue: not applicable
+
+- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
+- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
+- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
+- 5. Sonuç: ölçülebilir kazanım
+- 6. CTA: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | ABD'de yapay zeka devleri Kongre karşısına çıkacak: Musk, Altman ve Zuckerberg'e kritik çağrı - Foreks.com
+- format: short_video
+- trend: ABD'de yapay zeka devleri Kongre karşısına çıkacak: Musk, Altman ve Zuckerberg'e kritik çağrı - Foreks.com
+- cue: tight lofi
+
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters
+- format: post
+- trend: Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters
+- cue: not applicable
+
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+
+Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
+Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+
+Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay zeka kullanımıyla suçlanıyor - TRT Haber
+- format: short_video
+- trend: Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay zeka kullanımıyla suçlanıyor - TRT Haber
 - cue: industrial ambient
 
 - 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: kanıta dayalı mesaj
-- 3) Why it matters: spam değil, değer
+- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3) Why it matters: yurt dışındaki örneği lokalize etmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Önce güven, sonra teklif.
+- 5) CTA: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | Yapay zeka kalp krizini yıllar öncesinden tespit edebilecek - TRT Haber
+## Trend reaksiyon | Meta'nın yapay zeka şefinden çarpıcı itiraf: Teknoloji devleri ekonomiyi ele geçirebilir - Foreks.com
 - format: carousel
-- trend: Yapay zeka kalp krizini yıllar öncesinden tespit edebilecek - TRT Haber
+- trend: Meta'nın yapay zeka şefinden çarpıcı itiraf: Teknoloji devleri ekonomiyi ele geçirebilir - Foreks.com
 - cue: not applicable
 
-- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
-- 2. Problem: kanıta dayalı mesaj
-- 3. Neden tekrar eder: spam değil, değer
-- 4. Ne yapıyoruz: profesyonel ve net iletişim
+- 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
+- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
+- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Önce güven, sonra teklif.
+- 6. CTA: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab
+## Trend reaksiyon | Google says cutting-edge AI code stolen in Christmas hack - BBC
 - format: story
-- trend: Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab
+- trend: Google says cutting-edge AI code stolen in Christmas hack - BBC
 - cue: soft background music
 
-- Frame 1: Bugünün tek sorusu:
-- Frame 2: kanıta dayalı mesaj
-- Frame 3: profesyonel ve net iletişim
-- Frame 4: Önce güven, sonra teklif.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: globalde çalışan formu Türkiye’ye uyarlamak
+- Frame 3: viral formatı marka diline çevirmek
+- Frame 4: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor - Bloomberght
+## Trend reaksiyon | Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı - TRT Haber
 - format: post
-- trend: İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor - Bloomberght
+- trend: Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı - TRT Haber
 - cue: not applicable
 
 Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Kanıta dayalı mesaj bugün neden önemli?
-Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
+Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
+Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
 
-Önce güven, sonra teklif.
-
-## Güven ve kanıt | Microsoft AI'ın Üst Yöneticisi: Yapay zeka 2027 sonuna kadar herhangi bir insandan daha yetenekli olacak - TRT Haber
-- format: short_video
-- trend: Microsoft AI'ın Üst Yöneticisi: Yapay zeka 2027 sonuna kadar herhangi bir insandan daha yetenekli olacak - TRT Haber
-- cue: industrial ambient
-
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: kanıta dayalı mesaj
-- 3) Why it matters: spam değil, değer
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Önce güven, sonra teklif.
-
-## Güven ve kanıt | Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti - NTV Haber
-- format: carousel
-- trend: Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti - NTV Haber
-- cue: not applicable
-
-- 1. Başlık: Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?
-- 2. Problem: kanıta dayalı mesaj
-- 3. Neden tekrar eder: spam değil, değer
-- 4. Ne yapıyoruz: profesyonel ve net iletişim
-- 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Önce güven, sonra teklif.
-
-## Güven ve kanıt | Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI - The Guardian
-- format: story
-- trend: Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI - The Guardian
-- cue: soft background music
-
-- Frame 1: Bugünün tek sorusu:
-- Frame 2: kanıta dayalı mesaj
-- Frame 3: profesyonel ve net iletişim
-- Frame 4: Önce güven, sonra teklif.
-
-## Güven ve kanıt | Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News
-- format: post
-- trend: Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News
-- cue: not applicable
-
-Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
-
-Kanıta dayalı mesaj bugün neden önemli?
-Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
-
-Önce güven, sonra teklif.
+Trendi kopyalama, yorumla.
