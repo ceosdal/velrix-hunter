@@ -1,92 +1,91 @@
 # Social Storyboards
 
-## Trend reaksiyon | Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs
+## ROI ve kârlılık | ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows - Fortune
 - format: short_video
-- trend: Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs
-- cue: minimal tech beat
+- trend: ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows - Fortune
+- cue: tight lofi
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3) Why it matters: zaman kaybını para kaybına çevirmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- 5) CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - The Hollywood Reporter
+## ROI ve kârlılık | Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak' - Hürriyet
 - format: carousel
-- trend: Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - The Hollywood Reporter
+- trend: Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak' - Hürriyet
 - cue: not applicable
 
 - 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
-- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
+- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
+- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Trendi kopyalama, yorumla.
+- 6. CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | ABD'de yapay zeka devleri Kongre karşısına çıkacak: Musk, Altman ve Zuckerberg'e kritik çağrı - Foreks.com
-- format: short_video
-- trend: ABD'de yapay zeka devleri Kongre karşısına çıkacak: Musk, Altman ve Zuckerberg'e kritik çağrı - Foreks.com
-- cue: tight lofi
+## ROI ve kârlılık | AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+- format: story
+- trend: AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+- cue: soft background music
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- Frame 3: verimlilik ile nakit etkisi
+- Frame 4: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters
+## ROI ve kârlılık | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 - format: post
-- trend: Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters
+- trend: Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
-Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
+Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
 
-Trendi kopyalama, yorumla.
+Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay zeka kullanımıyla suçlanıyor - TRT Haber
+## ROI ve kârlılık | Meta'nın yapay zeka şefi, insana 'gerizekalı' dediği için özür diledi - Euronews.com
 - format: short_video
-- trend: Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay zeka kullanımıyla suçlanıyor - TRT Haber
+- trend: Meta'nın yapay zeka şefi, insana 'gerizekalı' dediği için özür diledi - Euronews.com
 - cue: industrial ambient
 
-- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
-- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3) Why it matters: zaman kaybını para kaybına çevirmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Trendi kopyalama, yorumla.
+- 5) CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Meta'nın yapay zeka şefinden çarpıcı itiraf: Teknoloji devleri ekonomiyi ele geçirebilir - Foreks.com
+## ROI ve kârlılık | Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor - Dünya Gazetesi
 - format: carousel
-- trend: Meta'nın yapay zeka şefinden çarpıcı itiraf: Teknoloji devleri ekonomiyi ele geçirebilir - Foreks.com
+- trend: Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor - Dünya Gazetesi
 - cue: not applicable
 
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
-- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
-- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
+- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
+- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Trendi kopyalama, yorumla.
+- 6. CTA: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Google says cutting-edge AI code stolen in Christmas hack - BBC
+## ROI ve kârlılık | Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI
 - format: story
-- trend: Google says cutting-edge AI code stolen in Christmas hack - BBC
+- trend: Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI
 - cue: soft background music
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: globalde çalışan formu Türkiye’ye uyarlamak
-- Frame 3: viral formatı marka diline çevirmek
-- Frame 4: Trendi kopyalama, yorumla.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
+- Frame 3: verimlilik ile nakit etkisi
+- Frame 4: Rakam konuşsun, varsayım değil.
 
-## Trend reaksiyon | Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı - TRT Haber
+## ROI ve kârlılık | Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor - Webrazzi
 - format: post
-- trend: Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı - TRT Haber
+- trend: Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor - Webrazzi
 - cue: not applicable
 
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
+İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
-Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
+Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
 
-Trendi kopyalama, yorumla.
+Rakam konuşsun, varsayım değil.

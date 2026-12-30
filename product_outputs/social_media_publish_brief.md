@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-30T05:37:17.049887+00:00`
+Generated at: `2026-12-30T15:53:35.930953+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,23 +8,28 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 5bf8a64653f704da | webhook_primary | skipped | Trend reaksiyon | Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıb
-- 029a6bfa32ebd3c5 | webhook_primary | skipped | Trend reaksiyon | Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - Th
-- 8ac6601c87138d3e | webhook_primary | skipped | Trend reaksiyon | ABD'de yapay zeka devleri Kongre karşısına çıkacak: Musk, Altman ve Zuckerberg'e kritik çağrı - Foreks
-- af688d65206bcf86 | webhook_primary | skipped | Trend reaksiyon | Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters
+- d7057502e2b3a4ba | webhook_primary | skipped | ROI ve kârlılık | ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows
+- cb6138d0613d27cd | webhook_primary | skipped | ROI ve kârlılık | Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak' - Hürriyet
 
-İyi otomasyon
-- abfe8b1f6bfd6ed1 | webhook_primary | skipped | Trend reaksiyon | Çok sayıda edebiyat ödülü kazanan Avustralyalı yazar, kapsamlı yapay zeka kullanımıyla suçlanıyor - TR
-- 1dc3851d304f4b28 | webhook_primary | skipped | Trend reaksiyon | Meta'nın yapay zeka şefinden çarpıcı itiraf: Teknoloji devleri ekonomiyi ele geçirebilir - Foreks.com
+Doğru alıcıyı bulmak neden b
+- 4950c478f88596f1 | webhook_primary | skipped | ROI ve kârlılık | AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - 
+- f67f519f9c437212 | webhook_primary | skipped | ROI ve kârlılık | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 
-- b6b49ae509da6d7c | webhook_primary | skipped | Trend reaksiyon | Google says cutting-edge AI code stolen in Christmas hack - BBC
+İyi oto
+- 97d01f9af6d4f04c | webhook_primary | skipped | ROI ve kârlılık | Meta'nın yapay zeka şefi, insana 'gerizekalı' dediği için özür diledi - Euronews.com
 
-Bugün hangi kayıp görünmez?
+Doğru eşleşme bu
+- bb0e6e84d8f315c5 | webhook_primary | skipped | ROI ve kârlılık | Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor - Dünya Gazetesi
 
-Velrix A
-- 808c343aaba9c79a | webhook_primary | skipped | Trend reaksiyon | Google'a siber saldırıda gelişmiş yapay zeka kodları çalındı - TRT Haber
+Bir
+- 42519d5cf8e54a1d | webhook_primary | skipped | ROI ve kârlılık | Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI
 
-Üretimde görünmeyen kayıp, k
+Bugünün tek sorusu:
+
+Velrix
+- 939c0021bfe1bf60 | webhook_primary | skipped | ROI ve kârlılık | Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor - Webrazzi
+
+İyi otomasyon h
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
