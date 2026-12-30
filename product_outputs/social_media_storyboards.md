@@ -1,91 +1,91 @@
 # Social Storyboards
 
-## ROI ve kârlılık | ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows - Fortune
+## Üretim operasyonları | AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
 - format: short_video
-- trend: ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows - Fortune
-- cue: tight lofi
+- trend: AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+- cue: industrial ambient
 
-- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak' - Hürriyet
+## Üretim operasyonları | EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters
 - format: carousel
-- trend: Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak' - Hürriyet
+- trend: EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters
 - cue: not applicable
 
 - 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+## Üretim operasyonları | Opinion | Five Democratic governors: Rein in AI before it’s too late - The Washington Post
 - format: story
-- trend: AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+- trend: Opinion | Five Democratic governors: Rein in AI before it’s too late - The Washington Post
 - cue: soft background music
 
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- Frame 3: verimlilik ile nakit etkisi
-- Frame 4: Rakam konuşsun, varsayım değil.
+- Frame 1: 3 slaytta problem–çözüm:
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
+## Üretim operasyonları | Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen
 - format: post
-- trend: Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
+- trend: Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen
 - cue: not applicable
 
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
+Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Meta'nın yapay zeka şefi, insana 'gerizekalı' dediği için özür diledi - Euronews.com
+## Üretim operasyonları | Fed tutanakları, yapay zeka finansmanı ve siber saldırılar - piyasaları neler etkiliyor? - Investing.com Türkiye
 - format: short_video
-- trend: Meta'nın yapay zeka şefi, insana 'gerizekalı' dediği için özür diledi - Euronews.com
+- trend: Fed tutanakları, yapay zeka finansmanı ve siber saldırılar - piyasaları neler etkiliyor? - Investing.com Türkiye
 - cue: industrial ambient
 
 - 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3) Why it matters: zaman kaybını para kaybına çevirmek
+- 2) Problem: duruşların maliyeti
+- 3) Why it matters: tekrar eden kayıp sebepleri
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Rakam konuşsun, varsayım değil.
+- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor - Dünya Gazetesi
+## Üretim operasyonları | Nomura: Yapay zeka yatırım döngüsü bitmedi, 2027 ve 2028'de yeni büyüme dalgası geliyor - Foreks.com
 - format: carousel
-- trend: Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor - Dünya Gazetesi
+- trend: Nomura: Yapay zeka yatırım döngüsü bitmedi, 2027 ve 2028'de yeni büyüme dalgası geliyor - Foreks.com
 - cue: not applicable
 
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- 3. Neden tekrar eder: zaman kaybını para kaybına çevirmek
-- 4. Ne yapıyoruz: verimlilik ile nakit etkisi
+- 2. Problem: duruşların maliyeti
+- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
+- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Rakam konuşsun, varsayım değil.
+- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI
+## Üretim operasyonları | 10 AI Predictions For 2027 - Forbes
 - format: story
-- trend: Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI
+- trend: 10 AI Predictions For 2027 - Forbes
 - cue: soft background music
 
-- Frame 1: Bugünün tek sorusu:
-- Frame 2: küçük iyileştirmenin büyük tasarrufa dönüşmesi
-- Frame 3: verimlilik ile nakit etkisi
-- Frame 4: Rakam konuşsun, varsayım değil.
+- Frame 1: 3 slaytta problem–çözüm:
+- Frame 2: duruşların maliyeti
+- Frame 3: vardiya devrinde bilgi kaybı
+- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
 
-## ROI ve kârlılık | Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor - Webrazzi
+## Üretim operasyonları | Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's
 - format: post
-- trend: Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor - Webrazzi
+- trend: Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Küçük iyileştirmenin büyük tasarrufa dönüşmesi bugün neden önemli?
-Velrix AI burada verimlilik ile nakit etkisi yaklaşımını kullanıyor.
+Duruşların maliyeti bugün neden önemli?
+Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
 
-Rakam konuşsun, varsayım değil.
+Bir sonraki vardiyada kaybı görünür yap.
