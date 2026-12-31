@@ -1,6 +1,6 @@
 # Velrix Meeting Pack
 
-Generated at: `2026-12-31T17:01:11.576312+00:00`
+Generated at: `2026-12-31T17:15:51.928681+00:00`
 
 ## Agenda
 1. Confirm pain point
@@ -24,15 +24,15 @@ Generated at: `2026-12-31T17:01:11.576312+00:00`
 ## Reference actions
 | Company | Action | Priority | Due |
 |---|---|---:|---|
-| Cwm Engineering | followup | 94.4 | 2027-01-03 17:01 |
-| Hestra Teknik | followup | 94.4 | 2027-01-03 17:01 |
-| Fredriksons | followup | 94.4 | 2027-01-03 17:01 |
-| Cwm Engineering | crm_task | 94.4 | 2026-12-31 17:01 |
-| Hestra Teknik | crm_task | 94.4 | 2026-12-31 17:01 |
-| Fredriksons | crm_task | 94.4 | 2026-12-31 17:01 |
-| Claro Precision | followup | 81.8 | 2027-01-03 17:01 |
-| Industrialconnected | followup | 81.8 | 2027-01-03 17:01 |
-| Lm Ab | followup | 81.8 | 2027-01-03 17:01 |
-| Cncmanufacturing | followup | 81.8 | 2027-01-03 17:01 |
-| Claro Precision | crm_task | 81.8 | 2026-12-31 17:01 |
-| Industrialconnected | crm_task | 81.8 | 2026-12-31 17:01 |
+| Cwm Engineering | followup | 94.4 | 2027-01-03 17:15 |
+| Hestra Teknik | followup | 94.4 | 2027-01-03 17:15 |
+| Fredriksons | followup | 94.4 | 2027-01-03 17:15 |
+| Cwm Engineering | crm_task | 94.4 | 2026-12-31 17:15 |
+| Hestra Teknik | crm_task | 94.4 | 2026-12-31 17:15 |
+| Fredriksons | crm_task | 94.4 | 2026-12-31 17:15 |
+| Claro Precision | followup | 81.8 | 2027-01-03 17:15 |
+| Industrialconnected | followup | 81.8 | 2027-01-03 17:15 |
+| Lm Ab | followup | 81.8 | 2027-01-03 17:15 |
+| Cncmanufacturing | followup | 81.8 | 2027-01-03 17:15 |
+| Claro Precision | crm_task | 81.8 | 2026-12-31 17:15 |
+| Industrialconnected | crm_task | 81.8 | 2026-12-31 17:15 |
