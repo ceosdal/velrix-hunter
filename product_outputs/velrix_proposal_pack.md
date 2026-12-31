@@ -1,6 +1,6 @@
 # Velrix Proposal Pack
 
-Generated at: `2026-12-31T11:01:31.858460+00:00`
+Generated at: `2026-12-31T11:15:49.653338+00:00`
 
 ## Proposal structure
 - Problem
@@ -25,15 +25,15 @@ Generated at: `2026-12-31T11:01:31.858460+00:00`
 ## Reference actions
 | Company | Action | Priority | Due |
 |---|---|---:|---|
-| Cwm Engineering | followup | 94.4 | 2027-01-03 11:01 |
-| Hestra Teknik | followup | 94.4 | 2027-01-03 11:01 |
-| Fredriksons | followup | 94.4 | 2027-01-03 11:01 |
-| Cwm Engineering | crm_task | 94.4 | 2026-12-31 11:01 |
-| Hestra Teknik | crm_task | 94.4 | 2026-12-31 11:01 |
-| Fredriksons | crm_task | 94.4 | 2026-12-31 11:01 |
-| Claro Precision | followup | 81.8 | 2027-01-03 11:01 |
-| Industrialconnected | followup | 81.8 | 2027-01-03 11:01 |
-| Lm Ab | followup | 81.8 | 2027-01-03 11:01 |
-| Cncmanufacturing | followup | 81.8 | 2027-01-03 11:01 |
-| Claro Precision | crm_task | 81.8 | 2026-12-31 11:01 |
-| Industrialconnected | crm_task | 81.8 | 2026-12-31 11:01 |
+| Cwm Engineering | followup | 94.4 | 2027-01-03 11:15 |
+| Hestra Teknik | followup | 94.4 | 2027-01-03 11:15 |
+| Fredriksons | followup | 94.4 | 2027-01-03 11:15 |
+| Cwm Engineering | crm_task | 94.4 | 2026-12-31 11:15 |
+| Hestra Teknik | crm_task | 94.4 | 2026-12-31 11:15 |
+| Fredriksons | crm_task | 94.4 | 2026-12-31 11:15 |
+| Claro Precision | followup | 81.8 | 2027-01-03 11:15 |
+| Industrialconnected | followup | 81.8 | 2027-01-03 11:15 |
+| Lm Ab | followup | 81.8 | 2027-01-03 11:15 |
+| Cncmanufacturing | followup | 81.8 | 2027-01-03 11:15 |
+| Claro Precision | crm_task | 81.8 | 2026-12-31 11:15 |
+| Industrialconnected | crm_task | 81.8 | 2026-12-31 11:15 |
