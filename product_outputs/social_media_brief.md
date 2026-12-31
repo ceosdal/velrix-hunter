@@ -1,30 +1,30 @@
 # Social Media Autopilot Brief
 
-Generated at: `2026-12-31T05:38:37.772112+00:00`
+Generated at: `2026-12-31T16:07:03.699098+00:00`
 Brand: **Velrix AI**
 Recent items remembered: **80**
 
 ## Top trends
-- [google_news_ai] Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ (global)
-- [google_news_ai] Microsoft AI chief's 2027 predictions read like science fiction - Mashable (global)
-- [google_news_ai] This one number explains fears of the AI boom going bust - The Washington Post (global)
-- [google_news_tr] Ödüllü yazarın öyküleri yapay zeka şüphesiyle dergiden kaldırıldı - Diken (TR)
 - [google_news_ai] Nobody asked for this AI future - Silver Bulletin (global)
-- [google_news_tr] Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen (TR)
-- [google_news_ai] 10 AI Predictions For 2027 - Forbes (global)
-- [google_news_tr] Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü (TR)
 - [google_news_ai] Hacker steals Google's powerful AI code, feds search for attacker - NPR (global)
-- [google_news_ai] Meta AI chief apologizes for using a slur at private event - PBS (global)
+- [google_news_ai] The Year of A.I. Acceleration - The New Yorker (global)
+- [google_news_tr] Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC (TR)
+- [google_news_ai] AI-powered approach could unlock more powerful magnets for fusion energy - MIT News (global)
+- [google_news_tr] Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe (TR)
+- [google_news_tr] Meta yapay zeka şefinin ses kaydı sızdı: "Yapay zeka, geri zekalı insanların yerini alacak" - Gazete Oksijen (TR)
+- [google_news_ai] US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive (global)
+- [google_news_tr] ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi - Anadolu Ajansı (TR)
+- [google_news_tr] Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu - NTV Haber (TR)
 
 ## Planned content
-- 2026-12-31 / morning / short_video / Alıcı–üretici eşleştirme | Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ / score 100
-- 2026-12-31 / midday / carousel / Alıcı–üretici eşleştirme | Microsoft AI chief's 2027 predictions read like science fiction - Mashable / score 100
-- 2027-01-01 / evening / story / Alıcı–üretici eşleştirme | This one number explains fears of the AI boom going bust - The Washington Post / score 100
-- 2027-01-01 / bonus / post / Alıcı–üretici eşleştirme | Ödüllü yazarın öyküleri yapay zeka şüphesiyle dergiden kaldırıldı - Diken / score 100
-- 2027-01-02 / morning / short_video / Alıcı–üretici eşleştirme | Nobody asked for this AI future - Silver Bulletin / score 100
-- 2027-01-02 / midday / carousel / Alıcı–üretici eşleştirme | Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen / score 100
-- 2027-01-03 / evening / story / Alıcı–üretici eşleştirme | 10 AI Predictions For 2027 - Forbes / score 100
-- 2027-01-03 / bonus / post / Alıcı–üretici eşleştirme | Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü / score 100
+- 2026-12-31 / morning / short_video / Kurucu / build in public | Nobody asked for this AI future - Silver Bulletin / score 100
+- 2026-12-31 / midday / carousel / Kurucu / build in public | Hacker steals Google's powerful AI code, feds search for attacker - NPR / score 100
+- 2027-01-01 / evening / story / Kurucu / build in public | The Year of A.I. Acceleration - The New Yorker / score 100
+- 2027-01-01 / bonus / post / Kurucu / build in public | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC / score 100
+- 2027-01-02 / morning / short_video / Kurucu / build in public | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News / score 100
+- 2027-01-02 / midday / carousel / Kurucu / build in public | Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe / score 100
+- 2027-01-03 / evening / short_video / Kurucu / build in public | Meta yapay zeka şefinin ses kaydı sızdı: "Yapay zeka, geri zekalı insanların yerini alacak" - Gazete Oksijen / score 100
+- 2027-01-03 / bonus / post / Kurucu / build in public | US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive / score 100
 
 ## Rules
 - Never repeat an intro if similarity is high.

@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-31T05:38:37.854653+00:00`
+Generated at: `2026-12-31T16:07:03.776110+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,30 +8,28 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 4aefdd457cdea5ee | webhook_primary | skipped | Alıcı–üretici eşleştirme | Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ
+- d307f97f72614c0d | webhook_primary | skipped | Kurucu / build in public | Nobody asked for this AI future - Silver Bulletin
 
-Bu sistem olmasa her vardiya aynı ha
-- 6e21c8df06006287 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Microsoft AI chief's 2027 predictions read like science fiction - Mashable
+Doğru eşleşme bulunmazsa, iyi üretim bile 
+- ffbb97f7da2888fd | webhook_primary | skipped | Kurucu / build in public | Hacker steals Google's powerful AI code, feds search for attacker - NPR
 
-Bu 5 hata ROI’yi 
-- 9a3d3f2312f6fe62 | webhook_primary | skipped | Alıcı–üretici eşleştirme | This one number explains fears of the AI boom going bust - The Washington Post
+Neden bazı fabrikala
+- adb6c3f0ee546d5d | webhook_primary | skipped | Kurucu / build in public | The Year of A.I. Acceleration - The New Yorker
 
-Bugünün tek s
-- 0bbb062de98d93c4 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Ödüllü yazarın öyküleri yapay zeka şüphesiyle dergiden kaldırıldı - Diken
+Bugün hangi kayıp görünmez?
 
-Bir problem tekrar
-- 57a74d4d0a9ed19f | webhook_primary | skipped | Alıcı–üretici eşleştirme | Nobody asked for this AI future - Silver Bulletin
+Velrix AI | Kuru
+- 5984f03b578922e9 | webhook_primary | skipped | Kurucu / build in public | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
 
-Bu sistem olmasa her vardiya aynı hatayı y
-- b18c9d3f7f56a081 | webhook_primary | skipped | Alıcı–üretici eşleştirme | Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete 
-- 806cf6a831438105 | webhook_primary | skipped | Alıcı–üretici eşleştirme | 10 AI Predictions For 2027 - Forbes
+Üretimde görünmeyen ka
+- 6c408fccf6a3e7ad | webhook_primary | skipped | Kurucu / build in public | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News
 
-3 slaytta problem–çözüm:
+Bir fabr
+- 33c7b5947bd41a0d | webhook_primary | skipped | Kurucu / build in public | Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe
 
-Velrix AI | Alıcı–üretici eşle
-- fd08d497ccb9271a | webhook_primary | skipped | Alıcı–üretici eşleştirme | Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü
-
-İyi otomas
+Doğru alıcıyı b
+- 303dffa8abefac0e | webhook_primary | skipped | Kurucu / build in public | Meta yapay zeka şefinin ses kaydı sızdı: "Yapay zeka, geri zekalı insanların yerini alacak" -
+- 0abd1d7b158ac1d6 | webhook_primary | skipped | Kurucu / build in public | US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecur
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.

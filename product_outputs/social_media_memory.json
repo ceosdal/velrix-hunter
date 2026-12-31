@@ -1,102 +1,6 @@
 {
   "recent_items": [
     {
-      "item_id": "7ac68c7b43b49b81",
-      "title": "Trend reaksiyon | North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
-      "hook": "Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ\nKısa, net ve sahada uygulanabilir.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "short_video",
-      "trend_title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
-      "trend_source": "google_news_ai",
-      "created_at": "2026-12-27T20:28:21.101003+00:00"
-    },
-    {
-      "item_id": "77e9d91ada12153b",
-      "title": "Trend reaksiyon | Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı",
-      "hook": "Bu 5 hata ROI’yi sessizce bitiriyor.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı\nKaydır, problem → çözüm → aksiyon akışını gör.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "carousel",
-      "trend_title": "Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor - Anadolu Ajansı",
-      "trend_source": "google_news_tr",
-      "created_at": "2026-12-27T20:28:21.101020+00:00"
-    },
-    {
-      "item_id": "3077cc2ec06c0ac5",
-      "title": "Trend reaksiyon | Looking Back: Why workers in India are training their AI robot replacements - NPR",
-      "hook": "3 slaytta problem–çözüm:",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: Looking Back: Why workers in India are training their AI robot replacements - NPR\nBugünün 3 slaytlık hızlı notu.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "story",
-      "trend_title": "Looking Back: Why workers in India are training their AI robot replacements - NPR",
-      "trend_source": "google_news_ai",
-      "created_at": "2026-12-27T20:28:21.101023+00:00"
-    },
-    {
-      "item_id": "7a4472ad4637a06c",
-      "title": "Trend reaksiyon | What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine",
-      "hook": "Üretimde görünmeyen kayıp, kârlılığı sessizce yer.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine\n\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "post",
-      "trend_title": "What AI Can Now Do in Law: The Example of Case Summaries - Reason Magazine",
-      "trend_source": "google_news_ai",
-      "created_at": "2026-12-27T20:28:21.101025+00:00"
-    },
-    {
-      "item_id": "2da41e417e5f9889",
-      "title": "Trend reaksiyon | Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا",
-      "hook": "Türkiye’de en büyük para kaybı bazen en basit şeydir.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا\nKısa, net ve sahada uygulanabilir.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "short_video",
-      "trend_title": "Asya’da Yapay Zeka Destekli Siber Saldırılar Arttı - سانا",
-      "trend_source": "google_news_tr",
-      "created_at": "2026-12-27T20:28:21.101027+00:00"
-    },
-    {
-      "item_id": "e536e57a4e514a80",
-      "title": "Trend reaksiyon | Can America beat China in open AI models? - The Economist",
-      "hook": "Bu 5 hata ROI’yi sessizce bitiriyor.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: Can America beat China in open AI models? - The Economist\nKaydır, problem → çözüm → aksiyon akışını gör.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "carousel",
-      "trend_title": "Can America beat China in open AI models? - The Economist",
-      "trend_source": "google_news_ai",
-      "created_at": "2026-12-27T20:28:21.101029+00:00"
-    },
-    {
-      "item_id": "0d3f2b968f9d96c2",
-      "title": "Trend reaksiyon | SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com",
-      "hook": "Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com\nKısa, net ve sahada uygulanabilir.\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "short_video",
-      "trend_title": "SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı - Foreks.com",
-      "trend_source": "google_news_tr",
-      "created_at": "2026-12-27T20:28:21.101030+00:00"
-    },
-    {
-      "item_id": "d10067e8da569ba3",
-      "title": "Trend reaksiyon | Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e",
-      "hook": "Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.",
-      "caption": "Velrix AI | Trend reaksiyon\nTrend: Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e\n\nTrendi kopyalama, yorumla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
-      "pillar_id": "trend_reaction",
-      "pillar_label": "Trend reaksiyon",
-      "format_kind": "post",
-      "trend_title": "Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek - CNBC-e",
-      "trend_source": "google_news_tr",
-      "created_at": "2026-12-27T20:28:21.101032+00:00"
-    },
-    {
       "item_id": "d762f88a2501cdb2",
       "title": "ROI ve kârlılık | More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE",
       "hook": "Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.",
@@ -959,21 +863,117 @@
       "trend_title": "Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü",
       "trend_source": "google_news_tr",
       "created_at": "2026-12-31T05:38:37.770449+00:00"
+    },
+    {
+      "item_id": "d307f97f72614c0d",
+      "title": "Kurucu / build in public | Nobody asked for this AI future - Silver Bulletin",
+      "hook": "Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: Nobody asked for this AI future - Silver Bulletin\nKısa, net ve sahada uygulanabilir.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "short_video",
+      "trend_title": "Nobody asked for this AI future - Silver Bulletin",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-31T16:07:03.697805+00:00"
+    },
+    {
+      "item_id": "ffbb97f7da2888fd",
+      "title": "Kurucu / build in public | Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+      "hook": "Neden bazı fabrikalar aynı sorunu tekrar tekrar yaşıyor?",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: Hacker steals Google's powerful AI code, feds search for attacker - NPR\nKaydır, problem → çözüm → aksiyon akışını gör.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "carousel",
+      "trend_title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-31T16:07:03.697822+00:00"
+    },
+    {
+      "item_id": "adb6c3f0ee546d5d",
+      "title": "Kurucu / build in public | The Year of A.I. Acceleration - The New Yorker",
+      "hook": "Bugün hangi kayıp görünmez?",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: The Year of A.I. Acceleration - The New Yorker\nBugünün 3 slaytlık hızlı notu.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "story",
+      "trend_title": "The Year of A.I. Acceleration - The New Yorker",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-31T16:07:03.697825+00:00"
+    },
+    {
+      "item_id": "5984f03b578922e9",
+      "title": "Kurucu / build in public | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC",
+      "hook": "Üretimde görünmeyen kayıp, kârlılığı sessizce yer.",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC\n\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "post",
+      "trend_title": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-31T16:07:03.697826+00:00"
+    },
+    {
+      "item_id": "6c408fccf6a3e7ad",
+      "title": "Kurucu / build in public | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News",
+      "hook": "Bir fabrikanın en pahalı hatası çoğu zaman görünmeyen hatadır.",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: AI-powered approach could unlock more powerful magnets for fusion energy - MIT News\nKısa, net ve sahada uygulanabilir.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "short_video",
+      "trend_title": "AI-powered approach could unlock more powerful magnets for fusion energy - MIT News",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-31T16:07:03.697828+00:00"
+    },
+    {
+      "item_id": "33c7b5947bd41a0d",
+      "title": "Kurucu / build in public | Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe",
+      "hook": "Doğru alıcıyı bulmak neden bu kadar zor?",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe\nKaydır, problem → çözüm → aksiyon akışını gör.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "carousel",
+      "trend_title": "Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-31T16:07:03.697830+00:00"
+    },
+    {
+      "item_id": "303dffa8abefac0e",
+      "title": "Kurucu / build in public | Meta yapay zeka şefinin ses kaydı sızdı: \"Yapay zeka, geri zekalı insanların yerini alacak\" - Gazete Oksijen",
+      "hook": "Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: Meta yapay zeka şefinin ses kaydı sızdı: \"Yapay zeka, geri zekalı insanların yerini alacak\" - Gazete Oksijen\nKısa, net ve sahada uygulanabilir.\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "short_video",
+      "trend_title": "Meta yapay zeka şefinin ses kaydı sızdı: \"Yapay zeka, geri zekalı insanların yerini alacak\" - Gazete Oksijen",
+      "trend_source": "google_news_tr",
+      "created_at": "2026-12-31T16:07:03.697832+00:00"
+    },
+    {
+      "item_id": "0abd1d7b158ac1d6",
+      "title": "Kurucu / build in public | US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive",
+      "hook": "İyi otomasyon hız, kalite ve güveni aynı anda artırır.",
+      "caption": "Velrix AI | Kurucu / build in public\nTrend: US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive\n\nKuruluş hikâyesini sahaya bağla.\n\n#VelrixAI #Manufacturing #AI #Industry40",
+      "pillar_id": "founder_build",
+      "pillar_label": "Kurucu / build in public",
+      "format_kind": "post",
+      "trend_title": "US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive",
+      "trend_source": "google_news_ai",
+      "created_at": "2026-12-31T16:07:03.697834+00:00"
     }
   ],
   "format_counts": {
-    "short_video": 55,
-    "carousel": 42,
-    "story": 29,
-    "post": 42
+    "short_video": 58,
+    "carousel": 44,
+    "story": 30,
+    "post": 44
   },
   "pillar_counts": {
     "roi_story": 29,
     "trend_reaction": 27,
     "manufacturing_ops": 32,
     "buyer_supplier": 32,
-    "founder_build": 24,
+    "founder_build": 32,
     "trust_proof": 24
   },
-  "last_run_at": "2026-12-31T05:38:37.770467+00:00"
+  "last_run_at": "2026-12-31T16:07:03.697846+00:00"
 }
