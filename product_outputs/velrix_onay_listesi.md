@@ -1,4 +1,4 @@
-# Velrix Hunter — Günlük Onay & Outreach Listesi (31.12.2026 03:45)
+# Velrix Hunter — Günlük Onay & Outreach Listesi (31.12.2026 04:01)
 
 - **Toplam hazır lead:** 29 (dizin/gürültü hariç: **24**)
 - **Temiz TR tedarikçi:** 12
