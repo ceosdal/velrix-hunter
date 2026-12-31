@@ -1,91 +1,91 @@
 # Social Storyboards
 
-## Üretim operasyonları | AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+## Alıcı–üretici eşleştirme | Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ
 - format: short_video
-- trend: AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian
+- trend: Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ
 - cue: industrial ambient
 
-- 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
+- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters
+## Alıcı–üretici eşleştirme | Microsoft AI chief's 2027 predictions read like science fiction - Mashable
 - format: carousel
-- trend: EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters
+- trend: Microsoft AI chief's 2027 predictions read like science fiction - Mashable
 - cue: not applicable
 
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Opinion | Five Democratic governors: Rein in AI before it’s too late - The Washington Post
+## Alıcı–üretici eşleştirme | This one number explains fears of the AI boom going bust - The Washington Post
 - format: story
-- trend: Opinion | Five Democratic governors: Rein in AI before it’s too late - The Washington Post
+- trend: This one number explains fears of the AI boom going bust - The Washington Post
 - cue: soft background music
 
-- Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: duruşların maliyeti
-- Frame 3: vardiya devrinde bilgi kaybı
-- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
+- Frame 1: Bugünün tek sorusu:
+- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
+- Frame 3: doğru firmaya doğru mail
+- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen
+## Alıcı–üretici eşleştirme | Ödüllü yazarın öyküleri yapay zeka şüphesiyle dergiden kaldırıldı - Diken
 - format: post
+- trend: Ödüllü yazarın öyküleri yapay zeka şüphesiyle dergiden kaldırıldı - Diken
+- cue: not applicable
+
+Bir problem tekrar ediyorsa, çoğu zaman veri değil akış eksiktir.
+
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
+
+Doğru eşiği bul, konuşmayı hızlandır.
+
+## Alıcı–üretici eşleştirme | Nobody asked for this AI future - Silver Bulletin
+- format: short_video
+- trend: Nobody asked for this AI future - Silver Bulletin
+- cue: clean corporate pulse
+
+- 1) Hook: Bu sistem olmasa her vardiya aynı hatayı yeniden keşfeder.
+- 2) Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3) Why it matters: RFQ sinyalini kaçırmamak
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Doğru eşiği bul, konuşmayı hızlandır.
+
+## Alıcı–üretici eşleştirme | Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen
+- format: carousel
 - trend: Google'ın en yeni yapay zeka modelleri hacklendi: Saldırı hakkında neler biliniyor? - Gazete Oksijen
 - cue: not applicable
 
-Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
-
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
-
-Bir sonraki vardiyada kaybı görünür yap.
-
-## Üretim operasyonları | Fed tutanakları, yapay zeka finansmanı ve siber saldırılar - piyasaları neler etkiliyor? - Investing.com Türkiye
-- format: short_video
-- trend: Fed tutanakları, yapay zeka finansmanı ve siber saldırılar - piyasaları neler etkiliyor? - Investing.com Türkiye
-- cue: industrial ambient
-
-- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
-- 2) Problem: duruşların maliyeti
-- 3) Why it matters: tekrar eden kayıp sebepleri
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Bir sonraki vardiyada kaybı görünür yap.
-
-## Üretim operasyonları | Nomura: Yapay zeka yatırım döngüsü bitmedi, 2027 ve 2028'de yeni büyüme dalgası geliyor - Foreks.com
-- format: carousel
-- trend: Nomura: Yapay zeka yatırım döngüsü bitmedi, 2027 ve 2028'de yeni büyüme dalgası geliyor - Foreks.com
-- cue: not applicable
-
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: duruşların maliyeti
-- 3. Neden tekrar eder: tekrar eden kayıp sebepleri
-- 4. Ne yapıyoruz: vardiya devrinde bilgi kaybı
+- 2. Problem: Türkiye üreticisini Avrupa alıcısına bağlamak
+- 3. Neden tekrar eder: RFQ sinyalini kaçırmamak
+- 4. Ne yapıyoruz: doğru firmaya doğru mail
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Bir sonraki vardiyada kaybı görünür yap.
+- 6. CTA: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | 10 AI Predictions For 2027 - Forbes
+## Alıcı–üretici eşleştirme | 10 AI Predictions For 2027 - Forbes
 - format: story
 - trend: 10 AI Predictions For 2027 - Forbes
 - cue: soft background music
 
 - Frame 1: 3 slaytta problem–çözüm:
-- Frame 2: duruşların maliyeti
-- Frame 3: vardiya devrinde bilgi kaybı
-- Frame 4: Bir sonraki vardiyada kaybı görünür yap.
+- Frame 2: Türkiye üreticisini Avrupa alıcısına bağlamak
+- Frame 3: doğru firmaya doğru mail
+- Frame 4: Doğru eşiği bul, konuşmayı hızlandır.
 
-## Üretim operasyonları | Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's
+## Alıcı–üretici eşleştirme | Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü
 - format: post
-- trend: Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's
+- trend: Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü
 - cue: not applicable
 
 İyi otomasyon hız, kalite ve güveni aynı anda artırır.
 
-Duruşların maliyeti bugün neden önemli?
-Velrix AI burada vardiya devrinde bilgi kaybı yaklaşımını kullanıyor.
+Türkiye üreticisini avrupa alıcısına bağlamak bugün neden önemli?
+Velrix AI burada doğru firmaya doğru mail yaklaşımını kullanıyor.
 
-Bir sonraki vardiyada kaybı görünür yap.
+Doğru eşiği bul, konuşmayı hızlandır.
