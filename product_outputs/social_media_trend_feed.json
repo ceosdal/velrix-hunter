@@ -1,15 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:21:05.505379+00:00",
+  "generated_at": "2027-01-01T22:00:32.352368+00:00",
   "trends": [
-    {
-      "source": "google_news_ai",
-      "title": "Nobody asked for this AI future - Silver Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVjVqZXhrR1JCSXNwbExtUTYtV0VXcnZSUEJTRTcxQl8zTkZxWDcySElkYnQ1MklPalZLSzdyaFNmeUtjTGIwbjBwczJ4bzRCTXVhSVRCb1RudjluWkRWdzNvTzV4T1pCLVFGNg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVjVqZXhrR1JCSXNwbExtUTYtV0VXcnZSUEJTRTcxQl8zTkZxWDcySElkYnQ1MklPalZLSzdyaFNmeUtjTGIwbjBwczJ4bzRCTXVhSVRCb1RudjluWkRWdzNvTzV4T1pCLVFGNg?oc=5\" target=\"_blank\">Nobody asked for this AI future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Silver Bulletin</font>",
-      "published": "Wed, 30 Dec 2026 20:08:42 GMT",
-      "score": 40,
-      "region": "global"
-    },
     {
       "source": "google_news_tr",
       "title": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi",
@@ -38,15 +29,6 @@
       "region": "TR"
     },
     {
-      "source": "google_news_ai",
-      "title": "NSA issues rare public warning on AI's threat to digital security - PBS",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5\" target=\"_blank\">NSA issues rare public warning on AI's threat to digital security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
-      "published": "Thu, 31 Dec 2026 23:55:39 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
       "source": "google_news_tr",
       "title": "“İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güçleniyor - Microsoft Source",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd1lUTmJndHR3dVZzX0V5eDBZUkZRRkVUaWlFVnNYWDNnX1ZMaUYxTlgzdG53bUFzWkgtTi1CYTUxbXZxUjNteDVKbG1SY2I1VjR2am41TGt6cGZuei16UnFLVXhCTmJvTXI3eU12UWktcWdPS05HQ3pORTBmZFFlVS11MjVmc1RuWjVkdlluMHFvVW1FY1JtT1VoLW9hQzFRdEZZRWF6MjNiS1FYR3o1bUhNRlYyZDVodEhTSFZrRURVTlQ0b1pyeUpaVmQwY1FBdkx0VGZMdl9CbHNCLXZLdk1WVzJkSlg2alpPQjlQYjNMOTI0c0E?oc=5",
@@ -54,24 +36,6 @@
       "published": "Thu, 31 Dec 2026 21:15:40 GMT",
       "score": 40,
       "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "These 5 states have declared emergencies over AI-driven cyberattacks - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5\" target=\"_blank\">These 5 states have declared emergencies over AI-driven cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
-      "published": "Thu, 31 Dec 2026 20:49:00 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5\" target=\"_blank\">The AI graveyard: a running list of projects and startups that didn’t make it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-      "published": "Thu, 31 Dec 2026 18:30:00 GMT",
-      "score": 40,
-      "region": "global"
     },
     {
       "source": "google_news_ai",
@@ -93,39 +57,129 @@
     },
     {
       "source": "google_news_ai",
-      "title": "Microsoft AI chief's 2027 predictions read like science fiction - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX081N1F6Mk9pQmlXSmcwXzVCM2czZThPTzFkT2hEVVprUGNMbU00X3N6ME9tOHJnV0RFNlhnRk8zRlY3bl9oVjV0WWxzQUtPeG5oS1U2d2x1YlJjY2ZKR1J6NElJMkgwc0lGd0tlTnRCcko4SWtOak1jOGh5X3NMWWpR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNX081N1F6Mk9pQmlXSmcwXzVCM2czZThPTzFkT2hEVVprUGNMbU00X3N6ME9tOHJnV0RFNlhnRk8zRlY3bl9oVjV0WWxzQUtPeG5oS1U2d2x1YlJjY2ZKR1J6NElJMkgwc0lGd0tlTnRCcko4SWtOak1jOGh5X3NMWWpR?oc=5\" target=\"_blank\">Microsoft AI chief's 2027 predictions read like science fiction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-      "published": "Fri, 01 Jan 2027 11:17:44 GMT",
+      "title": "Crypto Hacks Hit Record $9 Billion As AI Targets Small Projects - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU12VU9abEo4RDJiY0FVRi1taXAzU0xUQU9DakY3WHNWNFVsb21JTlhPYVg0YXVXS2lkSWwxNnpFQTFEMzBlcnVydG0tRTJUaDVzTUtlWnNSMm5xU1pMdF8tX0hUVG5iMWgyeThYbS12V05kTVZ0ZTVnVnpmeE1WYUw0b2NxYklRcXJtOTBLSGlTdnNGc3U3emhlUFZtWlUtQXpmbDR3STJwbmtpMnp0b3R5SkU2cEk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU12VU9abEo4RDJiY0FVRi1taXAzU0xUQU9DakY3WHNWNFVsb21JTlhPYVg0YXVXS2lkSWwxNnpFQTFEMzBlcnVydG0tRTJUaDVzTUtlWnNSMm5xU1pMdF8tX0hUVG5iMWgyeThYbS12V05kTVZ0ZTVnVnpmeE1WYUw0b2NxYklRcXJtOTBLSGlTdnNGc3U3emhlUFZtWlUtQXpmbDR3STJwbmtpMnp0b3R5SkU2cEk?oc=5\" target=\"_blank\">Crypto Hacks Hit Record $9 Billion As AI Targets Small Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+      "published": "Fri, 01 Jan 2027 20:51:06 GMT",
       "score": 40,
       "region": "global"
     },
     {
       "source": "google_news_tr",
-      "title": "Yeni Yıl İndirimi: Ocak ayının yapay zeka hisse önerileri yayında! - Investing.com Türkiye",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlYZ01xNVhIWGZOSHNsNkw1U0F0RmlrUGdGdGoycWdRQWFJcGhTWkJUNm9FbTNvQ1U1Wko4cENNNTc1alcxM1lINjJVbmJVYzhkbTFTQ3BlelRCVE4yYXV6WUxnRjNySVZiSzFyaTluaVJXU2R2YlhENlZNVkJOcmE1Y19kRFRaQkNnMGo3VmpaYU5JSmxXZmdQZjRjakhsd0dlcVZ0YmtDbzVrLXc2a2pMM1hVTU0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlYZ01xNVhIWGZOSHNsNkw1U0F0RmlrUGdGdGoycWdRQWFJcGhTWkJUNm9FbTNvQ1U1Wko4cENNNTc1alcxM1lINjJVbmJVYzhkbTFTQ3BlelRCVE4yYXV6WUxnRjNySVZiSzFyaTluaVJXU2R2YlhENlZNVkJOcmE1Y19kRFRaQkNnMGo3VmpaYU5JSmxXZmdQZjRjakhsd0dlcVZ0YmtDbzVrLXc2a2pMM1hVTU0?oc=5\" target=\"_blank\">Yeni Yıl İndirimi: Ocak ayının yapay zeka hisse önerileri yayında!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com Türkiye</font>",
-      "published": "Fri, 01 Jan 2027 11:06:51 GMT",
+      "title": "Google yapay zeka çipi üretiminde Nvidia’yı yakalar mı? 2027’de fark kapanabilir - İndigo Dergisi",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yQWNjU1pydlB5cnJfaXBiVkZyM0FJU1puVl9JRkdzMWZNX0Q5cExTbUtFVUJHQkFhTm9FUUFYZ0duWVpZeU8tcU9Ydm5sckZvT3QxMXkwLTZ1eEd0Q09PSVhucG1keDFo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yQWNjU1pydlB5cnJfaXBiVkZyM0FJU1puVl9JRkdzMWZNX0Q5cExTbUtFVUJHQkFhTm9FUUFYZ0duWVpZeU8tcU9Ydm5sckZvT3QxMXkwLTZ1eEd0Q09PSVhucG1keDFo?oc=5\" target=\"_blank\">Google yapay zeka çipi üretiminde Nvidia’yı yakalar mı? 2027’de fark kapanabilir</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">İndigo Dergisi</font>",
+      "published": "Fri, 01 Jan 2027 20:30:16 GMT",
       "score": 40,
       "region": "TR"
     },
     {
       "source": "google_news_ai",
-      "title": "Will West Virginians benefit from the AI boom? - West Virginia Watch",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWNHRWx4Z2FJUGxKTlVqdDI3UlM2X0JjWU1pMVJ2SUd6b0lnRHUzUkdUeE56QW1aS0xuMUZOQ0N5VjltYWhFeHVfNXNIT0ZFZ3hKajB2SE9vMUNfV0FOcWdNcXdfMkx5dlFRUDlVbmt6WHZFak56QUNKcTRNb3paSHVDbUw1Sm5pUkJJRHd0ZHI?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWNHRWx4Z2FJUGxKTlVqdDI3UlM2X0JjWU1pMVJ2SUd6b0lnRHUzUkdUeE56QW1aS0xuMUZOQ0N5VjltYWhFeHVfNXNIT0ZFZ3hKajB2SE9vMUNfV0FOcWdNcXdfMkx5dlFRUDlVbmt6WHZFak56QUNKcTRNb3paSHVDbUw1Sm5pUkJJRHd0ZHI?oc=5\" target=\"_blank\">Will West Virginians benefit from the AI boom?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">West Virginia Watch</font>",
-      "published": "Fri, 01 Jan 2027 11:03:54 GMT",
+      "title": "Opinion | 2027 Is the Year of the Drone and AI - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDV28wTjlNNlFtMkEzVWZ4YlhjSXc1b1c3djdKYTEzTHgyUzNDakw1U010UjlMLXhBQUtMQzlrVlpuTVlweU0zekktWHk0OUd4M2NyZnh4QmNqa19hbUFrWFVJMGs2VU1JVHAxMHdVUjRPejN2M1Q3dmt0NDh2Zw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBDV28wTjlNNlFtMkEzVWZ4YlhjSXc1b1c3djdKYTEzTHgyUzNDakw1U010UjlMLXhBQUtMQzlrVlpuTVlweU0zekktWHk0OUd4M2NyZnh4QmNqa19hbUFrWFVJMGs2VU1JVHAxMHdVUjRPejN2M1Q3dmt0NDh2Zw?oc=5\" target=\"_blank\">Opinion | 2027 Is the Year of the Drone and AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "published": "Fri, 01 Jan 2027 18:38:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5\" target=\"_blank\">China proposes law to curb runaway AI models, raising hope of US safety pact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "published": "Fri, 01 Jan 2027 18:33:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Cuba confirms it was manufacturing drones at site bombed by U.S. - NBC 6 South Florida",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWlxaXAybmhvRExsU3U1TTJjTFpYak5UZV8zOXZfMUFfT3NUc2xmZlJuVUhvMVBkbmlHcEhYS3czNkdjLVZuU2pvNU9mVWtOVEx4aGFqa3Y2Y3NUbzdVRXRLZ0VqNXN6MHN0NVI2Q0ltTkhBZHJUaV95QkphZG40cDFFNGw2NWV1bVNhUVhWX1NtSm1HUEI2b0FubUxNSExuNjJlcU5SUXdTOEJuMjNGMGFWNA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWlxaXAybmhvRExsU3U1TTJjTFpYak5UZV8zOXZfMUFfT3NUc2xmZlJuVUhvMVBkbmlHcEhYS3czNkdjLVZuU2pvNU9mVWtOVEx4aGFqa3Y2Y3NUbzdVRXRLZ0VqNXN6MHN0NVI2Q0ltTkhBZHJUaV95QkphZG40cDFFNGw2NWV1bVNhUVhWX1NtSm1HUEI2b0FubUxNSExuNjJlcU5SUXdTOEJuMjNGMGFWNA?oc=5\" target=\"_blank\">Cuba confirms it was manufacturing drones at site bombed by U.S.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC 6 South Florida</font>",
+      "published": "Fri, 01 Jan 2027 18:32:11 GMT",
       "score": 40,
       "region": "global"
     },
     {
       "source": "google_news_tr",
-      "title": "Güney Kore'nin ihracat rekoru: yapay zeka çipleriyle 53 yılın en hızlı büyümesi - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3EtMWVZMHg3OUZ0MEU4VjA0MUF5Q05pSkw0Y2VWZHo3LUNLUVlMeFp3a3JxUXpyLXRleVpEVE9UVDduOG1FZ0tybkd3TnVZTFBjRXFsbFVRZXYzZ1FSVlRKLUxNa0tsQzBHN3lUbVA2azdTdkY2b25ueWl6bzlZS0hKX041RFdWZnhzUmFNNU9QWm1WTDFMY1A1bHNsR2RXb0ZGVGtaY3BTZnZuZ3lpZkhn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3EtMWVZMHg3OUZ0MEU4VjA0MUF5Q05pSkw0Y2VWZHo3LUNLUVlMeFp3a3JxUXpyLXRleVpEVE9UVDduOG1FZ0tybkd3TnVZTFBjRXFsbFVRZXYzZ1FSVlRKLUxNa0tsQzBHN3lUbVA2azdTdkY2b25ueWl6bzlZS0hKX041RFdWZnhzUmFNNU9QWm1WTDFMY1A1bHNsR2RXb0ZGVGtaY3BTZnZuZ3lpZkhn?oc=5\" target=\"_blank\">Güney Kore'nin ihracat rekoru: yapay zeka çipleriyle 53 yılın en hızlı büyümesi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
-      "published": "Fri, 01 Jan 2027 10:55:06 GMT",
+      "title": "Yapay zeka toplantıda not alırken biz ne yapmalıyız - Aposto",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekZYYmtOOXZ5UkdKVl9LZ3lPWlFydlFkQlFSblB5ZUQ2UGRNNENadGJSdV9WT2lEZUdPeDVRa0RrUUVsQThsRGgxZ3VkMkw3NVBSVkotYk5waGkxaS05WEtGeUlSelV2YVo0eG9kYkhEVkI2T2pFSFRPdXhSUGxQZG9BNUh5RmxieUV2ZlpFOXhNWC1nRVJB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPekZYYmtOOXZ5UkdKVl9LZ3lPWlFydlFkQlFSblB5ZUQ2UGRNNENadGJSdV9WT2lEZUdPeDVRa0RrUUVsQThsRGgxZ3VkMkw3NVBSVkotYk5waGkxaS05WEtGeUlSelV2YVo0eG9kYkhEVkI2T2pFSFRPdXhSUGxQZG9BNUh5RmxieUV2ZlpFOXhNWC1nRVJB?oc=5\" target=\"_blank\">Yapay zeka toplantıda not alırken biz ne yapmalıyız</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aposto</font>",
+      "published": "Fri, 01 Jan 2027 16:06:45 GMT",
       "score": 40,
       "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5\" target=\"_blank\">Hakeem Jeffries calls for pause of advanced AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "published": "Fri, 01 Jan 2027 15:45:08 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Yapay Zeka Kontrolden Çıktı: Maaş ve E-Devlet Sistemleri Hedefte mi? - Sözcü Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTVCc1lISEtkWTlUY01kaGt1TnE5amJRSzZJQUNETjRSbGFTVEVRcEpqMGNjWWpHZFVmbnVGY29jTTM2UHB0WDQ4LTNJUC0xT1N4YU1PNFFzQ0RDWkhCSjlaUHlOWjJyU19KNnBiWkFGbXphby1VQzVTNFNEc2V1U0xDV01pc3p1Z1RCZnczUDJYR3VvdzdJeEstVGVaVkg30gGmAUFVX3lxTE44b29sN1ZSc25LZmQxNmhMNmlMU1B0MjQ2ZzZXQVp0QlMzNkZlanBCV01TVDJLRm16SFk1cGR3QVNQdUtRZjB0TWd1R0pqMXVlQ01fT1FRR0l3Q1FLTG5KS1Ewd0ttQUt3TDJpbUd6Y1BZS19aNVVTdHktNTBhWHg1N3NlYkYxd1BkNzR6LTVQQUtCRVA3V3YtNmlKekJWajh5aU04ZWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTVCc1lISEtkWTlUY01kaGt1TnE5amJRSzZJQUNETjRSbGFTVEVRcEpqMGNjWWpHZFVmbnVGY29jTTM2UHB0WDQ4LTNJUC0xT1N4YU1PNFFzQ0RDWkhCSjlaUHlOWjJyU19KNnBiWkFGbXphby1VQzVTNFNEc2V1U0xDV01pc3p1Z1RCZnczUDJYR3VvdzdJeEstVGVaVkg30gGmAUFVX3lxTE44b29sN1ZSc25LZmQxNmhMNmlMU1B0MjQ2ZzZXQVp0QlMzNkZlanBCV01TVDJLRm16SFk1cGR3QVNQdUtRZjB0TWd1R0pqMXVlQ01fT1FRR0l3Q1FLTG5KS1Ewd0ttQUt3TDJpbUd6Y1BZS19aNVVTdHktNTBhWHg1N3NlYkYxd1BkNzR6LTVQQUtCRVA3V3YtNmlKekJWajh5aU04ZWc?oc=5\" target=\"_blank\">Yapay Zeka Kontrolden Çıktı: Maaş ve E-Devlet Sistemleri Hedefte mi?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sözcü Gazetesi</font>",
+      "published": "Fri, 01 Jan 2027 15:37:04 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Microsoft AI CEO’sundan uyarı: 2027’de insanlıktan daha zeki yapay zeka geliyor - Rudaw",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazdnMmhubG9kal9ybVIwZ01DT21vNnBOaWFHZFFGUmxQNWZwbV9sRVZTXy16Q2dQRVNjUnF6R01GNWhmMFBBcWk5UFhQMzFhM1hwLXY2Vkcxc3NOUFM5VlZkc3Y2THRhQkVBN0tKUmNUdWJraEZOeXZFb0wxM1dvVjA5cS1ULXdlbUtjbE9wekRNUFVMU0JMWjdLRktkb3o0TTJlRGsxRlBNSlJTWE01bEhxTWxJSXRuTGUwMWcxeHpUZG1INnBEcmNrTHl5ZU1kUTIzN1dZdU5aUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazdnMmhubG9kal9ybVIwZ01DT21vNnBOaWFHZFFGUmxQNWZwbV9sRVZTXy16Q2dQRVNjUnF6R01GNWhmMFBBcWk5UFhQMzFhM1hwLXY2Vkcxc3NOUFM5VlZkc3Y2THRhQkVBN0tKUmNUdWJraEZOeXZFb0wxM1dvVjA5cS1ULXdlbUtjbE9wekRNUFVMU0JMWjdLRktkb3o0TTJlRGsxRlBNSlJTWE01bEhxTWxJSXRuTGUwMWcxeHpUZG1INnBEcmNrTHl5ZU1kUTIzN1dZdU5aUQ?oc=5\" target=\"_blank\">Microsoft AI CEO’sundan uyarı: 2027’de insanlıktan daha zeki yapay zeka geliyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rudaw</font>",
+      "published": "Fri, 01 Jan 2027 14:55:50 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "Çin’in yapay zeka yarışında kriptografik kırılganlık ikilemi büyüyor - Ekonomim",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlpNT0RMVkYwbjk5QUItbXF5R05rSUVfRE45RU5ZNmpQc3kxeWROUjQ4bDVucEJQbVB1b1RyVmRmUW5YeUR2WGUzekxWeTdoS0xVaGNLQnVnT1RRSUI3VHhVcDg4Q01GM0lWbnFFMl9VTU5FcXRtUEIxSzdEVE51Y2t6blZVc3BQMmhwRm9NSTRoYU9KdVVhWllNTHp4MktXcE50ZmlmaElLbm84YWhlNndR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlpNT0RMVkYwbjk5QUItbXF5R05rSUVfRE45RU5ZNmpQc3kxeWROUjQ4bDVucEJQbVB1b1RyVmRmUW5YeUR2WGUzekxWeTdoS0xVaGNLQnVnT1RRSUI3VHhVcDg4Q01GM0lWbnFFMl9VTU5FcXRtUEIxSzdEVE51Y2t6blZVc3BQMmhwRm9NSTRoYU9KdVVhWllNTHp4MktXcE50ZmlmaElLbm84YWhlNndR?oc=5\" target=\"_blank\">Çin’in yapay zeka yarışında kriptografik kırılganlık ikilemi büyüyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ekonomim</font>",
+      "published": "Fri, 01 Jan 2027 14:51:00 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_tr",
+      "title": "4 kişiyle 60 günde geliştirilen yapay zeka modeli: River AI - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxyc1Q4Z1JBMFFIR0QwMlV5bTVpclhrV2NYNjNacC1PSlZjbVZRTm83QklxdTlVUHBnb2VJU2FQS1dVQ2NyZ2VGaGVXeHNxZ0FPQmJWNkt1MEU5VF9KVGk2LXJ5bTlVNEd4TTItWEs5Y1ZBWWlfVGxKQ1lIRnhBS295Ym9ac3Q0MmtMTDktTzhSSFhzZjdzNTJxeUFtWlcxa3ZCWTIyLWRfT2lMTGc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxyc1Q4Z1JBMFFIR0QwMlV5bTVpclhrV2NYNjNacC1PSlZjbVZRTm83QklxdTlVUHBnb2VJU2FQS1dVQ2NyZ2VGaGVXeHNxZ0FPQmJWNkt1MEU5VF9KVGk2LXJ5bTlVNEd4TTItWEs5Y1ZBWWlfVGxKQ1lIRnhBS295Ym9ac3Q0MmtMTDktTzhSSFhzZjdzNTJxeUFtWlcxa3ZCWTIyLWRfT2lMTGc?oc=5\" target=\"_blank\">4 kişiyle 60 günde geliştirilen yapay zeka modeli: River AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+      "published": "Fri, 01 Jan 2027 14:28:50 GMT",
+      "score": 40,
+      "region": "TR"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnN3ZkFJb2ZCVGVKU1p1cG5Ed2poT3RscWFLbEVTNHhTUUY0OXhlYzdNQWxLcklLWTRBamtxcXRVMjBwaHhNVFAyd0EtZjAwdXBNcG5SazJvUnljbnJtOWhnT1dtNWhGRzcyMFNhUFcxd3VDT3ZUb2kxa2tVWTktXy1GNGdDS2c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnN3ZkFJb2ZCVGVKU1p1cG5Ed2poT3RscWFLbEVTNHhTUUY0OXhlYzdNQWxLcklLWTRBamtxcXRVMjBwaHhNVFAyd0EtZjAwdXBNcG5SazJvUnljbnJtOWhnT1dtNWhGRzcyMFNhUFcxd3VDT3ZUb2kxa2tVWTktXy1GNGdDS2c?oc=5\" target=\"_blank\">\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+      "published": "Fri, 01 Jan 2027 12:00:00 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5\" target=\"_blank\">New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "Fri, 01 Jan 2027 11:43:52 GMT",
+      "score": 40,
+      "region": "global"
+    },
+    {
+      "source": "google_news_ai",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5\" target=\"_blank\">OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "published": "Fri, 01 Jan 2027 11:00:01 GMT",
+      "score": 40,
+      "region": "global"
     },
     {
       "source": "google_news_tr",
@@ -137,76 +191,22 @@
       "region": "TR"
     },
     {
-      "source": "google_news_tr",
-      "title": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi - Sözcü Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnVKSmw5eHVDR1liakdlc3ozc3VlSlJhRjJmWDF4MllKam9kMklLLWM5bktNdUpuMjJqVUhpVmZLVDViOUNvdlVLOUlTd1FQWno2V1pzdzhram5YbmVXZlJUdWVPbVNpbXFXeUYxVGxHcFB3RWQ3QVd5cVpWOTd3QzR5RWJEUHcxc3NVd0w4UUg5SU9iSVhDWA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnVKSmw5eHVDR1liakdlc3ozc3VlSlJhRjJmWDF4MllKam9kMklLLWM5bktNdUpuMjJqVUhpVmZLVDViOUNvdlVLOUlTd1FQWno2V1pzdzhram5YbmVXZlJUdWVPbVNpbXFXeUYxVGxHcFB3RWQ3QVd5cVpWOTd3QzR5RWJEUHcxc3NVd0w4UUg5SU9iSVhDWA?oc=5\" target=\"_blank\">Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sözcü Gazetesi</font>",
-      "published": "Fri, 01 Jan 2027 10:08:25 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
       "source": "google_news_ai",
       "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On. - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5\" target=\"_blank\">A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "published": "Fri, 01 Jan 2027 10:00:24 GMT",
-      "score": 40,
-      "region": "global"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "A new book examines how Big Tech is influencing the classroom - MPR News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzNuUmhkRWhGX3RKMjl5blFobkdUX3dINHQ0VFdXQ2lWdVpKZlpEOGd1SUVjUWt6WVVHeE1uRlBUMGF0U0c3YmNrdkpTc0RqdUxycUhUOUc3UG0xVlVDRTM5R1JiS1JmVmZmN3QyM3Z3OVZQWkpXYlhLWnFLMzdPMUpGeTJUUjc4V0FqbUlCbExmRF9NWVk4a0xR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzNuUmhkRWhGX3RKMjl5blFobkdUX3dINHQ0VFdXQ2lWdVpKZlpEOGd1SUVjUWt6WVVHeE1uRlBUMGF0U0c3YmNrdkpTc0RqdUxycUhUOUc3UG0xVlVDRTM5R1JiS1JmVmZmN3QyM3Z3OVZQWkpXYlhLWnFLMzdPMUpGeTJUUjc4V0FqbUlCbExmRF9NWVk4a0xR?oc=5\" target=\"_blank\">A new book examines how Big Tech is influencing the classroom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPR News</font>",
-      "published": "Fri, 01 Jan 2027 10:00:00 GMT",
+      "published": "Fri, 01 Jan 2027 10:00:25 GMT",
       "score": 40,
       "region": "global"
     },
     {
       "source": "google_news_tr",
-      "title": "Yapay zeka zenginleri paralarını nereye harcıyorlar - CNN Türk",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkRqVFZGb2xZZzAtakkxYnZzVVc2a285eFBFZFFYMUpxeDRBVWphYWZldkVGYWZsNnFKSWVmeFdBQUQ1YnllcEJ4MUxxdml6aWpScjdJN0NnRGNqZWZTc0pLU3ZBcmtvWjU5bkVyZTFpMnpOc0F3N0xoNzhpNDlwM3FHWnVXSnNVXzJvUzRjTWVnVHhNSS1BOQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkRqVFZGb2xZZzAtakkxYnZzVVc2a285eFBFZFFYMUpxeDRBVWphYWZldkVGYWZsNnFKSWVmeFdBQUQ1YnllcEJ4MUxxdml6aWpScjdJN0NnRGNqZWZTc0pLU3ZBcmtvWjU5bkVyZTFpMnpOc0F3N0xoNzhpNDlwM3FHWnVXSnNVXzJvUzRjTWVnVHhNSS1BOQ?oc=5\" target=\"_blank\">Yapay zeka zenginleri paralarını nereye harcıyorlar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN Türk</font>",
-      "published": "Fri, 01 Jan 2027 08:21:44 GMT",
+      "title": "Eğitimde Kullanılabilecek Yapay Zeka Araçları - Denizli İl Milli Eğitim Müdürlüğü",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWENKY2JmSk1zYTQyT3A5eGVzanlFTGlzeFFNU2RnWXVvMUwwand2TzZ1anhISlA2ZmRhc0pYZFNPMnZpaWFpNzZSZXk0ZW9VM0dUWVdLaG9fMUhaNWs2aFIzYkpoZTk5OFlrZmdCbDR1dnV2WVJsWmNudE51MWZvamZQY3ZqT21MS2ZncnJXSUkzYkpLNWV6dTFsbGcxQzJFWUJTZWJ2VW0tWnNKS3RicVN0ZXhqWl9ZcmR5QVlBVUFFU2pWZG00?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOWENKY2JmSk1zYTQyT3A5eGVzanlFTGlzeFFNU2RnWXVvMUwwand2TzZ1anhISlA2ZmRhc0pYZFNPMnZpaWFpNzZSZXk0ZW9VM0dUWVdLaG9fMUhaNWs2aFIzYkpoZTk5OFlrZmdCbDR1dnV2WVJsWmNudE51MWZvamZQY3ZqT21MS2ZncnJXSUkzYkpLNWV6dTFsbGcxQzJFWUJTZWJ2VW0tWnNKS3RicVN0ZXhqWl9ZcmR5QVlBVUFFU2pWZG00?oc=5\" target=\"_blank\">Eğitimde Kullanılabilecek Yapay Zeka Araçları</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Denizli İl Milli Eğitim Müdürlüğü</font>",
+      "published": "Fri, 01 Jan 2027 08:12:33 GMT",
       "score": 40,
       "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka devinde sızıntı alarmı | Anthropic: Bazı hatalar bulduk - NTV Haber",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlB0dUJNbEF6cUVtcm1lcW44dl9SUFBuX1hUTS1YN3BNREtzajlqY19ma3lLNkpDTi1qelhqcVF3eklNOGh4NmFmazRhVXEwMUtITWxsVURMUDAtb3NJUmJ0UkV3TVVFdVdrUDBVVkZGRU1YRWFTMS1VT01GZWN5SGNCTktBX1JNMk5LNFlRZ2F6dlVuSFNUblM5clhLeG1fck1pZ2VjWQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlB0dUJNbEF6cUVtcm1lcW44dl9SUFBuX1hUTS1YN3BNREtzajlqY19ma3lLNkpDTi1qelhqcVF3eklNOGh4NmFmazRhVXEwMUtITWxsVURMUDAtb3NJUmJ0UkV3TVVFdVdrUDBVVkZGRU1YRWFTMS1VT01GZWN5SGNCTktBX1JNMk5LNFlRZ2F6dlVuSFNUblM5clhLeG1fck1pZ2VjWQ?oc=5\" target=\"_blank\">Yapay zeka devinde sızıntı alarmı | Anthropic: Bazı hatalar bulduk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NTV Haber</font>",
-      "published": "Fri, 01 Jan 2027 07:31:35 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka destekli \"hamam böceği\" videoları yeni bir gelir kapısına dönüştü - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1JiWUo5cDhGekpkaEdvanExSkpkcHI4MmVXeDY0MF92UTVtN1NvYnd3c2YxX1J5cUc4RVNIT21DRGx0Q0lqTENhYW9UNjNfeFFEU0ZQN0dDT2RKNHdBem9EdlBUU2ZpeV9taHg0YjVpajJUTXUtZWdfTzRnYmZPWk9mQ0FpREN3OGo1T3MyZ3loNWVqZWhNSWN1eEVuZ083aHplckxKd1kxT0lsbkQtLWgya0VnRDNETnc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1JiWUo5cDhGekpkaEdvanExSkpkcHI4MmVXeDY0MF92UTVtN1NvYnd3c2YxX1J5cUc4RVNIT21DRGx0Q0lqTENhYW9UNjNfeFFEU0ZQN0dDT2RKNHdBem9EdlBUU2ZpeV9taHg0YjVpajJUTXUtZWdfTzRnYmZPWk9mQ0FpREN3OGo1T3MyZ3loNWVqZWhNSWN1eEVuZ083aHplckxKd1kxT0lsbkQtLWgya0VnRDNETnc?oc=5\" target=\"_blank\">Yapay zeka destekli \"hamam böceği\" videoları yeni bir gelir kapısına dönüştü</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hürriyet</font>",
-      "published": "Fri, 01 Jan 2027 07:19:32 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_tr",
-      "title": "Yapay zeka şirketi hatalarını kabul etti: Kullanıcılardan özür diledi - BirGün Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXduSXFTRE1yUl9OMUFwY1h1bXItUHRTaXYyN0hZSGx4WkR2bk10b3JRR0RoejN1eDFWeTZPSUxuenZXUlZXVXp5VHdoa0lXOEotcnZXb1lhVk1UZDZ3cktFSHM3WGdrSUxvNmF3S3dzX2RUVHBaOGtwQUFrLXIyc3pLUGhSSjMzOEsyOHdyQ2J6N0JlRkZGV2UyaXVIN0xlVzBCYUh6UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXduSXFTRE1yUl9OMUFwY1h1bXItUHRTaXYyN0hZSGx4WkR2bk10b3JRR0RoejN1eDFWeTZPSUxuenZXUlZXVXp5VHdoa0lXOEotcnZXb1lhVk1UZDZ3cktFSHM3WGdrSUxvNmF3S3dzX2RUVHBaOGtwQUFrLXIyc3pLUGhSSjMzOEsyOHdyQ2J6N0JlRkZGV2UyaXVIN0xlVzBCYUh6UQ?oc=5\" target=\"_blank\">Yapay zeka şirketi hatalarını kabul etti: Kullanıcılardan özür diledi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BirGün Gazetesi</font>",
-      "published": "Fri, 01 Jan 2027 07:10:00 GMT",
-      "score": 40,
-      "region": "TR"
-    },
-    {
-      "source": "google_news_ai",
-      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend” - Deadline",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONm9leFdSUWZWZGtlYXVaQUlNQ2dfazgxVkJZbGhDdXNfZXBqbTg3NzN6dnNTZFhuQlVlRTQyajhhZVNqWnVEOHBqaDFKckJZUUdaVU01bTVUaXVsZldIekZYUndRak1QZU00TDNNMW8yQlA3RE03X0ttdW5XV0EyYmI5VFR1OVlESmk0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxONm9leFdSUWZWZGtlYXVaQUlNQ2dfazgxVkJZbGhDdXNfZXBqbTg3NzN6dnNTZFhuQlVlRTQyajhhZVNqWnVEOHBqaDFKckJZUUdaVU01bTVUaXVsZldIekZYUndRak1QZU00TDNNMW8yQlA3RE03X0ttdW5XV0EyYmI5VFR1OVlESmk0?oc=5\" target=\"_blank\">Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deadline</font>",
-      "published": "Fri, 01 Jan 2027 05:04:00 GMT",
-      "score": 40,
-      "region": "global"
     },
     {
       "source": "google_news_tr",
