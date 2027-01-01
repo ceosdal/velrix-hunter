@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2026-12-31T16:07:03.776110+00:00`
+Generated at: `2027-01-01T01:17:01.523980+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,28 +8,28 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- d307f97f72614c0d | webhook_primary | skipped | Kurucu / build in public | Nobody asked for this AI future - Silver Bulletin
+- 2dc0237801fc6d60 | webhook_primary | skipped | Güven ve kanıt | The Year of A.I. Acceleration - The New Yorker
 
-Doğru eşleşme bulunmazsa, iyi üretim bile 
-- ffbb97f7da2888fd | webhook_primary | skipped | Kurucu / build in public | Hacker steals Google's powerful AI code, feds search for attacker - NPR
+Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, a
+- f50356a3fff0dc32 | webhook_primary | skipped | Güven ve kanıt | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
 
-Neden bazı fabrikala
-- adb6c3f0ee546d5d | webhook_primary | skipped | Kurucu / build in public | The Year of A.I. Acceleration - The New Yorker
+Doğru alıcıyı bulmak neden bu ka
+- 1e0edc67c6758a3e | webhook_primary | skipped | Güven ve kanıt | NSA issues rare public warning on AI's threat to digital security - PBS
 
 Bugün hangi kayıp görünmez?
 
-Velrix AI | Kuru
-- 5984f03b578922e9 | webhook_primary | skipped | Kurucu / build in public | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
+V
+- 710e0cfdd252d0df | webhook_primary | skipped | Güven ve kanıt | The Real Problem Isn’t AI Itself: Another Staffer Responds to YS Christmas Video - Yellow Scene Magazin
+- 0c17a9f59cee86d3 | webhook_primary | skipped | Güven ve kanıt | “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güç
+- 69daecf2bb1a8834 | webhook_primary | skipped | Güven ve kanıt | Microsoft Frontier Transformation Day - Microsoft Source
 
-Üretimde görünmeyen ka
-- 6c408fccf6a3e7ad | webhook_primary | skipped | Kurucu / build in public | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News
+Bir operasyon platformu gerçekten neyi değişt
+- 77495b95508fad56 | webhook_primary | skipped | Güven ve kanıt | FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC
 
-Bir fabr
-- 33c7b5947bd41a0d | webhook_primary | skipped | Kurucu / build in public | Yapay zeka süper güçler haritasını yeniden mi çiziyor? - Şarkul Avsat Türkçe
+Bugünün tek sorusu:
 
-Doğru alıcıyı b
-- 303dffa8abefac0e | webhook_primary | skipped | Kurucu / build in public | Meta yapay zeka şefinin ses kaydı sızdı: "Yapay zeka, geri zekalı insanların yerini alacak" -
-- 0abd1d7b158ac1d6 | webhook_primary | skipped | Kurucu / build in public | US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecur
+Vel
+- b2e0182b0579b7ab | webhook_primary | skipped | Güven ve kanıt | A Big Year for SaaStr AI: What We Got Done in 2026. Revenue Up 60%, 30 Agents Cut to 21, and 81% New Sp
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
