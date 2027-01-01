@@ -1,22 +1,22 @@
 Velrix Next Actions
 
-- ACT-0002 | followup | Cwm Engineering | due 2027-01-04 13:30
-- ACT-0007 | followup | Hestra Teknik | due 2027-01-04 13:30
-- ACT-0012 | followup | Fredriksons | due 2027-01-04 13:30
-- ACT-0001 | crm_task | Cwm Engineering | due 2027-01-01 13:30
-- ACT-0006 | crm_task | Hestra Teknik | due 2027-01-01 13:30
-- ACT-0011 | crm_task | Fredriksons | due 2027-01-01 13:30
-- ACT-0017 | followup | Claro Precision | due 2027-01-04 13:30
-- ACT-0022 | followup | Industrialconnected | due 2027-01-04 13:30
-- ACT-0027 | followup | Lm Ab | due 2027-01-04 13:30
-- ACT-0032 | followup | Cncmanufacturing | due 2027-01-04 13:30
-- ACT-0016 | crm_task | Claro Precision | due 2027-01-01 13:30
-- ACT-0021 | crm_task | Industrialconnected | due 2027-01-01 13:30
-- ACT-0026 | crm_task | Lm Ab | due 2027-01-01 13:30
-- ACT-0031 | crm_task | Cncmanufacturing | due 2027-01-01 13:30
-- ACT-0003 | proposal | Cwm Engineering | due 2027-01-03 13:30
-- ACT-0008 | proposal | Hestra Teknik | due 2027-01-03 13:30
-- ACT-0013 | proposal | Fredriksons | due 2027-01-03 13:30
-- ACT-0004 | meeting | Cwm Engineering | due 2027-01-02 13:30
-- ACT-0009 | meeting | Hestra Teknik | due 2027-01-02 13:30
-- ACT-0014 | meeting | Fredriksons | due 2027-01-02 13:30
+- ACT-0002 | followup | Cwm Engineering | due 2027-01-04 13:45
+- ACT-0007 | followup | Hestra Teknik | due 2027-01-04 13:45
+- ACT-0012 | followup | Fredriksons | due 2027-01-04 13:45
+- ACT-0001 | crm_task | Cwm Engineering | due 2027-01-01 13:45
+- ACT-0006 | crm_task | Hestra Teknik | due 2027-01-01 13:45
+- ACT-0011 | crm_task | Fredriksons | due 2027-01-01 13:45
+- ACT-0017 | followup | Claro Precision | due 2027-01-04 13:45
+- ACT-0022 | followup | Industrialconnected | due 2027-01-04 13:45
+- ACT-0027 | followup | Lm Ab | due 2027-01-04 13:45
+- ACT-0032 | followup | Cncmanufacturing | due 2027-01-04 13:45
+- ACT-0016 | crm_task | Claro Precision | due 2027-01-01 13:45
+- ACT-0021 | crm_task | Industrialconnected | due 2027-01-01 13:45
+- ACT-0026 | crm_task | Lm Ab | due 2027-01-01 13:45
+- ACT-0031 | crm_task | Cncmanufacturing | due 2027-01-01 13:45
+- ACT-0003 | proposal | Cwm Engineering | due 2027-01-03 13:45
+- ACT-0008 | proposal | Hestra Teknik | due 2027-01-03 13:45
+- ACT-0013 | proposal | Fredriksons | due 2027-01-03 13:45
+- ACT-0004 | meeting | Cwm Engineering | due 2027-01-02 13:45
+- ACT-0009 | meeting | Hestra Teknik | due 2027-01-02 13:45
+- ACT-0014 | meeting | Fredriksons | due 2027-01-02 13:45
