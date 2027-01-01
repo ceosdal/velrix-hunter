@@ -1,91 +1,91 @@
 # Social Storyboards
 
-## Güven ve kanıt | The Year of A.I. Acceleration - The New Yorker
+## Trend reaksiyon | Nobody asked for this AI future - Silver Bulletin
 - format: short_video
-- trend: The Year of A.I. Acceleration - The New Yorker
+- trend: Nobody asked for this AI future - Silver Bulletin
 - cue: clean corporate pulse
 
-- 1) Hook: Aynı kayıp neden üç kez tekrar eder? Çünkü kayıt var, aksiyon yok.
-- 2) Problem: kanıta dayalı mesaj
-- 3) Why it matters: spam değil, değer
-- 4) Solution: Velrix AI works the loop
-- 5) CTA: Önce güven, sonra teklif.
-
-## Güven ve kanıt | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
-- format: carousel
-- trend: Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
-- cue: not applicable
-
-- 1. Başlık: Doğru alıcıyı bulmak neden bu kadar zor?
-- 2. Problem: kanıta dayalı mesaj
-- 3. Neden tekrar eder: spam değil, değer
-- 4. Ne yapıyoruz: profesyonel ve net iletişim
-- 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Önce güven, sonra teklif.
-
-## Güven ve kanıt | NSA issues rare public warning on AI's threat to digital security - PBS
-- format: story
-- trend: NSA issues rare public warning on AI's threat to digital security - PBS
-- cue: soft background music
-
-- Frame 1: Bugün hangi kayıp görünmez?
-- Frame 2: kanıta dayalı mesaj
-- Frame 3: profesyonel ve net iletişim
-- Frame 4: Önce güven, sonra teklif.
-
-## Güven ve kanıt | The Real Problem Isn’t AI Itself: Another Staffer Responds to YS Christmas Video - Yellow Scene Magazine
-- format: post
-- trend: The Real Problem Isn’t AI Itself: Another Staffer Responds to YS Christmas Video - Yellow Scene Magazine
-- cue: not applicable
-
-İyi otomasyon hız, kalite ve güveni aynı anda artırır.
-
-Kanıta dayalı mesaj bugün neden önemli?
-Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
-
-Önce güven, sonra teklif.
-
-## Güven ve kanıt | “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güçleniyor - Microsoft Source
-- format: short_video
-- trend: “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güçleniyor - Microsoft Source
-- cue: minimal tech beat
-
 - 1) Hook: Türkiye’de en büyük para kaybı bazen en basit şeydir.
-- 2) Problem: kanıta dayalı mesaj
-- 3) Why it matters: spam değil, değer
+- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3) Why it matters: yurt dışındaki örneği lokalize etmek
 - 4) Solution: Velrix AI works the loop
-- 5) CTA: Önce güven, sonra teklif.
+- 5) CTA: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | Microsoft Frontier Transformation Day - Microsoft Source
+## Trend reaksiyon | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 - format: carousel
-- trend: Microsoft Frontier Transformation Day - Microsoft Source
+- trend: Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 - cue: not applicable
 
 - 1. Başlık: Bir operasyon platformu gerçekten neyi değiştirmeli?
-- 2. Problem: kanıta dayalı mesaj
-- 3. Neden tekrar eder: spam değil, değer
-- 4. Ne yapıyoruz: profesyonel ve net iletişim
+- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
+- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
 - 5. Sonuç: ölçülebilir kazanım
-- 6. CTA: Önce güven, sonra teklif.
+- 6. CTA: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC
+## Trend reaksiyon | The Year of A.I. Acceleration - The New Yorker
 - format: story
-- trend: FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC
+- trend: The Year of A.I. Acceleration - The New Yorker
 - cue: soft background music
 
 - Frame 1: Bugünün tek sorusu:
-- Frame 2: kanıta dayalı mesaj
-- Frame 3: profesyonel ve net iletişim
-- Frame 4: Önce güven, sonra teklif.
+- Frame 2: globalde çalışan formu Türkiye’ye uyarlamak
+- Frame 3: viral formatı marka diline çevirmek
+- Frame 4: Trendi kopyalama, yorumla.
 
-## Güven ve kanıt | A Big Year for SaaStr AI: What We Got Done in 2026. Revenue Up 60%, 30 Agents Cut to 21, and 81% New Sponsors - saastr.com
+## Trend reaksiyon | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
 - format: post
-- trend: A Big Year for SaaStr AI: What We Got Done in 2026. Revenue Up 60%, 30 Agents Cut to 21, and 81% New Sponsors - saastr.com
+- trend: Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
 - cue: not applicable
 
 Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
 
-Kanıta dayalı mesaj bugün neden önemli?
-Velrix AI burada profesyonel ve net iletişim yaklaşımını kullanıyor.
+Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
+Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
 
-Önce güven, sonra teklif.
+Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | NSA issues rare public warning on AI's threat to digital security - PBS
+- format: short_video
+- trend: NSA issues rare public warning on AI's threat to digital security - PBS
+- cue: clean corporate pulse
+
+- 1) Hook: Doğru eşleşme bulunmazsa, iyi üretim bile satılamaz.
+- 2) Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3) Why it matters: yurt dışındaki örneği lokalize etmek
+- 4) Solution: Velrix AI works the loop
+- 5) CTA: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güçleniyor - Microsoft Source
+- format: carousel
+- trend: “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü güçleniyor - Microsoft Source
+- cue: not applicable
+
+- 1. Başlık: Bu 5 hata ROI’yi sessizce bitiriyor.
+- 2. Problem: globalde çalışan formu Türkiye’ye uyarlamak
+- 3. Neden tekrar eder: yurt dışındaki örneği lokalize etmek
+- 4. Ne yapıyoruz: viral formatı marka diline çevirmek
+- 5. Sonuç: ölçülebilir kazanım
+- 6. CTA: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | These 5 states have declared emergencies over AI-driven cyberattacks - The Hill
+- format: story
+- trend: These 5 states have declared emergencies over AI-driven cyberattacks - The Hill
+- cue: soft background music
+
+- Frame 1: Bugün hangi kayıp görünmez?
+- Frame 2: globalde çalışan formu Türkiye’ye uyarlamak
+- Frame 3: viral formatı marka diline çevirmek
+- Frame 4: Trendi kopyalama, yorumla.
+
+## Trend reaksiyon | The AI graveyard: a running list of projects and startups that didn’t make it - TechCrunch
+- format: post
+- trend: The AI graveyard: a running list of projects and startups that didn’t make it - TechCrunch
+- cue: not applicable
+
+Üretimde görünmeyen kayıp, kârlılığı sessizce yer.
+
+Globalde çalışan formu türkiye’ye uyarlamak bugün neden önemli?
+Velrix AI burada viral formatı marka diline çevirmek yaklaşımını kullanıyor.
+
+Trendi kopyalama, yorumla.
