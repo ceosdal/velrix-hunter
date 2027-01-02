@@ -1,6 +1,6 @@
 # Velrix Payment Reminder Pack
 
-Generated at: `2027-01-02T11:30:55.095161+00:00`
+Generated at: `2027-01-02T11:46:01.576150+00:00`
 
 ## Reminder guidance
 - Use only after invoice / payment stage is valid.
