@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:51:24.874387+00:00",
+  "generated_at": "2027-01-02T02:23:37.792839+00:00",
   "severity": "red",
   "critical_files": [
     "lead_expander.py",
@@ -18,43 +18,43 @@
     {
       "path": "lead_expander.py",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": "orchestrator.py",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": ".github/workflows/velrix_hunter.yml",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": ".github/workflows/velrix_watchdog.yml",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": "buyers.csv",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": "suppliers.csv",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": "product_outputs/lead_pool.json",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
@@ -72,13 +72,13 @@
     {
       "path": "product_outputs/velrix_control_tower.json",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     },
     {
       "path": "health_report.json",
       "status": "OK",
-      "age_minutes": 0.11,
+      "age_minutes": 0.09,
       "reason": "fresh"
     }
   ],
