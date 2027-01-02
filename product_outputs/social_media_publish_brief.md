@@ -1,6 +1,6 @@
 # Social Publish Brief
 
-Generated at: `2027-01-01T22:00:32.450376+00:00`
+Generated at: `2027-01-02T05:28:24.426400+00:00`
 Targets configured: **1**
 Items processed: **8**
 
@@ -8,31 +8,26 @@ Items processed: **8**
 - webhook_primary | enabled=True | endpoint_env=SOCIAL_PUBLISH_WEBHOOK_URL
 
 ## Recent publish results
-- 808b610160b55635 | webhook_primary | skipped | ROI ve kârlılık | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
+- 68bb2b6633bb1860 | webhook_primary | skipped | Üretim operasyonları | Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü - Webrazzi
 
-Aynı ka
-- 2444643cbe6e1cf5 | webhook_primary | skipped | ROI ve kârlılık | The Year of A.I. Acceleration - The New Yorker
+Do
+- 37d9ba58d84102a3 | webhook_primary | skipped | Üretim operasyonları | The Year of A.I. Acceleration - The New Yorker
 
-Doğru alıcıyı bulmak neden bu kadar zor?
+Neden bazı fabrikalar aynı sorunu tekrar tekrar y
+- e08a657a97e304b6 | webhook_primary | skipped | Üretim operasyonları | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
 
-Velrix AI | 
-- 766fb564d285f9c5 | webhook_primary | skipped | ROI ve kârlılık | Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC
+Doğru eşleşme bulunmazsa, 
+- e77d0df8e2eb3d54 | webhook_primary | skipped | Üretim operasyonları | “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici ro
+- 7d764bd4296950d4 | webhook_primary | skipped | Üretim operasyonları | 2026 was the year that AI became impossible to ignore - NPR
 
-Aynı kayıp neden üç kez tekrar 
-- 763f52af991af912 | webhook_primary | skipped | ROI ve kârlılık | “İşin Yeni Geleceği Raporu”na göre yapay zeka iş yükünü devraldıkça, çalışanların karar verici rolü gü
-- c3869696ce7ecb90 | webhook_primary | skipped | ROI ve kârlılık | 2026 was the year that AI became impossible to ignore - NPR
+Türkiye’de en büyük para kaybı bazen
+- 7c764178b96524e7 | webhook_primary | skipped | Üretim operasyonları | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News
 
-Bu sistem olmasa her vardiya aynı hatayı 
-- 69a7731ba0efa583 | webhook_primary | skipped | ROI ve kârlılık | AI-powered approach could unlock more powerful magnets for fusion energy - MIT News
+Bir operasyo
+- 4b0ce05574db630e | webhook_primary | skipped | Üretim operasyonları | OpenAI CEO’su yapay zeka için denetim istiyor - Yeni Asır
 
-Bu 5 hata ROI’yi 
-- 18aaae10ead5dbdf | webhook_primary | skipped | ROI ve kârlılık | Crypto Hacks Hit Record $9 Billion As AI Targets Small Projects - Forbes
-
-Bugün hangi kayıp görünmez?
-
-- 862af3ef595045f2 | webhook_primary | skipped | ROI ve kârlılık | Google yapay zeka çipi üretiminde Nvidia’yı yakalar mı? 2027’de fark kapanabilir - İndigo Dergisi
-
-Bir
+Bu sistem olmasa her vardiya aynı hata
+- c7ec3fc7599db599 | webhook_primary | skipped | Üretim operasyonları | A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On. - The New York Ti
 
 ## Notes
 - This engine publishes queue items directly to configured endpoints.
